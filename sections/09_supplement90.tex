@@ -1,0 +1,5 @@
+\section{Training-Recipe Diagnostics}
+\input{tables/supplement90}
+The 90-epoch runs are validation diagnostics. RT-DETR improves in all three seeds under the supplementary recipe. The comparison also changes checkpoint candidates and, for some methods, learning-rate schedules; it is not a pure intervention on training duration.
+For the heatmap model, the first 30 epochs reproduce the earlier validation AP trajectories. Some previously selected checkpoints are absent from the new candidate grid. A decrease in the selected score therefore cannot by itself establish that longer training harms this model.
+\draftnote{Retain the explicit distinction between test results in the main paper and selected validation scores here. The YOLO supplementary rows use D's matched 30-epoch references, not the lead's R1 YOLO test scores.}

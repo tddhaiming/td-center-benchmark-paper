@@ -1,0 +1,8 @@
+\section{Model Comparison}
+\input{tables/main30_r1}
+At the primary tolerance, Faster R-CNN and the point-heatmap model have the highest mean scores among the compared configurations. Their paired differences from YOLO have group-bootstrap intervals that include zero. These results should therefore not be presented as establishing an unambiguous winner.
+\draftnote{Integrate the localisation-tolerance comparison before finalising the main conclusion; the strict-tolerance ordering differs. AP is not per-image classification accuracy.}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/Fig4_paired_differences.png}
+\caption{Eight prespecified paired differences in the 30-epoch test experiments. Intervals are group-bootstrap sensitivity intervals conditional on the trained seeds, not seed standard deviations.}\label{fig:paired}
+\end{figure}

@@ -1,0 +1,35 @@
+% Layout adapted from the user-supplied Project 1/report/report.tex.
+% Unrelated report contents, identifiers, and bundled proprietary fonts excluded.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\fi
+\usepackage[a4paper,hmargin=21mm,vmargin=18.5mm,headheight=13pt,headsep=6mm,footskip=9mm]{geometry}
+\usepackage{amsmath,amssymb,microtype,setspace,graphicx,booktabs,array,tabularx}
+\usepackage{caption,fancyhdr,titlesec,xurl,xcolor}
+\usepackage[hidelinks,pdftitle={Tropical Depression Centre Localisation Benchmark}]{hyperref}
+\setstretch{1.01}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt minus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small TD Centre Localisation Benchmark}
+\fancyhead[R]{\small Working Draft}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{11pt plus 2pt minus 1pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 1pt}{3pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=5pt}
+\setlength{\tabcolsep}{7pt}
+\renewcommand{\arraystretch}{1.08}
+\newcommand{\draftnote}[1]{\par\noindent\textcolor{blue!55!black}{\textbf{Drafting note:} #1}\par}

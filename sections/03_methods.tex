@@ -1,0 +1,17 @@
+\section{Data and Benchmark Protocol}
+\subsection{Task and data split}
+Models produce scored candidate centres from individual infrared images. Predictions are evaluated in the original $640\times640$ coordinate system after inference at $512\times512$. The evaluation set consists of images with annotated tropical depressions.
+\begin{table}[htbp]\centering
+\caption{Frozen chronological split. Groups link storms that co-occur in images.}
+\begin{tabular}{lrrrr}\toprule
+Split & Years & Images & Centres & Groups\\\midrule
+Train & 2016--2023 & 863 & 919 & 126\\
+Validation & 2024 & 99 & 105 & 16\\
+Test & 2025 & 121 & 124 & 18\\\bottomrule
+\end{tabular}\end{table}
+\subsection{Training and selection}
+The main experiments use 30 epochs and seeds 6, 7, and 22. Checkpoints at epochs 1, 6, 11, 16, 21, 26, and 30 are compared using validation centre AP; ties select the earliest checkpoint. The test set is used for the frozen comparison. R1 has 12 trained models; R2 adds six and reuses the three R1 YOLO 5-degree runs; R3 has 18 independently trained models. There are 36 unique main-experiment runs.
+\draftnote{Add the per-model initialisation, optimiser, learning rate, accumulation, and postprocessing table from the accepted configurations. Shared epochs do not imply equal optimisation steps or compute.}
+\subsection{Centre-based evaluation}
+The primary matching radius is $192/7\approx27.43$ pixels. Per-image predictions are ordered by confidence and matched greedily to the nearest unmatched annotation within this radius. AP uses 101-point interpolation. Predictions retain scores of at least 0.001, with at most 100 candidates per image. AP is computed separately per seed and summarised by mean and sample standard deviation. A score threshold of 0.25 is used for separate diagnostics, not for computing the primary AP.
+\draftnote{Explain the frozen tie ordering, radius sensitivity, and eight prespecified paired comparisons using docs/frozen\_main30\_methods.md. Distinguish seed standard deviations from group-bootstrap intervals. Record later-added tolerance diagnostics as post hoc.}

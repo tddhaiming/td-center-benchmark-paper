@@ -1,0 +1,57 @@
+[
+  {
+    "repository_path": "evidence/main30/table.json",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/table.json",
+    "sha256": "e0fd1f658c75f3a4be9cd05d9e9b07ace474b9f46ea432268d8ab5b29cc0a165"
+  },
+  {
+    "repository_path": "evidence/main30/paired_intervals.json",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/paired_intervals.json",
+    "sha256": "6cf3cb473ee33f62c3084c13619a49557ec572fdaf5d3b580ca877ece83c31eb"
+  },
+  {
+    "repository_path": "evidence/main30/R1_diagnostic_by_seed.json",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/R1_diagnostic_by_seed.json",
+    "sha256": "4ee4a0defa23e4f50f4c30b2a3949176eb3f7388d6b3f504a571c1237a0ab0e0"
+  },
+  {
+    "repository_path": "evidence/supplement90/table.json",
+    "source_relative_to_reviews": "supplement_final_intake_20261201_01/table.json",
+    "sha256": "c21d3b246e5cc4c25c8cf010a832c843c1ed2402254ff72c900815b6eb99e1f2"
+  },
+  {
+    "repository_path": "evidence/supplement90/heatmap_selection_grid_diagnostic.json",
+    "source_relative_to_reviews": "supplement_final_intake_20261201_01/heatmap_selection_grid_diagnostic.json",
+    "sha256": "8f9b3474bf465b24d9cd44dc9e7f18b870b8ae0a7010fce0a66f4b7cc5a08659"
+  },
+  {
+    "repository_path": "docs/frozen_main30_methods.md",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/03_实验设计与图注.md",
+    "sha256": "1deb39e367f656e7af2a8aaf4bf7fafbc72ec9e43e7486828f004b8df350a11f"
+  },
+  {
+    "repository_path": "figures/Fig1_R1.png",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/Fig1_R1.png",
+    "sha256": "6d9d3c29617f0cba6bb872c12c724afbee23fc38e22e87cb48656ff69864a77b"
+  },
+  {
+    "repository_path": "figures/Fig2_R2.png",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/Fig2_R2.png",
+    "sha256": "0c8159fd1bd211d76b54637222d52131cbe77ddfae8c3c060b170c93439860aa"
+  },
+  {
+    "repository_path": "figures/Fig3_R3.png",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/Fig3_R3.png",
+    "sha256": "d8249e04eb6eaa146358ad184d2010df08f737be2d33e23cb0d81a08b77cc2ef"
+  },
+  {
+    "repository_path": "figures/Fig4_paired_differences.png",
+    "source_relative_to_reviews": "final_benchmark_20261123_01/报告与图表/Fig4_paired_differences.png",
+    "sha256": "0d45fee08fd0f175b7421c860ed3608b77871e122cb30c7530af81dff9b88633"
+  },
+  {
+    "repository_path": "figures/supplement90_recipe.png",
+    "source_relative_to_reviews": "supplement_final_intake_20261201_01/Fig1_recipe_comparison.png",
+    "sha256": "97cc5b3010920dbf5e28caf6f83608216a659d1332422ce9ac60bdcbfc2fcd10"
+  }
+]
