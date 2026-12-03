@@ -1,0 +1,1 @@
+L1主观察：RT-DETR三个种子都改善；其他方法没有一致改善。L2热图：候选网格影响选中结果，见heatmap_selection_grid.json与图片。L3段尾说明：比较既定预算下配置而非架构上限，只是小声明，不作为主要发现或贡献。全部是val诊断；30轮test仍主结果。不执行历史文件中追加90轮test的旧建议。图figures/S_training_recipes_val.pdf；表tables/supplement90.tex。

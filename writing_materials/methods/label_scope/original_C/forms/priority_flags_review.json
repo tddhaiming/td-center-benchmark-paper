@@ -1,0 +1,1230 @@
+{
+  "status": "UNRESOLVED_WITH_EVIDENCE",
+  "reviewer": "成员 C 本地辅助复核（单一初审记录）",
+  "cases": [
+    {
+      "image_id": "train_673c7e882fff9775",
+      "timestamp": "2016080212",
+      "extra_storm": "NWP1604",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016073006",
+        "grade": 3,
+        "latitude": 15.5,
+        "longitude": 125.8,
+        "source_line": "16073006 002 3 155 1258  998     035     00000 0000 90120 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2016080212",
+        "grade": 2,
+        "latitude": 23.9,
+        "longitude": 110.8,
+        "source_line": "16080212 002 2 239 1108  994     000                                            "
+      },
+      "finding": "2016080212 NWP1604 在摘录为 grade 2，位置 23.9°N / 110.8°E；名义位置 (16.46, 284.34) px，距最近已标点 353.61 px，距最近名义边界 16.46 px。图名只列 NWP1605。附录源行记录此前 2016073006 为 grade 3，符合此前已升强后回到TD的情形；左缘橙圈靠截断亮云带，绿圈在图内另一片云。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1604/2016080212 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_673c7e882fff9775；priority_samples/images/train_673c7e882fff9775.png（图册第01图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第01条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_1cd0fda57b10bf97",
+      "timestamp": "2016080218",
+      "extra_storm": "NWP1604",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016073006",
+        "grade": 3,
+        "latitude": 15.5,
+        "longitude": 125.8,
+        "source_line": "16073006 002 3 155 1258  998     035     00000 0000 90120 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2016080218",
+        "grade": 2,
+        "latitude": 24.3,
+        "longitude": 109.4,
+        "source_line": "16080218 002 2 243 1094  996     000                                            "
+      },
+      "finding": "2016080218 NWP1604 在摘录为 grade 2，位置 24.3°N / 109.4°E；名义位置 (3.66, 280.69) px，距最近已标点 361.48 px，距最近名义边界 3.66 px。图名只列 NWP1605。附录源行记录此前 2016073006 为 grade 3，符合此前已升强后回到TD的情形；左缘橙圈几乎贴边，圈外侧上下文有限。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1604/2016080218 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_1cd0fda57b10bf97；priority_samples/images/train_1cd0fda57b10bf97.png（图册第02图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第02条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_1e9ffbc3c210da3c",
+      "timestamp": "2016090512",
+      "extra_storm": "NWP1612",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016090100",
+        "grade": 3,
+        "latitude": 23.8,
+        "longitude": 127.7,
+        "source_line": "16090100 002 3 238 1277  998     035     00000 0000 90070 0070                  "
+      },
+      "current_track": {
+        "timestamp": "2016090512",
+        "grade": 2,
+        "latitude": 35.9,
+        "longitude": 132.3,
+        "source_line": "16090512 002 2 359 1323 1008     000                                            "
+      },
+      "finding": "2016090512 NWP1612 在摘录为 grade 2，位置 35.9°N / 132.3°E；名义位置 (213.03, 174.63) px，距最近已标点 122.48 px，距最近名义边界 174.63 px。图名只列 NWP1613。附录源行记录此前 2016090100 为 grade 3，符合此前已升强后回到TD的情形；橙圈在北侧斜云带附近，与下方绿圈分开。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1612/2016090512 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_1e9ffbc3c210da3c；priority_samples/images/train_1e9ffbc3c210da3c.png（图册第03图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第03条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_8abbfea6a59d0d1a",
+      "timestamp": "2016092812",
+      "extra_storm": "NWP1617",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016092318",
+        "grade": 3,
+        "latitude": 16.9,
+        "longitude": 137.6,
+        "source_line": "16092318 002 3 169 1376  994     035     00000 0000 10240 0180                  "
+      },
+      "current_track": {
+        "timestamp": "2016092812",
+        "grade": 2,
+        "latitude": 25.4,
+        "longitude": 116.7,
+        "source_line": "16092812 002 2 254 1167  994     000                                            "
+      },
+      "finding": "2016092812 NWP1617 在摘录为 grade 2，位置 25.4°N / 116.7°E；名义位置 (70.40, 270.63) px，距最近已标点 281.54 px，距最近名义边界 70.40 px。图名只列 NWP1618。附录源行记录此前 2016092318 为 grade 3，符合此前已升强后回到TD的情形；橙圈在西北弯卷云带靠内侧，绿圈在更右下。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1617/2016092812 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_8abbfea6a59d0d1a；priority_samples/images/train_8abbfea6a59d0d1a.png（图册第04图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第04条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_da69d058483c2875",
+      "timestamp": "2016092818",
+      "extra_storm": "NWP1617",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016092318",
+        "grade": 3,
+        "latitude": 16.9,
+        "longitude": 137.6,
+        "source_line": "16092318 002 3 169 1376  994     035     00000 0000 10240 0180                  "
+      },
+      "current_track": {
+        "timestamp": "2016092818",
+        "grade": 2,
+        "latitude": 25.6,
+        "longitude": 116.6,
+        "source_line": "16092818 002 2 256 1166  998     000                                            "
+      },
+      "finding": "2016092818 NWP1617 在摘录为 grade 2，位置 25.6°N / 116.6°E；名义位置 (69.49, 268.80) px，距最近已标点 274.02 px，距最近名义边界 69.49 px。图名只列 NWP1618。附录源行记录此前 2016092318 为 grade 3，符合此前已升强后回到TD的情形；橙圈仍在西北侧卷曲亮带，图中部另有绿圈。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1617/2016092818 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_da69d058483c2875；priority_samples/images/train_da69d058483c2875.png（图册第05图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第05条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_b66c093862e7513c",
+      "timestamp": "2016092900",
+      "extra_storm": "NWP1617",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2016092318",
+        "grade": 3,
+        "latitude": 16.9,
+        "longitude": 137.6,
+        "source_line": "16092318 002 3 169 1376  994     035     00000 0000 10240 0180                  "
+      },
+      "current_track": {
+        "timestamp": "2016092900",
+        "grade": 2,
+        "latitude": 25.9,
+        "longitude": 116.5,
+        "source_line": "16092900 002 2 259 1165 1002     000                                            "
+      },
+      "finding": "2016092900 NWP1617 在摘录为 grade 2，位置 25.9°N / 116.5°E；名义位置 (68.57, 266.06) px，距最近已标点 267.84 px，距最近名义边界 68.57 px。图名只列 NWP1618。附录源行记录此前 2016092318 为 grade 3，符合此前已升强后回到TD的情形；左侧橙圈靠弯曲云带，绿圈在分离的亮区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1617/2016092900 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_b66c093862e7513c；priority_samples/images/train_b66c093862e7513c.png（图册第06图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第06条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_b827a1caf3094597",
+      "timestamp": "2017090400",
+      "extra_storm": "NWP1716",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2017083118",
+        "grade": 3,
+        "latitude": 20.0,
+        "longitude": 118.9,
+        "source_line": "17083118 002 3 200 1189  998     035     00000 0000 80120 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2017090400",
+        "grade": 2,
+        "latitude": 23.5,
+        "longitude": 114.6,
+        "source_line": "17090400 002 2 235 1146 1004     000                                            "
+      },
+      "finding": "2017090400 NWP1716 在摘录为 grade 2，位置 23.5°N / 114.6°E；名义位置 (51.20, 288.00) px，距最近已标点 140.76 px，距最近名义边界 51.20 px。图名只列 NWP1717。附录源行记录此前 2017083118 为 grade 3，符合此前已升强后回到TD的情形；橙圈靠左侧亮团的边部，绿圈靠中下亮区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1716/2017090400 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_b827a1caf3094597；priority_samples/images/train_b827a1caf3094597.png（图册第07图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第07条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_73df4c00314aefd9",
+      "timestamp": "2017090406",
+      "extra_storm": "NWP1716",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2017083118",
+        "grade": 3,
+        "latitude": 20.0,
+        "longitude": 118.9,
+        "source_line": "17083118 002 3 200 1189  998     035     00000 0000 80120 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2017090406",
+        "grade": 2,
+        "latitude": 23.5,
+        "longitude": 113.2,
+        "source_line": "17090406 002 2 235 1132 1004     000                                            "
+      },
+      "finding": "2017090406 NWP1716 在摘录为 grade 2，位置 23.5°N / 113.2°E；名义位置 (38.40, 288.00) px，距最近已标点 145.15 px，距最近名义边界 38.40 px。图名只列 NWP1717。附录源行记录此前 2017083118 为 grade 3，符合此前已升强后回到TD的情形；橙圈和绿圈分别邻近左右两个可分位置。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1716/2017090406 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_73df4c00314aefd9；priority_samples/images/train_73df4c00314aefd9.png（图册第08图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第08条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_2465b0740e1966bf",
+      "timestamp": "2018072212",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072212",
+        "grade": 2,
+        "latitude": 19.1,
+        "longitude": 109.0,
+        "source_line": "18072212 002 2 191 1090  994     000                                            "
+      },
+      "finding": "2018072212 NWP1809 在摘录为 grade 2，位置 19.1°N / 109.0°E；名义位置 (0.00, 328.23) px，距最近已标点 463.63 px，距最近名义边界 0.00 px。图名只列 NWP1811。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；名义位置恰在连续画幅边界，像素中心纳入规则特别关键。橙圈贴左边界，仅见一侧纹理。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072212 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_2465b0740e1966bf；priority_samples/images/train_2465b0740e1966bf.png（图册第09图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第09条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_34353410a50bb961",
+      "timestamp": "2018072218",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072218",
+        "grade": 2,
+        "latitude": 19.5,
+        "longitude": 109.5,
+        "source_line": "18072218 002 2 195 1095  994     000                                            "
+      },
+      "finding": "2018072218 NWP1809 在摘录为 grade 2，位置 19.5°N / 109.5°E；名义位置 (4.57, 324.57) px，距最近已标点 456.69 px，距最近名义边界 4.57 px。图名只列 NWP1811。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；橙圈紧靠左侧亮团外缘，上下文受边界限制。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072218 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_34353410a50bb961；priority_samples/images/train_34353410a50bb961.png（图册第10图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第10条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_dca81264ae39c508",
+      "timestamp": "2018072300",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072300",
+        "grade": 2,
+        "latitude": 19.9,
+        "longitude": 109.9,
+        "source_line": "18072300 002 2 199 1099  996     000                                            "
+      },
+      "finding": "2018072300 NWP1809 在摘录为 grade 2，位置 19.9°N / 109.9°E；名义位置 (8.23, 320.91) px，距最近已标点 458.89 px，距最近名义边界 8.23 px。图名只列 NWP1811。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；橙圈靠左缘亮簇，绿圈在右侧更大卷曲云带。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072300 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_dca81264ae39c508；priority_samples/images/train_dca81264ae39c508.png（图册第11图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第11条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_b6d2423c0759e56e",
+      "timestamp": "2018072306",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072306",
+        "grade": 2,
+        "latitude": 20.4,
+        "longitude": 110.4,
+        "source_line": "18072306 002 2 204 1104  994     000                                            "
+      },
+      "finding": "2018072306 NWP1809 在摘录为 grade 2，位置 20.4°N / 110.4°E；名义位置 (12.80, 316.34) px，距最近已标点 453.05 px，距最近名义边界 12.80 px。图名只列 NWP1811。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；左缘橙圈邻散亮云，图右绿圈位于另一云系。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072306 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_b6d2423c0759e56e；priority_samples/images/train_b6d2423c0759e56e.png（图册第12图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第12条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_713b56b5d7b9dc6a",
+      "timestamp": "2018072318",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072318",
+        "grade": 2,
+        "latitude": 21.2,
+        "longitude": 110.7,
+        "source_line": "18072318 002 2 212 1107  994     000                                            "
+      },
+      "finding": "2018072318 NWP1809 在摘录为 grade 2，位置 21.2°N / 110.7°E；名义位置 (15.54, 309.03) px，距最近已标点 242.95 px，距最近名义边界 15.54 px。图名只列 NWP1812。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；两个橙圈均在左部，一个近边界，一个邻上方卷纹。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072318 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_713b56b5d7b9dc6a；priority_samples/images/train_713b56b5d7b9dc6a.png（图册第13图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第13条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_713b56b5d7b9dc6a",
+      "timestamp": "2018072318",
+      "extra_storm": "NWP1810",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071812",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 130.0,
+        "source_line": "18071812 002 3 197 1300  996     035     00000 0000 40240 0150                  "
+      },
+      "current_track": {
+        "timestamp": "2018072318",
+        "grade": 2,
+        "latitude": 37.5,
+        "longitude": 117.3,
+        "source_line": "18072318 002 2 375 1173  996     000                                            "
+      },
+      "finding": "2018072318 NWP1810 在摘录为 grade 2，位置 37.5°N / 117.3°E；名义位置 (75.89, 160.00) px，距最近已标点 257.32 px，距最近名义边界 75.89 px。图名只列 NWP1812。附录源行记录此前 2018071812 为 grade 3，符合此前已升强后回到TD的情形；两个橙圈均在左部，一个近边界，一个邻上方卷纹。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1810/2018072318 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_713b56b5d7b9dc6a；priority_samples/images/train_713b56b5d7b9dc6a.png（图册第13图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第13条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_f4bde416c74b2aa4",
+      "timestamp": "2018072400",
+      "extra_storm": "NWP1809",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071700",
+        "grade": 3,
+        "latitude": 19.4,
+        "longitude": 118.5,
+        "source_line": "18071700 002 3 194 1185  996     035     00000 0000 80210 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018072400",
+        "grade": 2,
+        "latitude": 22.1,
+        "longitude": 109.5,
+        "source_line": "18072400 002 2 221 1095  998     000                                            "
+      },
+      "finding": "2018072400 NWP1809 在摘录为 grade 2，位置 22.1°N / 109.5°E；名义位置 (4.57, 300.80) px，距最近已标点 253.04 px，距最近名义边界 4.57 px。图名只列 NWP1812。附录源行记录此前 2018071700 为 grade 3，符合此前已升强后回到TD的情形；两个橙圈分处左缘与西北卷纹附近。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1809/2018072400 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_f4bde416c74b2aa4；priority_samples/images/train_f4bde416c74b2aa4.png（图册第14图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第14条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_f4bde416c74b2aa4",
+      "timestamp": "2018072400",
+      "extra_storm": "NWP1810",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071812",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 130.0,
+        "source_line": "18071812 002 3 197 1300  996     035     00000 0000 40240 0150                  "
+      },
+      "current_track": {
+        "timestamp": "2018072400",
+        "grade": 2,
+        "latitude": 39.1,
+        "longitude": 117.3,
+        "source_line": "18072400 002 2 391 1173  996     000                                            "
+      },
+      "finding": "2018072400 NWP1810 在摘录为 grade 2，位置 39.1°N / 117.3°E；名义位置 (75.89, 145.37) px，距最近已标点 261.97 px，距最近名义边界 75.89 px。图名只列 NWP1812。附录源行记录此前 2018071812 为 grade 3，符合此前已升强后回到TD的情形；两个橙圈分处左缘与西北卷纹附近。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1810/2018072400 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_f4bde416c74b2aa4；priority_samples/images/train_f4bde416c74b2aa4.png（图册第14图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第14条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_8551145ada49635e",
+      "timestamp": "2018072406",
+      "extra_storm": "NWP1810",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018071812",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 130.0,
+        "source_line": "18071812 002 3 197 1300  996     035     00000 0000 40240 0150                  "
+      },
+      "current_track": {
+        "timestamp": "2018072406",
+        "grade": 2,
+        "latitude": 39.9,
+        "longitude": 118.3,
+        "source_line": "18072406 002 2 399 1183  996     000                                            "
+      },
+      "finding": "2018072406 NWP1810 在摘录为 grade 2，位置 39.9°N / 118.3°E；名义位置 (85.03, 138.06) px，距最近已标点 253.22 px，距最近名义边界 85.03 px。图名只列 NWP1812。附录源行记录此前 2018071812 为 grade 3，符合此前已升强后回到TD的情形；左上橙圈靠小卷状纹理，绿圈在下方相隔位置。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1810/2018072406 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_8551145ada49635e；priority_samples/images/train_8551145ada49635e.png（图册第15图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第15条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_bcd5cecf664f449e",
+      "timestamp": "2018081400",
+      "extra_storm": "NWP1814",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018080800",
+        "grade": 3,
+        "latitude": 19.2,
+        "longitude": 132.5,
+        "source_line": "18080800 002 3 192 1325  994     035     00000 0000 40270 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018081400",
+        "grade": 2,
+        "latitude": 35.5,
+        "longitude": 116.4,
+        "source_line": "18081400 002 2 355 1164 1000     000                                            "
+      },
+      "finding": "2018081400 NWP1814 在摘录为 grade 2，位置 35.5°N / 116.4°E；名义位置 (67.66, 178.29) px，距最近已标点 160.99 px，距最近名义边界 67.66 px。图名只列 NWP1818。附录源行记录此前 2018080800 为 grade 3，符合此前已升强后回到TD的情形；橙圈在北侧长云带，绿圈在其右下亮纹。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1814/2018081400 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_bcd5cecf664f449e；priority_samples/images/train_bcd5cecf664f449e.png（图册第16图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第16条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_d210f2a1b6f8148b",
+      "timestamp": "2018081406",
+      "extra_storm": "NWP1814",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018080800",
+        "grade": 3,
+        "latitude": 19.2,
+        "longitude": 132.5,
+        "source_line": "18080800 002 3 192 1325  994     035     00000 0000 40270 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018081406",
+        "grade": 2,
+        "latitude": 36.9,
+        "longitude": 117.0,
+        "source_line": "18081406 002 2 369 1170 1000     000                                            "
+      },
+      "finding": "2018081406 NWP1814 在摘录为 grade 2，位置 36.9°N / 117.0°E；名义位置 (73.14, 165.49) px，距最近已标点 158.97 px，距最近名义边界 73.14 px。图名只列 NWP1818。附录源行记录此前 2018080800 为 grade 3，符合此前已升强后回到TD的情形；两色圈分处西北亮带和东南侧弯曲云。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1814/2018081406 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_d210f2a1b6f8148b；priority_samples/images/train_d210f2a1b6f8148b.png（图册第17图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第17条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_8011d93110b370ce",
+      "timestamp": "2018081412",
+      "extra_storm": "NWP1814",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018080800",
+        "grade": 3,
+        "latitude": 19.2,
+        "longitude": 132.5,
+        "source_line": "18080800 002 3 192 1325  994     035     00000 0000 40270 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018081412",
+        "grade": 2,
+        "latitude": 37.7,
+        "longitude": 117.6,
+        "source_line": "18081412 002 2 377 1176 1000     000                                            "
+      },
+      "finding": "2018081412 NWP1814 在摘录为 grade 2，位置 37.7°N / 117.6°E；名义位置 (78.63, 158.17) px，距最近已标点 153.24 px，距最近名义边界 78.63 px。图名只列 NWP1818。附录源行记录此前 2018080800 为 grade 3，符合此前已升强后回到TD的情形；橙圈在北侧亮带的一端，绿圈附近云带较宽。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1814/2018081412 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_8011d93110b370ce；priority_samples/images/train_8011d93110b370ce.png（图册第18图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第18条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_691138118415813e",
+      "timestamp": "2018081418",
+      "extra_storm": "NWP1814",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018080800",
+        "grade": 3,
+        "latitude": 19.2,
+        "longitude": 132.5,
+        "source_line": "18080800 002 3 192 1325  994     035     00000 0000 40270 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018081418",
+        "grade": 2,
+        "latitude": 37.9,
+        "longitude": 118.9,
+        "source_line": "18081418 002 2 379 1189 1002     000                                            "
+      },
+      "finding": "2018081418 NWP1814 在摘录为 grade 2，位置 37.9°N / 118.9°E；名义位置 (90.51, 156.34) px，距最近已标点 137.97 px，距最近名义边界 90.51 px。图名只列 NWP1818。附录源行记录此前 2018080800 为 grade 3，符合此前已升强后回到TD的情形；橙圈位于上部细长亮带，绿圈明显偏南。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1814/2018081418 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_691138118415813e；priority_samples/images/train_691138118415813e.png（图册第19图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第19条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_1cf3f29163b6f8af",
+      "timestamp": "2018081500",
+      "extra_storm": "NWP1814",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018080800",
+        "grade": 3,
+        "latitude": 19.2,
+        "longitude": 132.5,
+        "source_line": "18080800 002 3 192 1325  994     035     00000 0000 40270 0120                  "
+      },
+      "current_track": {
+        "timestamp": "2018081500",
+        "grade": 2,
+        "latitude": 37.9,
+        "longitude": 119.5,
+        "source_line": "18081500 002 2 379 1195 1002     000                                            "
+      },
+      "finding": "2018081500 NWP1814 在摘录为 grade 2，位置 37.9°N / 119.5°E；名义位置 (96.00, 156.34) px，距最近已标点 122.55 px，距最近名义边界 96.00 px。图名只列 NWP1818。附录源行记录此前 2018080800 为 grade 3，符合此前已升强后回到TD的情形；一个橙圈在偏西的上方亮带，另一橙圈在绿圈东北。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1814/2018081500 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_1cf3f29163b6f8af；priority_samples/images/train_1cf3f29163b6f8af.png（图册第20图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第20条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_1cf3f29163b6f8af",
+      "timestamp": "2018081500",
+      "extra_storm": "NWP1815",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081112",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 143.4,
+        "source_line": "18081112 002 3 197 1434 1000     035     00000 0000 20120 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081500",
+        "grade": 2,
+        "latitude": 33.9,
+        "longitude": 130.0,
+        "source_line": "18081500 002 2 339 1300 1006     000                                            "
+      },
+      "finding": "2018081500 NWP1815 在摘录为 grade 2，位置 33.9°N / 130.0°E；名义位置 (192.00, 192.91) px，距最近已标点 67.74 px，距最近名义边界 192.00 px。图名只列 NWP1818。附录源行记录此前 2018081112 为 grade 3，符合此前已升强后回到TD的情形；一个橙圈在偏西的上方亮带，另一橙圈在绿圈东北。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1815/2018081500 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_1cf3f29163b6f8af；priority_samples/images/train_1cf3f29163b6f8af.png（图册第20图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第20条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_0bcfa13cc17d401d",
+      "timestamp": "2018081506",
+      "extra_storm": "NWP1815",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081112",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 143.4,
+        "source_line": "18081112 002 3 197 1434 1000     035     00000 0000 20120 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081506",
+        "grade": 2,
+        "latitude": 34.9,
+        "longitude": 129.4,
+        "source_line": "18081506 002 2 349 1294 1006     000                                            "
+      },
+      "finding": "2018081506 NWP1815 在摘录为 grade 2，位置 34.9°N / 129.4°E；名义位置 (186.51, 183.77) px，距最近已标点 254.09 px，距最近名义边界 183.77 px。图名只列 NWP1819。附录源行记录此前 2018081112 为 grade 3，符合此前已升强后回到TD的情形；橙圈邻西北亮带，绿圈位于下方另一云团。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1815/2018081506 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_0bcfa13cc17d401d；priority_samples/images/train_0bcfa13cc17d401d.png（图册第21图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第21条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_8c14297e4e9c49dc",
+      "timestamp": "2018081512",
+      "extra_storm": "NWP1815",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081112",
+        "grade": 3,
+        "latitude": 19.7,
+        "longitude": 143.4,
+        "source_line": "18081112 002 3 197 1434 1000     035     00000 0000 20120 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081512",
+        "grade": 2,
+        "latitude": 35.7,
+        "longitude": 129.3,
+        "source_line": "18081512 002 2 357 1293 1006     000                                            "
+      },
+      "finding": "2018081512 NWP1815 在摘录为 grade 2，位置 35.7°N / 129.3°E；名义位置 (185.60, 176.46) px，距最近已标点 249.29 px，距最近名义边界 176.46 px。图名只列 NWP1819。附录源行记录此前 2018081112 为 grade 3，符合此前已升强后回到TD的情形；两橙圈处于上方两个分离位置，绿圈在其南。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1815/2018081512 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_8c14297e4e9c49dc；priority_samples/images/train_8c14297e4e9c49dc.png（图册第22图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第22条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_8c14297e4e9c49dc",
+      "timestamp": "2018081512",
+      "extra_storm": "NWP1817",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081318",
+        "grade": 3,
+        "latitude": 25.8,
+        "longitude": 178.9,
+        "source_line": "18081318 002 3 258 1789  998     040     00000 0000 80090 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081512",
+        "grade": 2,
+        "latitude": 29.9,
+        "longitude": 167.9,
+        "source_line": "18081512 002 2 299 1679 1008     000                                            "
+      },
+      "finding": "2018081512 NWP1817 在摘录为 grade 2，位置 29.9°N / 167.9°E；名义位置 (538.51, 229.49) px，距最近已标点 267.94 px，距最近名义边界 101.49 px。图名只列 NWP1819。附录源行记录此前 2018081318 为 grade 3，符合此前已升强后回到TD的情形；两橙圈处于上方两个分离位置，绿圈在其南。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1817/2018081512 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_8c14297e4e9c49dc；priority_samples/images/train_8c14297e4e9c49dc.png（图册第22图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第22条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_fb322eb2792fb9b6",
+      "timestamp": "2018081518",
+      "extra_storm": "NWP1817",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081318",
+        "grade": 3,
+        "latitude": 25.8,
+        "longitude": 178.9,
+        "source_line": "18081318 002 3 258 1789  998     040     00000 0000 80090 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081518",
+        "grade": 2,
+        "latitude": 30.7,
+        "longitude": 167.1,
+        "source_line": "18081518 002 2 307 1671 1012     000                                            "
+      },
+      "finding": "2018081518 NWP1817 在摘录为 grade 2，位置 30.7°N / 167.1°E；名义位置 (531.20, 222.17) px，距最近已标点 263.80 px，距最近名义边界 108.80 px。图名只列 NWP1819。附录源行记录此前 2018081318 为 grade 3，符合此前已升强后回到TD的情形；右上橙圈邻离散小云团，绿圈在下部宽亮区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1817/2018081518 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_fb322eb2792fb9b6；priority_samples/images/train_fb322eb2792fb9b6.png（图册第23图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第23条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_bde830a108b087f2",
+      "timestamp": "2018081612",
+      "extra_storm": "NWP1817",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081318",
+        "grade": 3,
+        "latitude": 25.8,
+        "longitude": 178.9,
+        "source_line": "18081318 002 3 258 1789  998     040     00000 0000 80090 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081612",
+        "grade": 2,
+        "latitude": 32.7,
+        "longitude": 165.7,
+        "source_line": "18081612 002 2 327 1657 1014     000                                            "
+      },
+      "finding": "2018081612 NWP1817 在摘录为 grade 2，位置 32.7°N / 165.7°E；名义位置 (518.40, 203.89) px，距最近已标点 201.79 px，距最近名义边界 121.60 px。图名只列 NWP1820。附录源行记录此前 2018081318 为 grade 3，符合此前已升强后回到TD的情形；右上橙圈在较暗纹理附近，绿圈在较亮云团。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1817/2018081612 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_bde830a108b087f2；priority_samples/images/train_bde830a108b087f2.png（图册第24图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第24条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_87f7f4bde4d239fe",
+      "timestamp": "2018081618",
+      "extra_storm": "NWP1817",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081318",
+        "grade": 3,
+        "latitude": 25.8,
+        "longitude": 178.9,
+        "source_line": "18081318 002 3 258 1789  998     040     00000 0000 80090 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018081618",
+        "grade": 2,
+        "latitude": 33.6,
+        "longitude": 165.7,
+        "source_line": "18081618 002 2 336 1657 1014     000                                            "
+      },
+      "finding": "2018081618 NWP1817 在摘录为 grade 2，位置 33.6°N / 165.7°E；名义位置 (518.40, 195.66) px，距最近已标点 207.85 px，距最近名义边界 121.60 px。图名只列 NWP1820。附录源行记录此前 2018081318 为 grade 3，符合此前已升强后回到TD的情形；橙圈在右上偏暗区域，邻近细纹，图中还有其他涡状云纹。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1817/2018081618 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_87f7f4bde4d239fe；priority_samples/images/train_87f7f4bde4d239fe.png（图册第25图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第25条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_ba62f2627441470a",
+      "timestamp": "2018081800",
+      "extra_storm": "NWP1818",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081506",
+        "grade": 3,
+        "latitude": 28.2,
+        "longitude": 126.9,
+        "source_line": "18081506 002 3 282 1269  994     035     00000 0000 30180 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2018081800",
+        "grade": 2,
+        "latitude": 32.2,
+        "longitude": 115.3,
+        "source_line": "18081800 002 2 322 1153  992     000                                            "
+      },
+      "finding": "2018081800 NWP1818 在摘录为 grade 2，位置 32.2°N / 115.3°E；名义位置 (57.60, 208.46) px，距最近已标点 398.71 px，距最近名义边界 57.60 px。图名只列 NWP1820。附录源行记录此前 2018081506 为 grade 3，符合此前已升强后回到TD的情形；橙圈处于左上紧凑云区，绿圈在右下亮云。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1818/2018081800 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_ba62f2627441470a；priority_samples/images/train_ba62f2627441470a.png（图册第26图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第26条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_b2186c191cf9dee3",
+      "timestamp": "2018081806",
+      "extra_storm": "NWP1818",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018081506",
+        "grade": 3,
+        "latitude": 28.2,
+        "longitude": 126.9,
+        "source_line": "18081506 002 3 282 1269  994     035     00000 0000 30180 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2018081806",
+        "grade": 2,
+        "latitude": 32.4,
+        "longitude": 114.9,
+        "source_line": "18081806 002 2 324 1149  994     000                                            "
+      },
+      "finding": "2018081806 NWP1818 在摘录为 grade 2，位置 32.4°N / 114.9°E；名义位置 (53.94, 206.63) px，距最近已标点 398.74 px，距最近名义边界 53.94 px。图名只列 NWP1820。附录源行记录此前 2018081506 为 grade 3，符合此前已升强后回到TD的情形；左上橙圈邻弯曲纹理，与右侧绿圈分开。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1818/2018081806 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_b2186c191cf9dee3；priority_samples/images/train_b2186c191cf9dee3.png（图册第27图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第27条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_b5fbe629be64698e",
+      "timestamp": "2018111800",
+      "extra_storm": "NWP1827",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2018111706",
+        "grade": 3,
+        "latitude": 10.9,
+        "longitude": 111.3,
+        "source_line": "18111706 002 3 109 1113 1004     035     00000 0000 70090 0060                  "
+      },
+      "current_track": {
+        "timestamp": "2018111800",
+        "grade": 2,
+        "latitude": 11.6,
+        "longitude": 109.5,
+        "source_line": "18111800 002 2 116 1095 1008     000                                            "
+      },
+      "finding": "2018111800 NWP1827 在摘录为 grade 2，位置 11.6°N / 109.5°E；名义位置 (4.57, 396.80) px，距最近已标点 242.07 px，距最近名义边界 4.57 px。图名只列 NWP1829。附录源行记录此前 2018111706 为 grade 3，符合此前已升强后回到TD的情形；橙圈紧靠左边界，部分周围云纹超出画幅。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1827/2018111800 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_b5fbe629be64698e；priority_samples/images/train_b5fbe629be64698e.png（图册第28图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第28条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_9c60a4081c3500e7",
+      "timestamp": "2019091700",
+      "extra_storm": "NWP1916",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2019091500",
+        "grade": 3,
+        "latitude": 15.4,
+        "longitude": 149.7,
+        "source_line": "19091500 002 3 154 1497 1000     035     00000 0000 40150 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2019091700",
+        "grade": 2,
+        "latitude": 28.9,
+        "longitude": 142.7,
+        "source_line": "19091700 002 2 289 1427 1004     000                                            "
+      },
+      "finding": "2019091700 NWP1916 在摘录为 grade 2，位置 28.9°N / 142.7°E；名义位置 (308.11, 238.63) px，距最近已标点 151.67 px，距最近名义边界 238.63 px。图名只列 NWP1917。附录源行记录此前 2019091500 为 grade 3，符合此前已升强后回到TD的情形；橙圈在绿圈东北的斜亮带旁，附近对比度较低。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1916/2019091700 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_9c60a4081c3500e7；priority_samples/images/train_9c60a4081c3500e7.png（图册第29图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第29条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_74bb29330c2afffa",
+      "timestamp": "2019111100",
+      "extra_storm": "NWP1924",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2019110518",
+        "grade": 3,
+        "latitude": 13.5,
+        "longitude": 116.0,
+        "source_line": "19110518 002 3 135 1160  998     035     00000 0000 70240 0180                  "
+      },
+      "current_track": {
+        "timestamp": "2019111100",
+        "grade": 2,
+        "latitude": 13.0,
+        "longitude": 109.0,
+        "source_line": "19111100 002 2 130 1090 1002     000                                            "
+      },
+      "finding": "2019111100 NWP1924 在摘录为 grade 2，位置 13.0°N / 109.0°E；名义位置 (0.00, 384.00) px，距最近已标点 233.17 px，距最近名义边界 0.00 px。图名只列 NWP1925、NWP1926。附录源行记录此前 2019110518 为 grade 3，符合此前已升强后回到TD的情形；名义位置恰在连续画幅边界，像素中心纳入规则特别关键。左侧橙圈几乎贴边，与图内两个绿圈分开。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP1924/2019111100 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_74bb29330c2afffa；priority_samples/images/train_74bb29330c2afffa.png（图册第30图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第30条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "train_585fe5b5627d8b6c",
+      "timestamp": "2020073100",
+      "extra_storm": "NWP2003",
+      "prior_TS_or_stronger": false,
+      "first_prior_higher": null,
+      "current_track": {
+        "timestamp": "2020073100",
+        "grade": 2,
+        "latitude": 16.6,
+        "longitude": 114.0,
+        "source_line": "20073100 002 2 166 1140  998     000                                            "
+      },
+      "finding": "2020073100 NWP2003 在摘录为 grade 2，位置 16.6°N / 114.0°E；名义位置 (45.71, 351.09) px，距最近已标点 153.64 px，距最近名义边界 45.71 px。图名只列 NWP2004。现有 NWP2003 摘录前四条为当日 grade 2，2020080100 已为 grade 3；此前升强后回落的解释未得到记录支持；NWP2003 的橙圈在左缘亮云系内部一侧，绿圈在更东侧的另一片云。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2003/2020073100 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_585fe5b5627d8b6c；priority_samples/images/train_585fe5b5627d8b6c.png（图册第31图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第31条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "EARLY_TD_SCOPE"
+    },
+    {
+      "image_id": "train_dcb9c31544864826",
+      "timestamp": "2020073106",
+      "extra_storm": "NWP2003",
+      "prior_TS_or_stronger": false,
+      "first_prior_higher": null,
+      "current_track": {
+        "timestamp": "2020073106",
+        "grade": 2,
+        "latitude": 17.0,
+        "longitude": 113.1,
+        "source_line": "20073106 002 2 170 1131  998     000                                            "
+      },
+      "finding": "2020073106 NWP2003 在摘录为 grade 2，位置 17.0°N / 113.1°E；名义位置 (37.49, 347.43) px，距最近已标点 156.35 px，距最近名义边界 37.49 px。图名只列 NWP2004。现有 NWP2003 摘录前四条为当日 grade 2，2020080100 已为 grade 3；此前升强后回落的解释未得到记录支持；NWP2003 的橙圈在西边亮云系统内，云纹延伸到左边界，绿圈在其东侧。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2003/2020073106 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_dcb9c31544864826；priority_samples/images/train_dcb9c31544864826.png（图册第32图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第32条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "EARLY_TD_SCOPE"
+    },
+    {
+      "image_id": "train_f5a6c5e46d8b19b5",
+      "timestamp": "2020073112",
+      "extra_storm": "NWP2003",
+      "prior_TS_or_stronger": false,
+      "first_prior_higher": null,
+      "current_track": {
+        "timestamp": "2020073112",
+        "grade": 2,
+        "latitude": 17.5,
+        "longitude": 111.8,
+        "source_line": "20073112 002 2 175 1118  996     000                                            "
+      },
+      "finding": "2020073112 NWP2003 在摘录为 grade 2，位置 17.5°N / 111.8°E；名义位置 (25.60, 342.86) px，距最近已标点 163.67 px，距最近名义边界 25.60 px。图名只列 NWP2004。现有 NWP2003 摘录前四条为当日 grade 2，2020080100 已为 grade 3；此前升强后回落的解释未得到记录支持；NWP2003 的橙圈进一步靠西，落在明亮卷曲纹理一侧，西侧视野有限。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2003/2020073112 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_f5a6c5e46d8b19b5；priority_samples/images/train_f5a6c5e46d8b19b5.png（图册第33图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第33条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "EARLY_TD_SCOPE"
+    },
+    {
+      "image_id": "train_1785f31c8f63412e",
+      "timestamp": "2020073118",
+      "extra_storm": "NWP2003",
+      "prior_TS_or_stronger": false,
+      "first_prior_higher": null,
+      "current_track": {
+        "timestamp": "2020073118",
+        "grade": 2,
+        "latitude": 17.7,
+        "longitude": 111.1,
+        "source_line": "20073118 002 2 177 1111  996     000                                            "
+      },
+      "finding": "2020073118 NWP2003 在摘录为 grade 2，位置 17.7°N / 111.1°E；名义位置 (19.20, 341.03) px，距最近已标点 167.67 px，距最近名义边界 19.20 px。图名只列 NWP2004。现有 NWP2003 摘录前四条为当日 grade 2，2020080100 已为 grade 3；此前升强后回落的解释未得到记录支持；NWP2003 的橙圈贴近西边，卷曲亮云的西侧被画幅截断，绿圈仍在其东侧。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2003/2020073118 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_1785f31c8f63412e；priority_samples/images/train_1785f31c8f63412e.png（图册第34图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第34条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "EARLY_TD_SCOPE"
+    },
+    {
+      "image_id": "train_3448d4e85497382e",
+      "timestamp": "2020110706",
+      "extra_storm": "NWP2020",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2020110218",
+        "grade": 3,
+        "latitude": 19.8,
+        "longitude": 127.1,
+        "source_line": "20110218 002 3 198 1271 1000     035     00000 0000 70150 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2020110706",
+        "grade": 2,
+        "latitude": 22.7,
+        "longitude": 119.2,
+        "source_line": "20110706 002 2 227 1192 1008     000                                            "
+      },
+      "finding": "2020110706 NWP2020 在摘录为 grade 2，位置 22.7°N / 119.2°E；名义位置 (93.26, 295.31) px，距最近已标点 113.88 px，距最近名义边界 93.26 px。图名只列 NWP2021。附录源行记录此前 2020110218 为 grade 3，符合此前已升强后回到TD的情形；橙圈在绿圈西北方的较暗纹理旁。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2020/2020110706 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_train.json 的 train_3448d4e85497382e；priority_samples/images/train_3448d4e85497382e.png（图册第35图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第35条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_a27af5228c44bd86",
+      "timestamp": "2024081206",
+      "extra_storm": "NWP2405",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024080718",
+        "grade": 3,
+        "latitude": 25.7,
+        "longitude": 142.7,
+        "source_line": "24080718 002 3 257 1427  996     035     00000 0000 30120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024081206",
+        "grade": 2,
+        "latitude": 39.9,
+        "longitude": 140.5,
+        "source_line": "24081206 002 2 399 1405  998     000                                            "
+      },
+      "finding": "2024081206 NWP2405 在摘录为 grade 2，位置 39.9°N / 140.5°E；名义位置 (288.00, 138.06) px，距最近已标点 151.85 px，距最近名义边界 138.06 px。图名只列 NWP2407、NWP2408。附录源行记录此前 2024080718 为 grade 3，符合此前已升强后回到TD的情形；上方橙圈靠紧凑卷曲云区，下方两个绿圈与其分开。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2405/2024081206 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_a27af5228c44bd86；priority_samples/images/val_a27af5228c44bd86.png（图册第36图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第36条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_f709c38fccde31b8",
+      "timestamp": "2024081212",
+      "extra_storm": "NWP2405",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024080718",
+        "grade": 3,
+        "latitude": 25.7,
+        "longitude": 142.7,
+        "source_line": "24080718 002 3 257 1427  996     035     00000 0000 30120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024081212",
+        "grade": 2,
+        "latitude": 40.4,
+        "longitude": 139.8,
+        "source_line": "24081212 002 2 404 1398 1002     000                                            "
+      },
+      "finding": "2024081212 NWP2405 在摘录为 grade 2，位置 40.4°N / 139.8°E；名义位置 (281.60, 133.49) px，距最近已标点 158.99 px，距最近名义边界 133.49 px。图名只列 NWP2408。附录源行记录此前 2024080718 为 grade 3，符合此前已升强后回到TD的情形；橙圈在上面的小涡状亮云，绿圈邻下方较宽云带。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2405/2024081212 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_f709c38fccde31b8；priority_samples/images/val_f709c38fccde31b8.png（图册第37图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第37条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_98e59322ab7c2e12",
+      "timestamp": "2024081218",
+      "extra_storm": "NWP2405",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024080718",
+        "grade": 3,
+        "latitude": 25.7,
+        "longitude": 142.7,
+        "source_line": "24080718 002 3 257 1427  996     035     00000 0000 30120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024081218",
+        "grade": 2,
+        "latitude": 41.1,
+        "longitude": 139.4,
+        "source_line": "24081218 002 2 411 1394 1002     000                                            "
+      },
+      "finding": "2024081218 NWP2405 在摘录为 grade 2，位置 41.1°N / 139.4°E；名义位置 (277.94, 127.09) px，距最近已标点 166.13 px，距最近名义边界 127.09 px。图名只列 NWP2408。附录源行记录此前 2024080718 为 grade 3，符合此前已升强后回到TD的情形；橙圈邻上部较弱的卷曲纹理，绿圈在右下云带。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2405/2024081218 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_98e59322ab7c2e12；priority_samples/images/val_98e59322ab7c2e12.png（图册第38图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第38条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_6c938049c77ee0bc",
+      "timestamp": "2024082100",
+      "extra_storm": "NWP2409",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024081812",
+        "grade": 3,
+        "latitude": 24.1,
+        "longitude": 126.4,
+        "source_line": "24081812 002 3 241 1264  998     035     00000 0000 30150 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024082100",
+        "grade": 2,
+        "latitude": 37.7,
+        "longitude": 126.1,
+        "source_line": "24082100 002 2 377 1261 1006     000                                            "
+      },
+      "finding": "2024082100 NWP2409 在摘录为 grade 2，位置 37.7°N / 126.1°E；名义位置 (156.34, 158.17) px，距最近已标点 257.19 px，距最近名义边界 156.34 px。图名只列 NWP2410。附录源行记录此前 2024081812 为 grade 3，符合此前已升强后回到TD的情形；橙圈与绿圈分居左上及中下两个亮区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2409/2024082100 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_6c938049c77ee0bc；priority_samples/images/val_6c938049c77ee0bc.png（图册第39图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第39条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_ab97f4dfaed6c679",
+      "timestamp": "2024082106",
+      "extra_storm": "NWP2409",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024081812",
+        "grade": 3,
+        "latitude": 24.1,
+        "longitude": 126.4,
+        "source_line": "24081812 002 3 241 1264  998     035     00000 0000 30150 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024082106",
+        "grade": 2,
+        "latitude": 39.0,
+        "longitude": 127.9,
+        "source_line": "24082106 002 2 390 1279 1006     000                                            "
+      },
+      "finding": "2024082106 NWP2409 在摘录为 grade 2，位置 39.0°N / 127.9°E；名义位置 (172.80, 146.29) px，距最近已标点 249.80 px，距最近名义边界 146.29 px。图名只列 NWP2410。附录源行记录此前 2024081812 为 grade 3，符合此前已升强后回到TD的情形；橙圈在西北片状亮云内部，绿圈靠南侧小云团。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2409/2024082106 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_ab97f4dfaed6c679；priority_samples/images/val_ab97f4dfaed6c679.png（图册第40图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第40条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_9b6fe6e665323427",
+      "timestamp": "2024082112",
+      "extra_storm": "NWP2409",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024081812",
+        "grade": 3,
+        "latitude": 24.1,
+        "longitude": 126.4,
+        "source_line": "24081812 002 3 241 1264  998     035     00000 0000 30150 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024082112",
+        "grade": 2,
+        "latitude": 40.2,
+        "longitude": 130.3,
+        "source_line": "24082112 002 2 402 1303 1006     000                                            "
+      },
+      "finding": "2024082112 NWP2409 在摘录为 grade 2，位置 40.2°N / 130.3°E；名义位置 (194.74, 135.31) px，距最近已标点 244.60 px，距最近名义边界 135.31 px。图名只列 NWP2410。附录源行记录此前 2024081812 为 grade 3，符合此前已升强后回到TD的情形；橙圈在左上卷曲云带，绿圈在下方较局部云团。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2409/2024082112 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_9b6fe6e665323427；priority_samples/images/val_9b6fe6e665323427.png（图册第41图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第41条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_3a277e33a92e1de3",
+      "timestamp": "2024083112",
+      "extra_storm": "NWP2410",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024082118",
+        "grade": 3,
+        "latitude": 16.6,
+        "longitude": 142.2,
+        "source_line": "24082118 002 3 166 1422 1002     035     00000 0000 20120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024083112",
+        "grade": 2,
+        "latitude": 32.9,
+        "longitude": 137.1,
+        "source_line": "24083112 002 2 329 1371  996     000                                            "
+      },
+      "finding": "2024083112 NWP2410 在摘录为 grade 2，位置 32.9°N / 137.1°E；名义位置 (256.91, 202.06) px，距最近已标点 204.42 px，距最近名义边界 202.06 px。图名只列 NWP2411。附录源行记录此前 2024082118 为 grade 3，符合此前已升强后回到TD的情形；橙圈在西北向斜云带，绿圈处在更南的大片云区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2410/2024083112 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_3a277e33a92e1de3；priority_samples/images/val_3a277e33a92e1de3.png（图册第42图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第42条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_80e7f4120aa6704d",
+      "timestamp": "2024083118",
+      "extra_storm": "NWP2410",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024082118",
+        "grade": 3,
+        "latitude": 16.6,
+        "longitude": 142.2,
+        "source_line": "24082118 002 3 166 1422 1002     035     00000 0000 20120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024083118",
+        "grade": 2,
+        "latitude": 33.1,
+        "longitude": 137.1,
+        "source_line": "24083118 002 2 331 1371  998     000                                            "
+      },
+      "finding": "2024083118 NWP2410 在摘录为 grade 2，位置 33.1°N / 137.1°E；名义位置 (256.91, 200.23) px，距最近已标点 210.73 px，距最近名义边界 200.23 px。图名只列 NWP2411。附录源行记录此前 2024082118 为 grade 3，符合此前已升强后回到TD的情形；橙圈邻北侧细亮带，离下方绿圈较远。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2410/2024083118 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_80e7f4120aa6704d；priority_samples/images/val_80e7f4120aa6704d.png（图册第43图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第43条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_78c4f9f77b6c545b",
+      "timestamp": "2024090100",
+      "extra_storm": "NWP2410",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024082118",
+        "grade": 3,
+        "latitude": 16.6,
+        "longitude": 142.2,
+        "source_line": "24082118 002 3 166 1422 1002     035     00000 0000 20120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024090100",
+        "grade": 2,
+        "latitude": 33.2,
+        "longitude": 137.0,
+        "source_line": "24090100 002 2 332 1370 1002     000                                            "
+      },
+      "finding": "2024090100 NWP2410 在摘录为 grade 2，位置 33.2°N / 137.0°E；名义位置 (256.00, 199.31) px，距最近已标点 215.89 px，距最近名义边界 199.31 px。图名只列 NWP2411。附录源行记录此前 2024082118 为 grade 3，符合此前已升强后回到TD的情形；橙圈在斜云带一段，绿圈位于其南侧较亮云区。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2410/2024090100 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_78c4f9f77b6c545b；priority_samples/images/val_78c4f9f77b6c545b.png（图册第44图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第44条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_2a0855919aef7246",
+      "timestamp": "2024090112",
+      "extra_storm": "NWP2410",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024082118",
+        "grade": 3,
+        "latitude": 16.6,
+        "longitude": 142.2,
+        "source_line": "24082118 002 3 166 1422 1002     035     00000 0000 20120 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024090112",
+        "grade": 2,
+        "latitude": 35.1,
+        "longitude": 136.3,
+        "source_line": "24090112 002 2 351 1363 1006     000                                            "
+      },
+      "finding": "2024090112 NWP2410 在摘录为 grade 2，位置 35.1°N / 136.3°E；名义位置 (249.60, 181.94) px，距最近已标点 153.82 px，距最近名义边界 181.94 px。图名只列 NWP2412。附录源行记录此前 2024082118 为 grade 3，符合此前已升强后回到TD的情形；橙圈在上部云带近暗侧，绿圈在中下部。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2410/2024090112 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_2a0855919aef7246；priority_samples/images/val_2a0855919aef7246.png（图册第45图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第45条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_6d836d9b1310910a",
+      "timestamp": "2024092700",
+      "extra_storm": "NWP2416",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024092406",
+        "grade": 3,
+        "latitude": 27.8,
+        "longitude": 134.2,
+        "source_line": "24092406 002 3 278 1342 1000     035     00000 0000 90090 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024092700",
+        "grade": 2,
+        "latitude": 28.6,
+        "longitude": 132.2,
+        "source_line": "24092700 002 2 286 1322 1004     000                                            "
+      },
+      "finding": "2024092700 NWP2416 在摘录为 grade 2，位置 28.6°N / 132.2°E；名义位置 (212.11, 241.37) px，距最近已标点 88.53 px，距最近名义边界 212.11 px。图名只列 NWP2418。附录源行记录此前 2024092406 为 grade 3，符合此前已升强后回到TD的情形；橙圈和绿圈在左半图一条宽云带附近，橙圈偏东北。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2416/2024092700 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_6d836d9b1310910a；priority_samples/images/val_6d836d9b1310910a.png（图册第46图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第46条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_9ea56dd0775bcbf9",
+      "timestamp": "2024092706",
+      "extra_storm": "NWP2416",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024092406",
+        "grade": 3,
+        "latitude": 27.8,
+        "longitude": 134.2,
+        "source_line": "24092406 002 3 278 1342 1000     035     00000 0000 90090 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024092706",
+        "grade": 2,
+        "latitude": 28.8,
+        "longitude": 132.7,
+        "source_line": "24092706 002 2 288 1327 1004     000                                            "
+      },
+      "finding": "2024092706 NWP2416 在摘录为 grade 2，位置 28.8°N / 132.7°E；名义位置 (216.69, 239.54) px，距最近已标点 99.48 px，距最近名义边界 216.69 px。图名只列 NWP2418。附录源行记录此前 2024092406 为 grade 3，符合此前已升强后回到TD的情形；橙圈位于更北侧的亮带，绿圈邻较低位置亮云。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2416/2024092706 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_9ea56dd0775bcbf9；priority_samples/images/val_9ea56dd0775bcbf9.png（图册第47图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第47条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    },
+    {
+      "image_id": "val_1ec269cd98c3c174",
+      "timestamp": "2024092712",
+      "extra_storm": "NWP2416",
+      "prior_TS_or_stronger": true,
+      "first_prior_higher": {
+        "timestamp": "2024092406",
+        "grade": 3,
+        "latitude": 27.8,
+        "longitude": 134.2,
+        "source_line": "24092406 002 3 278 1342 1000     035     00000 0000 90090 0090                  "
+      },
+      "current_track": {
+        "timestamp": "2024092712",
+        "grade": 2,
+        "latitude": 29.5,
+        "longitude": 133.4,
+        "source_line": "24092712 002 2 295 1334 1006     000                                            "
+      },
+      "finding": "2024092712 NWP2416 在摘录为 grade 2，位置 29.5°N / 133.4°E；名义位置 (223.09, 233.14) px，距最近已标点 114.48 px，距最近名义边界 223.09 px。图名只列 NWP2418。附录源行记录此前 2024092406 为 grade 3，符合此前已升强后回到TD的情形；橙圈位于绿圈北侧的云带上，两色圈均在图内。需负责人向制作者确认本例的纳入规则、真实成图范围和轨迹版本。",
+      "evidence": "evidence/besttrack_trainval_times.json 的 NWP2416/2024092712 与对应 source_line；evidence/priority_flags.json；canonical_trainval/manifest_val.json 的 val_1ec269cd98c3c174；priority_samples/images/val_1ec269cd98c3c174.png（图册第48图）；work/evidence/scope_recomputed.json；work/evidence/优先图册观察.txt 第48条",
+      "decision": "UNRESOLVED_WITH_EVIDENCE",
+      "priority": "POST_TS_SCOPE"
+    }
+  ]
+}

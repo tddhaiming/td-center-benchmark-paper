@@ -1,6 +1,20 @@
 \section{Training-Box Width}
-\draftnote{Explain that 3-, 5-, and 7-degree boxes define artificial supervision, not observed storm boundaries. R2 reuses R1's 5-degree baseline. Describe centre AP first, then box-based diagnostics.}
-\begin{figure}[htbp]\centering
-\includegraphics[width=\linewidth]{figures/Fig2_R2.png}
-\caption{Training-box-width comparison under common centre evaluation. Error bars represent sample standard deviations across three seeds. Native-box and reconstructed-box scores are diagnostic comparisons against the common reference.}
-\end{figure}
+\begin{writingguide}{已确认：实验问题与控制}
+\item 同一中心标注、同一YOLO，改变3/5/7度训练框宽；各组中心评价半径相同；5度复用R1。
+\item 训练框是监督构造，不是真实风暴边界；解释该事实即可，不让它盖过实验发现。
+\end{writingguide}
+\begin{table}[htbp]\centering\small
+\caption{Training width and test centre AP at the primary and strict radii. SD is the sample standard deviation across seeds.}\label{tab:width}
+\input{tables/T_box_width}
+\end{table}\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/F_box_width.pdf}
+\caption{Training-box-width analysis. (a) Centre AP at the fixed primary radius. (b) Centre AP versus matching radius. (c) Native prediction boxes and boxes rebuilt around their predicted centres, both scored against the common five-degree reference. Error bars are seed standard deviations; connected points are measured conditions, not an interpolation model.}\label{fig:width}
+\end{figure}\begin{writingguide}{已确认：必须保留的发现}
+\item 5度在当前三个设置中取得最高主标准平均AP；框宽确实是值得认真选择的训练设置，不只是文件格式细节。
+\item 10像素下三档均值0.2729/0.2808/0.2780，差距明显缩小。不能将主标准的收益直接解释成全面更精细；均值接近也不等于证明等效。
+\item 3度模型原生框对公共5度参考框的AP很低，但中心AP不为零；保持中心重建5度预测框后框AP提高。区分中心表现与框几何匹配，不将重建框冒充原生输出。
+\item 贡献重点：量化框宽选择的影响，并观察这种影响随定位要求如何变化。末尾简要限定在当前三档与本数据，不能说5度普适最优。
+\end{writingguide}
+\evidenceindex{R2-A/B}{Keys: R2\_yolo\_box3, R1\_yolov8n, R2\_yolo\_box7; \path{per_job_all.json} native/standard fields, plus \path{radius_diagnostics.json}. \path{writing_materials/r2/START_HERE.txt}.}
+
+\evidenceindex{REF-R2}{Motivation: \cite{zhao2026typhoonsat}, PDF pp.5,13; closest model-side contrast: \cite{tian2026ofmad}, pp.6,8. Distinguish label-width variation from anchor parameterisation. See \path{writing_materials/references/evidence_index.json}.}

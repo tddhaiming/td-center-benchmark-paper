@@ -1,0 +1,7 @@
+B写作所需的完整入口
+主表val_summary.json；15条逐种子结果和105条候选AP在per_seed_comparison.json；选模绑定selected_models.json；验收acceptance.json。
+run_evidence包含远端A/B/D共12项的实际配置、逐轮日志、环境记录。用于核查方案变化，绝不能套入30轮主实验配置表。
+热图候选变化见heatmap_selection_grid.json及heatmap_candidate_grid.png，不能从选中分数下降直接断言训练损害模型。
+对比图为figures/S_training_recipes_val.pdf；候选曲线candidate_curves.png可作写作理解材料，不默认新增为正文主图。
+全部val，不是test；YOLO30轮参考为D的R3，不是负责人R1。90轮只作补充诊断，不运行历史新增test建议。
+原始日志允许解释观察到的loss/AP变化，不支持未经验证的唯一成因判断。训练轮次、学习率日程、选模网格变化要分清。

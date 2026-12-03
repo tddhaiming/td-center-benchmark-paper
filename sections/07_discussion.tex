@@ -1,2 +1,17 @@
 \section{Discussion}
-\draftnote{Connect the findings to practical choices: localisation tolerance, artificial supervision, and initialisation under a limited training budget. Then explain data selection, annotation policy, the limited test-group count, and training-recipe dependence. Keep material qualifications beside the corresponding result as well.}
+\begin{writingguide}{已基本确认：四部分结构，框宽启示是重点}
+\item 模型选择：主标准下Faster R-CNN与热图平均AP较高，严格定位下YOLO平均表现更好。解释不同定位要求下的方法选择依据；主标准仍是正式评价，严格标准补充精细定位表现。不要编造架构机制。
+\item 训练框选择（重点）：中心转为框时，框宽不仅是数据准备细节，会影响中心检测。5度在当前三档中主指标最好，严格定位下差距缩小；不能解释为所有精度要求下都有同样收益。联系已有固定框局限的讨论，突出我们新增的具体对照证据。
+\item 预训练与训练预算：先说明三个数据量条件下预训练的具体收益，再用90轮诊断说明RT-DETR三个种子均改善、其他方法未一致改善；增加轮数不是通用补救办法。不重新排名，也不将变化全归因轮数。
+\item 最后短段交代适用范围：既定预算配置而非架构性能上限，以及单份数据、已标注样本等范围。不扩成主要发现或大篇幅自我否定。两套YOLO差异放R3附近，这里不重复展开。
+\item 不复述整张结果表；将三组结果联系到实际选择。结构与重心已认可，具体段落措辞由作者组织。
+\end{writingguide}
+\evidenceindex{D1--D3}{Main findings: \path{writing_materials/r1/START_HERE.txt}, \path{writing_materials/r2/START_HERE.txt}, \path{writing_materials/r3/START_HERE.txt}. Prior work: \path{writing_materials/intro/START_HERE.txt}.}
+\begin{writingguide}{90轮诊断的必要事实与末尾说明}
+\item RT-DETR验证平均AP由0.3416至0.5441；详细数字放附录。热图旧方案选中的部分轮次不在新候选中，不能仅凭新选中分数下降判定长训练损害模型。
+\item 90轮是验证集训练方案诊断，不能替换30轮测试结果；学习率日程与候选网格可能同时变化，不能称只改轮数的因果消融。准确交代，不反复铺陈。
+\item “主实验比较的是既定预算下的完整方法配置，而不是各架构能够达到的性能上限”只作末尾小声明，不写入主要发现或贡献。
+\end{writingguide}
+\evidenceindex{L1/L2}{Use \path{val_summary.json}, \path{per_seed_comparison.json} and \path{heatmap_selection_grid.json}. \path{writing_materials/long_training/START_HERE.txt}.}
+
+\evidenceindex{REF-D}{Connect box-width findings to \cite{zhao2026typhoonsat,tian2026ofmad}; connect transfer-learning findings to \cite{wang2023transfer}. The 90-epoch observations are supported by our logs, not by these citations. Evidence locations: \path{writing_materials/references/evidence_index.json}.}

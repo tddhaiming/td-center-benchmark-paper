@@ -1,9 +1,23 @@
 \section{Introduction}
-\draftnote{Proposed narrative, not a final introduction. Explain why locating a centre in a full-view infrared image is useful; distinguish this task from correcting an already available centre estimate.}
-This study compares centre-localisation methods on a common single-frame infrared dataset. It examines model choice, artificial training-box width, and the interaction of training-set size with initialisation under the specified training budget.
-\begin{enumerate}
-\item R1: How do the compared methods perform under a shared centre-based evaluation, and how does the comparison vary with localisation tolerance?
-\item R2: How does the width of an artificial training box affect centre localisation when the evaluation rule is held fixed?
-\item R3: How do training-set size and initialisation affect performance under a fixed epoch budget?
-\end{enumerate}
-\draftnote{Frame contributions around empirical findings and a reproducible protocol. Dataset exclusivity has not been established.}
+\begin{writingguide}{已确认：引言的方向和重心}
+\item 围绕实际问题展开：在大范围单帧红外图中寻找热带低压中心；说明我们为何比较方法、训练框和初始化。不要以大量限制性声明开头。
+\item 相关工作融入引言文字；不单独做相关工作对照表或独立章节。这是负责人明确修改的安排。
+\item 明确承认已有检测、中心定位和数据集比较工作；比较任务条件与已有实验，不能拿不同数据集的论文分数直接宣称我们更强。
+\item 突出框宽实验的辨识度：中心标签转为训练框时，框宽选择如何影响中心检测；宽松标准下的收益是否延续到严格定位。不能将“云系边界模糊”本身作为新发现。
+\item 保留三个研究问题的完整地位：方法比较；训练框宽；数据量与初始化。框宽可重点突出，模型比较不是仅作背景。
+\item 第三部分的价值按负责人原意：确认已有经验在我们的大视场热带低压检测任务中是否成立，并给出具体收益。
+\item 措辞应自然、具体、有力度；不堆抽象术语，不把文章写成自我否定，也不虚构“首次”“全面领先”。
+\end{writingguide}
+\begin{writingguide}{组织建议，不是已锁定的段落模板}
+\item 可按背景、已有研究与任务差异、框监督问题、本文工作与发现组织；四段只是此前建议，段落数和具体句子由作者组织。
+\item 各引用必须对齐已核文献事实；正式引用已接入文末；具体说法必须对应下列依据卡，不能把文献审查记录本身作为论文引用。
+\end{writingguide}
+\evidenceindex{I1--I4}{Literature evidence: \path{literature_audit.txt}, \path{ofmad_review.txt}, \path{simmkd_review.txt}, \path{physics_enhanced_review.txt}. \path{writing_materials/intro/START_HERE.txt}.}
+
+\begin{writingguide}{引用安排：对应具体说法，不逐篇罗列摘要}
+\item 任务背景：弱气旋中心结构不清楚及已有多模型研究，引用\cite{wang2024physics,long2022centre}；说明前者使用局部裁剪、历史信息，不把它当成与我们的同条件比赛。
+\item 检测与中心联合建模：引用\cite{feng2024simmkd,tian2026ofmad,he2025tge}，分别对应关键点联合表示、多帧光流/动态锚点、中心定位相关损失设计。不能说前人忽略中心。
+\item 框宽动机：引用\cite{zhao2026typhoonsat,tian2026ofmad}。已有固定框实践及其局限；我们的实证问题是固定模型下改变训练监督框宽，不声称首次发现边界模糊或已经实现自适应框。
+\item 数据量与初始化：引用\cite{wang2023transfer}，承认已有直接先例，再说明当前大视场TD候选检测下的验证与具体收益。
+\end{writingguide}
+\evidenceindex{REF-I}{Citation keys and claim boundaries: \path{writing_materials/references/evidence_index.json}. Local PDF pages: Long pp.5--10 (Table 3 p.8); Wang 2024 pp.1,3--5; SimMKD pp.2--4; TGE-YOLO pp.6--9; OFMAD pp.5--8; TyphoonSat pp.5,13; Wang and Li pp.6--8 (Table 3 p.8). BibTeX: \path{references.bib}.}

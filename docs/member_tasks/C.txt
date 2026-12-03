@@ -1,0 +1,18 @@
+主笔：数据评价方法与案例
+你只修改：sections/03_methods.tex, sections/10_diagnostics.tex
+
+必须读：
+writing_materials/methods/START_HERE.txt
+writing_materials/cases/START_HERE.txt
+图表入口（相对paper）：tables/model_config.tex; figures/cases_verified.pdf; figures/S_paired_differences.pdf
+原文引用：references.bib；writing_materials/references/evidence_index.json及依据卡.txt。
+全稿蓝色索引都能在paper内部找到；只写本人章节，其余内容帮助理解全局。
+
+重点：按已冻结划分、坐标、主半径、候选规则、AP和组bootstrap说明方法。核查标签范围时先看label_scope/READ_FIRST.txt、分类勘误及老师解释；不能称四条为确定漏标或全图完整标注，不能称已完成双人盲审。各模型配置由原负责人提供核对，不自行猜默认值。
+
+额外交付：本人模型配置核对说明；2至3条讨论要点；每段证据索引；未解决问题。
+C还要读取methods/label_scope/READ_FIRST.txt；B还要读取long_training/READ_FIRST.txt；D需要r3/two_yolo_baselines_review.txt；A需要paired_intervals.json和radius_diagnostics.json。
+评分审查脚本和案例脚本为追溯参考，不要求你运行。若重新生成案例会需要原始图像，当前写作已有成图，不缺这项输入。
+论文全文不在包里；七篇领域论文的来源、DOI、页码和摘要依据齐全。需要进一步阅读全文时按DOI或向负责人要组内原PDF，不把审查摘要伪装成你已读完整全文。
+
+GitHub交付：在writing/C分支修改本人sections文件；提纲、讨论要点、配置核对和问题放docs/member_returns/C/。新增引用单列added_references.bib，不改共享文献库。参考docs/member_return_template.txt。

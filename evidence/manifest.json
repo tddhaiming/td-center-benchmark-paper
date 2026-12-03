@@ -53,5 +53,20 @@
     "repository_path": "figures/supplement90_recipe.png",
     "source_relative_to_reviews": "supplement_final_intake_20261201_01/Fig1_recipe_comparison.png",
     "sha256": "97cc5b3010920dbf5e28caf6f83608216a659d1332422ce9ac60bdcbfc2fcd10"
+  },
+  {
+    "repository_path": "evidence/paper_preparation/configuration_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/configuration_audit.json",
+    "sha256": "9497efbf81f923c8198a705c90df2b0d05502ba0da77367100dbc1249a658f82"
+  },
+  {
+    "repository_path": "evidence/paper_preparation/case_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/case_audit.json",
+    "sha256": "7511654d71e86c020c2820b1b65f3aa31021c8db2e519dd5d22720d236503a33"
+  },
+  {
+    "repository_path": "evidence/paper_preparation/r2_r3_configuration_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/r2_r3_configuration_audit.json",
+    "sha256": "c94756026115fb7e7a9b7808afbf2e4c1b346bd71dd2229908cce143ada2c48a"
   }
 ]

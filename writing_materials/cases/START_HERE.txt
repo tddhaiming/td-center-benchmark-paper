@@ -1,0 +1,1 @@
+C1固定seed06四类选例：case_audit.json记录重放规则成功、原图hash及每模型TP/FN/未匹配。图figures/cases_verified.pdf。不靠案例宣称物理成因。audit_cases.py需负责人原始数据与预测归档；队友写作可直接使用核查结果，无需运行。

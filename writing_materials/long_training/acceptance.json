@@ -1,0 +1,130 @@
+{
+  "A": {
+    "status": "ACCEPTED_TRAINVAL_FINAL",
+    "role": "A",
+    "stage": "final",
+    "package_sha256": "bd7051be70a4f523b8d75ee872bad28c88cc45b8658ec4d4674f205c8adeb311",
+    "seed06_bindings": {
+      "SUP_A_frcnn_coco_s06_e90": "b0e7b23e6009a560e45df02a9de50248c1e11af5548f7ad8754f349f629e8e73",
+      "SUP_A_frcnn_coco_s07_e90": "3fe0b7727833c509aecb42bce211ca407ac79dd0f87ce21fcee918369a27d22e",
+      "SUP_A_frcnn_coco_s22_e90": "d816f70d82c2f139a41ee121d6daaa3ff510262468c1cc5ce8203755a6e4d5c1"
+    },
+    "return_sha256": "7eaedecca7841414b5768fff5668d1c13f990c708b6e3e49d02af58dbb5377ea",
+    "weights_remain_with_member": true,
+    "original_source": "/Volumes/SanDiskE61/SSAproject/1201/RETURN_A_final(1).zip",
+    "original_sha256": "7eaedecca7841414b5768fff5668d1c13f990c708b6e3e49d02af58dbb5377ea",
+    "manual_review": [
+      {
+        "job": "SUP_A_frcnn_coco_s06_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": true
+      },
+      {
+        "job": "SUP_A_frcnn_coco_s07_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      },
+      {
+        "job": "SUP_A_frcnn_coco_s22_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      }
+    ],
+    "receipt_files": 69,
+    "remote_weights_independently_loaded": false
+  },
+  "B": {
+    "status": "ACCEPTED_TRAINVAL_FINAL",
+    "role": "B",
+    "stage": "final",
+    "package_sha256": "fc43fe0252c187b2199bdb6bd53313e5004d0a5be194ca09cbd335ca6a72492e",
+    "seed06_bindings": {
+      "SUP_B_rtdetr_coco_s06_e90": "a39a6f675691503da681c9354264e4d4783001b1c6bcb52ca5ebe91afca771b8",
+      "SUP_B_rtdetr_coco_s07_e90": "5eb78263c92a00b8fc240ef0a389e3c8c157602772c307787e67650ba2e59b4c",
+      "SUP_B_rtdetr_coco_s22_e90": "acdcbc143794a4ca2846775f00ef7c8b5da4facbbd668d2ad6b3554eb6ebfc69"
+    },
+    "return_sha256": "dd267c582184892bbfb4898718672f47970f084f76ed6b185c2148f7bff0c231",
+    "weights_remain_with_member": true,
+    "original_source": "/Volumes/SanDiskE61/SSAproject/1201/RETURN_B_final.zip",
+    "original_sha256": "dd267c582184892bbfb4898718672f47970f084f76ed6b185c2148f7bff0c231",
+    "manual_review": [
+      {
+        "job": "SUP_B_rtdetr_coco_s06_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": true
+      },
+      {
+        "job": "SUP_B_rtdetr_coco_s07_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      },
+      {
+        "job": "SUP_B_rtdetr_coco_s22_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      }
+    ],
+    "receipt_files": 75,
+    "remote_weights_independently_loaded": false
+  },
+  "D": {
+    "status": "ACCEPTED_TRAINVAL_FINAL",
+    "role": "D",
+    "stage": "final",
+    "package_sha256": "4265ebff46bcf2ccb27e53caf36c2adbcf61a5413f90517f0672ec8361f146c6",
+    "seed06_bindings": {
+      "SUP_D_yolo_coco_s06_e90": "94e32855a52ee934086ffad0e76f49c8863836bf84973e3abafcc9d990156855",
+      "SUP_D_yolo_coco_s07_e90": "7409b8980676bfc7d5110574520eac6c792606b88d75c35729a5d0c076026b39",
+      "SUP_D_yolo_coco_s22_e90": "17e0d9882527ea1dc3cf579bff1a05100c6aaf754be1ddede2aa5d89b34f879f",
+      "SUP_D_yolo_random_s06_e90": "bc375271337fef08864909b41f4f3b1ebc875c6f1ff45eecc98c9fadcf72f13c",
+      "SUP_D_yolo_random_s07_e90": "c6b3181715af796ce6db71064f0b172342374b034b47eacf910cf4e7797894e2",
+      "SUP_D_yolo_random_s22_e90": "f82f112f5c47da2576e95b2396b7a82192ab8cbce29e134292e83301f29a7750"
+    },
+    "return_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+    "weights_remain_with_member": true,
+    "original_source": "/Volumes/SanDiskE61/SSAproject/1201/RETURN_D_final.zip",
+    "original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+    "manual_review": [
+      {
+        "job": "SUP_D_yolo_coco_s06_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": true
+      },
+      {
+        "job": "SUP_D_yolo_coco_s07_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      },
+      {
+        "job": "SUP_D_yolo_coco_s22_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      },
+      {
+        "job": "SUP_D_yolo_random_s06_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": true
+      },
+      {
+        "job": "SUP_D_yolo_random_s07_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      },
+      {
+        "job": "SUP_D_yolo_random_s22_e90",
+        "trace_config_and_initialization": "PASS",
+        "seed06_preserved": null
+      }
+    ],
+    "receipt_files": 144,
+    "remote_weights_independently_loaded": false
+  },
+  "Lead": {
+    "status": "ACCEPTED_TRAINVAL_FINAL",
+    "jobs": 3,
+    "candidate_predictions_recomputed": 21,
+    "local_weight_hashes_checked": true,
+    "reload_evidence_checked": true,
+    "new_test_used": false
+  }
+}

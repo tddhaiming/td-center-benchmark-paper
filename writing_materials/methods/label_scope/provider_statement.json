@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-26",
+  "source": "user-relayed dataset-provider explanation; not independently verified physical anomaly",
+  "verbatim": "2003的这四个时刻主要是考虑轨迹资料里的首个30节风速最大半径的值异常（因为最开始是考虑用风速半径来框定目标），并且确实在边缘，所以没有进行标注",
+  "affected_storm": "NWP2003 SINLAKU",
+  "affected_times_UTC": [
+    "2020073100",
+    "2020073106",
+    "2020073112",
+    "2020073118"
+  ],
+  "scope": "four train storm-times only",
+  "status": "INTENTIONAL_EXCLUSION_REASON_EXPLAINED",
+  "field_interpretation": {
+    "first_nonblank_30kt_radius_time": "2020080100",
+    "grade_at_that_time": 3,
+    "KLLLL": "30600",
+    "direction_code": 3,
+    "longest_radius_nm": 600,
+    "shortest_radius_nm": 200,
+    "format_source": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html"
+  },
+  "not_established": [
+    "600 nm is a physical or archive error",
+    "center coordinates are invalid",
+    "all 52 flags are resolved",
+    "an exhaustive machine-executable exclusion rule",
+    "original unmatched-prediction penalties are scientifically appropriate for all TDs"
+  ],
+  "training_approval_emitted": false
+}

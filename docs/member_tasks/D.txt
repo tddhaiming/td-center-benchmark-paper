@@ -1,0 +1,18 @@
+主笔：数据量与初始化
+你只修改：sections/06_data_initialisation.tex
+
+必须读：
+writing_materials/r3/START_HERE.txt
+writing_materials/methods/START_HERE.txt
+图表入口（相对paper）：figures/F_data_initialisation.pdf; tables/T_data_init.tex
+原文引用：references.bib；writing_materials/references/evidence_index.json及依据卡.txt。
+全稿蓝色索引都能在paper内部找到；只写本人章节，其余内容帮助理解全局。
+
+重点：R3是D同设备独立18项，不是旧15项复用负责人基线。价值是确认已有经验在当前任务成立并量化收益。两套YOLO差异要简述，不能确定归因硬件或随机性；数据增多与更新数同时增加，不能把全部收益归因数据量。
+
+额外交付：本人模型配置核对说明；2至3条讨论要点；每段证据索引；未解决问题。
+C还要读取methods/label_scope/READ_FIRST.txt；B还要读取long_training/READ_FIRST.txt；D需要r3/two_yolo_baselines_review.txt；A需要paired_intervals.json和radius_diagnostics.json。
+评分审查脚本和案例脚本为追溯参考，不要求你运行。若重新生成案例会需要原始图像，当前写作已有成图，不缺这项输入。
+论文全文不在包里；七篇领域论文的来源、DOI、页码和摘要依据齐全。需要进一步阅读全文时按DOI或向负责人要组内原PDF，不把审查摘要伪装成你已读完整全文。
+
+GitHub交付：在writing/D分支修改本人sections文件；提纲、讨论要点、配置核对和问题放docs/member_returns/D/。新增引用单列added_references.bib，不改共享文献库。参考docs/member_return_template.txt。

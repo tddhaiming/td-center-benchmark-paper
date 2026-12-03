@@ -1,3 +1,11 @@
 \begin{abstract}
-\draftnote{Write the abstract after the main results and their interpretation have been reviewed. State the task, common evaluation, three research questions, and supported findings. Do not claim a new architecture or state-of-the-art performance.}
+\begin{writingguide}{已确认：摘要最后写，主要篇幅留给实验发现}
+\item 交代任务：大视场单帧红外图中的热带低压中心检测；需要选择模型，并确定如何把中心标注转换为训练框。
+\item 概括工作：同一数据划分和评价流程下比较四类方法，开展框宽、数据量与初始化对照，使用三个随机种子。
+\item 发现为主体：模型相对表现随定位要求变化；5度框在当前三档中主指标最好；预训练在三档数据量下均有收益。框宽作为最突出的具体结果。
+\item 收束价值：为此类任务的方法选择和训练设置提供具体实验依据。
+\item 只选一到两个支撑重点的数字，待正文图表最终核定后选定；不堆四个模型分数，也不只挑最好看的数字。
+\item 不展开90轮诊断、两套YOLO差异或预算声明；不用“首次”“全面领先”“最佳架构”。这是内容安排，非可直接照抄的摘要；具体措辞、字数及关键词待撰写。
+\end{writingguide}
+\evidenceindex{A}{Use the confirmed R1/R2/R3 tables and evidence below; no independent numbers or new claims in the abstract.}
 \end{abstract}

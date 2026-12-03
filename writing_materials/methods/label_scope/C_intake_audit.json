@@ -1,0 +1,442 @@
+{
+  "date": "2026-11-25",
+  "gates": {
+    "D": {
+      "source_filename": "GATE.json",
+      "status": "ENVIRONMENT_GATE_ACCEPTED_TRAINING_HOLD",
+      "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+      "package_sha256": "4265ebff46bcf2ccb27e53caf36c2adbcf61a5413f90517f0672ec8361f146c6",
+      "checks": [
+        {
+          "initialization": "coco",
+          "asset_match": true
+        },
+        {
+          "initialization": "random",
+          "asset_match": true
+        }
+      ]
+    },
+    "A": {
+      "source_filename": "GATE(1).json",
+      "status": "ENVIRONMENT_GATE_ACCEPTED_TRAINING_HOLD",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "package_sha256": "bd7051be70a4f523b8d75ee872bad28c88cc45b8658ec4d4674f205c8adeb311",
+      "checks": [
+        {
+          "initialization": "coco",
+          "asset_match": true
+        }
+      ]
+    }
+  },
+  "C": {
+    "receipt_files": 16,
+    "hashes_pass": true,
+    "package_match": true,
+    "fixed_samples": 48,
+    "scope_flags": 52,
+    "reproduction": {
+      "scope_recomputed.json": true,
+      "metric_recomputed.json": true,
+      "metric_12_image_trace.json": true
+    },
+    "numeric_tolerance": {
+      "absolute": 1e-12,
+      "relative": 1e-12,
+      "max_difference": 5.684341886080802e-14
+    },
+    "metrics_jobs": 12,
+    "max_AP_difference": 4.440892098500626e-16,
+    "status": "ACCEPTED_WITH_MINOR_CORRECTION_DATA_SCOPE_UNRESOLVED",
+    "double_review": "not completed; not represented as passed"
+  },
+  "full_track_check": {
+    "source_hash_match": true,
+    "all_excerpt_rows_verified": true,
+    "named_prior_TS_found": 0,
+    "flag_history": [
+      {
+        "image_id": "train_673c7e882fff9775",
+        "timestamp": "2016080212",
+        "storm": "NWP1604",
+        "first_TS_or_stronger": "2016073006",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_1cd0fda57b10bf97",
+        "timestamp": "2016080218",
+        "storm": "NWP1604",
+        "first_TS_or_stronger": "2016073006",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_1e9ffbc3c210da3c",
+        "timestamp": "2016090512",
+        "storm": "NWP1612",
+        "first_TS_or_stronger": "2016090100",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_8abbfea6a59d0d1a",
+        "timestamp": "2016092812",
+        "storm": "NWP1617",
+        "first_TS_or_stronger": "2016092318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_da69d058483c2875",
+        "timestamp": "2016092818",
+        "storm": "NWP1617",
+        "first_TS_or_stronger": "2016092318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_b66c093862e7513c",
+        "timestamp": "2016092900",
+        "storm": "NWP1617",
+        "first_TS_or_stronger": "2016092318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_b827a1caf3094597",
+        "timestamp": "2017090400",
+        "storm": "NWP1716",
+        "first_TS_or_stronger": "2017083118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_73df4c00314aefd9",
+        "timestamp": "2017090406",
+        "storm": "NWP1716",
+        "first_TS_or_stronger": "2017083118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_2465b0740e1966bf",
+        "timestamp": "2018072212",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_34353410a50bb961",
+        "timestamp": "2018072218",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_dca81264ae39c508",
+        "timestamp": "2018072300",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_b6d2423c0759e56e",
+        "timestamp": "2018072306",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_713b56b5d7b9dc6a",
+        "timestamp": "2018072318",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_713b56b5d7b9dc6a",
+        "timestamp": "2018072318",
+        "storm": "NWP1810",
+        "first_TS_or_stronger": "2018071812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_f4bde416c74b2aa4",
+        "timestamp": "2018072400",
+        "storm": "NWP1809",
+        "first_TS_or_stronger": "2018071700",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_f4bde416c74b2aa4",
+        "timestamp": "2018072400",
+        "storm": "NWP1810",
+        "first_TS_or_stronger": "2018071812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_8551145ada49635e",
+        "timestamp": "2018072406",
+        "storm": "NWP1810",
+        "first_TS_or_stronger": "2018071812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_bcd5cecf664f449e",
+        "timestamp": "2018081400",
+        "storm": "NWP1814",
+        "first_TS_or_stronger": "2018080800",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_d210f2a1b6f8148b",
+        "timestamp": "2018081406",
+        "storm": "NWP1814",
+        "first_TS_or_stronger": "2018080800",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_8011d93110b370ce",
+        "timestamp": "2018081412",
+        "storm": "NWP1814",
+        "first_TS_or_stronger": "2018080800",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_691138118415813e",
+        "timestamp": "2018081418",
+        "storm": "NWP1814",
+        "first_TS_or_stronger": "2018080800",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_1cf3f29163b6f8af",
+        "timestamp": "2018081500",
+        "storm": "NWP1814",
+        "first_TS_or_stronger": "2018080800",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_1cf3f29163b6f8af",
+        "timestamp": "2018081500",
+        "storm": "NWP1815",
+        "first_TS_or_stronger": "2018081112",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_0bcfa13cc17d401d",
+        "timestamp": "2018081506",
+        "storm": "NWP1815",
+        "first_TS_or_stronger": "2018081112",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_8c14297e4e9c49dc",
+        "timestamp": "2018081512",
+        "storm": "NWP1815",
+        "first_TS_or_stronger": "2018081112",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_8c14297e4e9c49dc",
+        "timestamp": "2018081512",
+        "storm": "NWP1817",
+        "first_TS_or_stronger": "2018081318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_fb322eb2792fb9b6",
+        "timestamp": "2018081518",
+        "storm": "NWP1817",
+        "first_TS_or_stronger": "2018081318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_bde830a108b087f2",
+        "timestamp": "2018081612",
+        "storm": "NWP1817",
+        "first_TS_or_stronger": "2018081318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_87f7f4bde4d239fe",
+        "timestamp": "2018081618",
+        "storm": "NWP1817",
+        "first_TS_or_stronger": "2018081318",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_ba62f2627441470a",
+        "timestamp": "2018081800",
+        "storm": "NWP1818",
+        "first_TS_or_stronger": "2018081506",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_b2186c191cf9dee3",
+        "timestamp": "2018081806",
+        "storm": "NWP1818",
+        "first_TS_or_stronger": "2018081506",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_b5fbe629be64698e",
+        "timestamp": "2018111800",
+        "storm": "NWP1827",
+        "first_TS_or_stronger": "2018111706",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_9c60a4081c3500e7",
+        "timestamp": "2019091700",
+        "storm": "NWP1916",
+        "first_TS_or_stronger": "2019091500",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_74bb29330c2afffa",
+        "timestamp": "2019111100",
+        "storm": "NWP1924",
+        "first_TS_or_stronger": "2019110518",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "train_585fe5b5627d8b6c",
+        "timestamp": "2020073100",
+        "storm": "NWP2003",
+        "first_TS_or_stronger": "2020080100",
+        "prior_TS_or_stronger": false
+      },
+      {
+        "image_id": "train_dcb9c31544864826",
+        "timestamp": "2020073106",
+        "storm": "NWP2003",
+        "first_TS_or_stronger": "2020080100",
+        "prior_TS_or_stronger": false
+      },
+      {
+        "image_id": "train_f5a6c5e46d8b19b5",
+        "timestamp": "2020073112",
+        "storm": "NWP2003",
+        "first_TS_or_stronger": "2020080100",
+        "prior_TS_or_stronger": false
+      },
+      {
+        "image_id": "train_1785f31c8f63412e",
+        "timestamp": "2020073118",
+        "storm": "NWP2003",
+        "first_TS_or_stronger": "2020080100",
+        "prior_TS_or_stronger": false
+      },
+      {
+        "image_id": "train_3448d4e85497382e",
+        "timestamp": "2020110706",
+        "storm": "NWP2020",
+        "first_TS_or_stronger": "2020110218",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_a27af5228c44bd86",
+        "timestamp": "2024081206",
+        "storm": "NWP2405",
+        "first_TS_or_stronger": "2024080718",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_f709c38fccde31b8",
+        "timestamp": "2024081212",
+        "storm": "NWP2405",
+        "first_TS_or_stronger": "2024080718",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_98e59322ab7c2e12",
+        "timestamp": "2024081218",
+        "storm": "NWP2405",
+        "first_TS_or_stronger": "2024080718",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_6c938049c77ee0bc",
+        "timestamp": "2024082100",
+        "storm": "NWP2409",
+        "first_TS_or_stronger": "2024081812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_ab97f4dfaed6c679",
+        "timestamp": "2024082106",
+        "storm": "NWP2409",
+        "first_TS_or_stronger": "2024081812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_9b6fe6e665323427",
+        "timestamp": "2024082112",
+        "storm": "NWP2409",
+        "first_TS_or_stronger": "2024081812",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_3a277e33a92e1de3",
+        "timestamp": "2024083112",
+        "storm": "NWP2410",
+        "first_TS_or_stronger": "2024082118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_80e7f4120aa6704d",
+        "timestamp": "2024083118",
+        "storm": "NWP2410",
+        "first_TS_or_stronger": "2024082118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_78c4f9f77b6c545b",
+        "timestamp": "2024090100",
+        "storm": "NWP2410",
+        "first_TS_or_stronger": "2024082118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_2a0855919aef7246",
+        "timestamp": "2024090112",
+        "storm": "NWP2410",
+        "first_TS_or_stronger": "2024082118",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_6d836d9b1310910a",
+        "timestamp": "2024092700",
+        "storm": "NWP2416",
+        "first_TS_or_stronger": "2024092406",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_9ea56dd0775bcbf9",
+        "timestamp": "2024092706",
+        "storm": "NWP2416",
+        "first_TS_or_stronger": "2024092406",
+        "prior_TS_or_stronger": true
+      },
+      {
+        "image_id": "val_1ec269cd98c3c174",
+        "timestamp": "2024092712",
+        "storm": "NWP2416",
+        "first_TS_or_stronger": "2024092406",
+        "prior_TS_or_stronger": true
+      }
+    ],
+    "class_separated_counts": {
+      "train": {
+        "grade3_4_5_9_records": 373,
+        "grade6_ET_records": 69,
+        "grade3_4_5_9_images": 320,
+        "grade6_ET_images": 69
+      },
+      "val": {
+        "grade3_4_5_9_records": 67,
+        "grade6_ET_records": 7,
+        "grade3_4_5_9_images": 46,
+        "grade6_ET_images": 7
+      }
+    }
+  },
+  "training_release": false,
+  "test_used": false,
+  "decision": "No approval emitted: provider selection rule and four NWP2003 cases unresolved"
+}

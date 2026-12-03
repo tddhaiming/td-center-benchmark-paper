@@ -1,0 +1,18 @@
+主笔：四模型比较
+你只修改：sections/04_model_comparison.tex
+
+必须读：
+writing_materials/r1/START_HERE.txt
+writing_materials/methods/START_HERE.txt
+图表入口（相对paper）：figures/F_model_tolerance.pdf; tables/main30_r1.tex; figures/S_paired_differences.pdf
+原文引用：references.bib；writing_materials/references/evidence_index.json及依据卡.txt。
+全稿蓝色索引都能在paper内部找到；只写本人章节，其余内容帮助理解全局。
+
+重点：写四个模型的总体比较，不只写Faster R-CNN。区分主标准和严格容差，AP不是准确率。Faster/热图均值领先但区间跨零，不称稳定胜出；不猜模型架构导致差异的物理机制。
+
+额外交付：本人模型配置核对说明；2至3条讨论要点；每段证据索引；未解决问题。
+C还要读取methods/label_scope/READ_FIRST.txt；B还要读取long_training/READ_FIRST.txt；D需要r3/two_yolo_baselines_review.txt；A需要paired_intervals.json和radius_diagnostics.json。
+评分审查脚本和案例脚本为追溯参考，不要求你运行。若重新生成案例会需要原始图像，当前写作已有成图，不缺这项输入。
+论文全文不在包里；七篇领域论文的来源、DOI、页码和摘要依据齐全。需要进一步阅读全文时按DOI或向负责人要组内原PDF，不把审查摘要伪装成你已读完整全文。
+
+GitHub交付：在writing/A分支修改本人sections文件；提纲、讨论要点、配置核对和问题放docs/member_returns/A/。新增引用单列added_references.bib，不改共享文献库。参考docs/member_return_template.txt。

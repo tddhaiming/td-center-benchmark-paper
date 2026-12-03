@@ -1,0 +1,46 @@
+{
+  "status": "UNRESOLVED_WITH_EVIDENCE",
+  "reviewer": "成员 C 本地辅助复核（单一初审记录）",
+  "findings": [
+    {
+      "issue": "经纬度和点标签的名义网格",
+      "evidence": [
+        "evidence/课程原文相关页.txt",
+        "evidence/标签核查结论.md",
+        "work/evidence/scope_recomputed.json"
+      ],
+      "conclusion": "课程摘录第11页给出109–179°E、15°S–55°N、640×640及约0.11°/px，第14页说明TD_center源于Best Track。连续边界假设下 x=(lon−109)×640/70，y=(55−lat)×640/70，1024点最大欧氏残差0.0003879 px。以细网格算出的间隔为0.109375°/px。",
+      "impact": "坐标一致性足以支持640原图像素的评价。27.43 px相当于该网格下约3°的坐标差量。",
+      "unresolved": "只拿到课程摘录及声明原SHA，工作区未检出原课件或完整原始 bst_all.txt。生成投影、像素中心/边界、真实导航及时间插值规则待数据制作者核准。"
+    },
+    {
+      "issue": "像素距离与地理距离",
+      "evidence": [
+        "evidence/课程原文相关页.txt",
+        "work/evidence/解释与负责人待确认.txt"
+      ],
+      "conclusion": "名义等经纬网格在经度方向的地面距离随纬度变化。在近似球面上，局部东西向尺度随 cos(latitude) 改变，方位和纬度都影响相同像素矢量对应的地面距离。",
+      "impact": "本次使用px，避免给单一精确km因子。若取得成图导航，逐点逆投影到经纬度后计算球面或椭球距离并注明方法。",
+      "unresolved": "缺少原投影、地理配准控制点和像素中心约定，不能核准物理距离。"
+    },
+    {
+      "issue": "原 COCO 偏移与当前训练用框",
+      "evidence": [
+        "evidence/标签核查结论.md",
+        "work/evidence/scope_recomputed.json",
+        "canonical_trainval/manifest_train.json"
+      ],
+      "conclusion": "历史资料记录原COCO的1018个目标横纵各偏约+4.571 px，此源框未随包给出，无法独立重查。当前公共清单的全部5°重建并裁边框已复算，与点推导一致，16个训练框发生裁边，验证为0。",
+      "impact": "旧点评价以TD_center为准。裁边框几何中心可内移，记录为边缘框监督的已知性质。",
+      "unresolved": "需提供原COCO标注和生成脚本才能追查约半度偏移的原因。"
+    }
+  ],
+  "unresolved": [
+    "负责人转问数据制作者确认成图、坐标、时间和旧 COCO 源框。"
+  ],
+  "evidence_files": [
+    "work/evidence/scope_recomputed.json",
+    "work/evidence/recompute.py",
+    "work/evidence/解释与负责人待确认.txt"
+  ]
+}

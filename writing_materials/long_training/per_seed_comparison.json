@@ -1,0 +1,1001 @@
+[
+  {
+    "role": "A",
+    "family": "Faster R-CNN (COCO)",
+    "seed": 6,
+    "job": "SUP_A_frcnn_coco_s06_e90",
+    "reference30_job": "R1_frcnn_mobilenet_s06",
+    "AP30": 0.6219095161940277,
+    "AP90": 0.6635350511484704,
+    "delta": 0.04162553495444277,
+    "old_epoch": 6,
+    "new_epoch": 16,
+    "last_AP": 0.5783959295264037,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.3859373053488378,
+        "weight": "weights/epoch_001.pt",
+        "weight_sha256": "58e45a6d3fdd5679935b954fb93673421e36e10c26ad9c6dc2f60f687d1fef04",
+        "prediction_sha256": "bfc1a2a41e4d37f9b33985f0a9305d3b6e82787f40b0dd9a2d0559fad994a30d"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.6635350511484704,
+        "weight": "weights/epoch_016.pt",
+        "weight_sha256": "cdead8d2b7ae6d414348a5b502031295d3dadf68037a44ad910a1bb8ffc8add6",
+        "prediction_sha256": "dd67ec522281f6256792e7fb11c8c5f5f781386eb234e8e67b3665fc24a2d914"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.5653270379318112,
+        "weight": "weights/epoch_031.pt",
+        "weight_sha256": "95b4eb450f49f298580a77c1a341ee1b39e780078cc8ceaf70ab45c90e1356fa",
+        "prediction_sha256": "44883d89adde99dabb377a65e59eb121573615464e8956a75385f3f0caa977be"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.5832792150895331,
+        "weight": "weights/epoch_046.pt",
+        "weight_sha256": "d1cf09b3c4c9682c1d71646f3bc4d174db1f332c7545d11e9659ebce2d41d78e",
+        "prediction_sha256": "c6792290c25a9ad88a4a0b3a733eb78f205141999e09f2063c38ceca4b133666"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.5928470629728575,
+        "weight": "weights/epoch_061.pt",
+        "weight_sha256": "31e8bf6da02310af0bc13e083382f333527eaeb9a5dede2ce077b550e8afa5c6",
+        "prediction_sha256": "cbd94fb59aebbe3014b010e21394ef5035dcf0ab0db5f30df22efa4ce9a727b7"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5746469954280384,
+        "weight": "weights/epoch_076.pt",
+        "weight_sha256": "e6a579cbb3a06f6fb8f513c7d8d98dbd8354a6b1544033d85692f8249eedb20f",
+        "prediction_sha256": "e8719e4a8787463388cbe95fc9a24556bef45737f6cff89f5d0496bc373674e3"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5783959295264037,
+        "weight": "weights/epoch_090.pt",
+        "weight_sha256": "ca2f42adcbd3b79302b90f9e8446b79b164d4488c8f2dbb21f91e244affc5d50",
+        "prediction_sha256": "e0e277fd738d49eac9c76c3c1a590de5a9f71f0b66f4f03639436af85f1c86a1"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 1740.0,
+    "first_loss": 0.30368927859321787,
+    "last_loss": 0.06953756502588038
+  },
+  {
+    "role": "A",
+    "family": "Faster R-CNN (COCO)",
+    "seed": 7,
+    "job": "SUP_A_frcnn_coco_s07_e90",
+    "reference30_job": "R1_frcnn_mobilenet_s07",
+    "AP30": 0.6634912302000552,
+    "AP90": 0.6084031623640438,
+    "delta": -0.05508806783601139,
+    "old_epoch": 6,
+    "new_epoch": 61,
+    "last_AP": 0.5686421715989802,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.44376450219107644,
+        "weight": "weights/epoch_001.pt",
+        "weight_sha256": "f39c06a5fdf2f7fdaa3929503a19a260cb8eca65a6e9567bf6159a27a1016439",
+        "prediction_sha256": "61938d0738d1ea9175b2d5c50fbdf37942a9aa4edd3fdc46c83d7801cdf256af"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.606583545688236,
+        "weight": "weights/epoch_016.pt",
+        "weight_sha256": "449b0a44fcd57be6fcf532c486a59dd3bfa1cec5da99e8569b2b5f17bd2bea44",
+        "prediction_sha256": "4e9d2054141b39714ddf94c36a68bcb1518dc8b82539e046cce38a77fa7defdc"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.5778109241329686,
+        "weight": "weights/epoch_031.pt",
+        "weight_sha256": "19d96fbb5804ea23cd48169ac548cc6bef176d00da47122bdaca06083db6b208",
+        "prediction_sha256": "5237fbf6dc77b7a3640106fee5024c233194c525a6a0025bfd33b9fa537ed038"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.5563142512431782,
+        "weight": "weights/epoch_046.pt",
+        "weight_sha256": "7a1f65ca69457840565b6f1f491d6f377ff0f30c9506e06574ca4bdc0921ca3c",
+        "prediction_sha256": "f7cbfc600d046ecea92c55c1cda1e3ec4c6f99f486b5cb7786e028cde26c5032"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.6084031623640438,
+        "weight": "weights/epoch_061.pt",
+        "weight_sha256": "0c764491e8727aca7f4ea32efb94eff66127bb49c1ca1a384431e8c83c20b0e5",
+        "prediction_sha256": "907dcc32cc890c1863a82fea5d5172e75dd74cdc51e31e2f91f66dbf960e4323"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5718691956666182,
+        "weight": "weights/epoch_076.pt",
+        "weight_sha256": "1256537dbd09e8c2a88a5fbfb66764d712d8b936235640f9eaa1dce1e83396ba",
+        "prediction_sha256": "ccfa8965b40f5e79eff45777a6fe94b6b2523e1e1e9a91b91c9355b2f2922b54"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5686421715989802,
+        "weight": "weights/epoch_090.pt",
+        "weight_sha256": "3dc394969d40059b0cb80ff33256079c96c6f2bfe303985d25f013c51165b3dd",
+        "prediction_sha256": "2b501ca898c19b552e27a69a8330e1d9aade267d85fca1a346c07cd2de529ad9"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 1732.2029999999795,
+    "first_loss": 0.3026040982179068,
+    "last_loss": 0.05481290594778127
+  },
+  {
+    "role": "A",
+    "family": "Faster R-CNN (COCO)",
+    "seed": 22,
+    "job": "SUP_A_frcnn_coco_s22_e90",
+    "reference30_job": "R1_frcnn_mobilenet_s22",
+    "AP30": 0.6272461061454075,
+    "AP90": 0.6620993629045845,
+    "delta": 0.03485325675917694,
+    "old_epoch": 21,
+    "new_epoch": 46,
+    "last_AP": 0.6371120988858907,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.3986147726978922,
+        "weight": "weights/epoch_001.pt",
+        "weight_sha256": "aed656450d12017426fa6233a559180f6c4f66de686bcf368e87ac841e812125",
+        "prediction_sha256": "f783b6cc1e7ed19d4d617a92982ba41ab53f09db92e95e30db166ba71b1a93db"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.6092758425633347,
+        "weight": "weights/epoch_016.pt",
+        "weight_sha256": "47e00cde888d95a22dd8b783cb4a46dd51efba20bec44c029818d692d6b84433",
+        "prediction_sha256": "58a5762ef06c40d96a854f8df373a73b8b9ad0032b83f965d8cc4dfbd6c40b85"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.5874603252654607,
+        "weight": "weights/epoch_031.pt",
+        "weight_sha256": "8cc5c04a4857999d28c5f81249e549b3189ffbba1019ec9faa90e6adc56e19a4",
+        "prediction_sha256": "fee77b8e8bd740611efef7b43e933fe933eba14686f289f7f4fa4381bb71a403"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.6620993629045845,
+        "weight": "weights/epoch_046.pt",
+        "weight_sha256": "c896c68ac8acd6a9ea94c731cf5f215d7f6c1648319e4a0778e83fd6baa22ff2",
+        "prediction_sha256": "c3c4b93f6168e85554e0562158f817f7b136ea38970bcc465ab841814b313bd5"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.641756838713008,
+        "weight": "weights/epoch_061.pt",
+        "weight_sha256": "832c395d8cf6f9da01008aedede825024372f107dddcf8f7c2766b4a7f0c703d",
+        "prediction_sha256": "4dc9576e73df956c4faec6576b61f81e34013a96428f94105fdb378e4dcea624"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.6340983275621351,
+        "weight": "weights/epoch_076.pt",
+        "weight_sha256": "352fd16a2e0033ba21f761ca78034e3837718cb5ede1e6f434f06ff84b2b375f",
+        "prediction_sha256": "3e7b2a204b85fb04e1c1a35c4e8bdd7f92d72593a0697646c2a8be64acb55baf"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.6371120988858907,
+        "weight": "weights/epoch_090.pt",
+        "weight_sha256": "184fb071f9c18a27d0358f94df44562f4b7e4ae1c6ef9973a554919e4e159998",
+        "prediction_sha256": "e55d39da1022e265a9110d907651cc09b8bb163ba53cf2beeb8b2a8211190c6f"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 1733.0470000000205,
+    "first_loss": 0.2852705445278574,
+    "last_loss": 0.05871902057832038
+  },
+  {
+    "role": "B",
+    "family": "RT-DETR-L (COCO)",
+    "seed": 6,
+    "job": "SUP_B_rtdetr_coco_s06_e90",
+    "reference30_job": "R1_rtdetr_l_s06",
+    "AP30": 0.380146192748286,
+    "AP90": 0.5239962496011003,
+    "delta": 0.14385005685281427,
+    "old_epoch": 30,
+    "new_epoch": 76,
+    "last_AP": 0.5052559667465953,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.028211933587710833,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "5b813ab80d8f3f7af7ae6a4a906755aded3a784a2e00f08251bf99ae92dbd6f2",
+        "prediction_sha256": "987a818e0348ca68c14f2e89bf166d5c134ab1c109554a805f604598437dbabc"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.254608677842668,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "d3fb914377840af20b7270ee96f7b0bcf2dc99157829942d9f03ff16503a50e5",
+        "prediction_sha256": "47b439ccc82c1c833cbc6b6f6d92fba1903f42a0b03a11fdceabe89fa5143b7f"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.28660826855008814,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "fb67fa047b96a4b7f3b75b2682a3df2ea3b3b42d20ace2f697843d3a20aa0bcf",
+        "prediction_sha256": "a4aa49863c2ad7d86ed423a0b376fe4b1d5d2a799c37157dffca182b92fc134f"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.35377926243607966,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "0f7f3e5762a5fa383642d8a4b721c640171c345ce36d063ac34771a2ab0e3efe",
+        "prediction_sha256": "d06a933bebbd5f13b4a6048374e40740db92c9e22ce96cc44b5d017ec70f361b"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.31166673928060185,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "439d8e07c86919d22e1f5637c4c0752d1c5921ab49b89b3ddc82585f7322bfde",
+        "prediction_sha256": "571e796a96d12bba1c52ff0bf3e1539aa5e41d14bb4dcdf40f6af5b55492f22a"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5239962496011003,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "06b60f86cf8a9dcc9b8823ca7e48746203acfa12ab0217bfb8b17339bfd4a857",
+        "prediction_sha256": "a8a3537d335e0289136b87415dbf6f97aaf3843814a7c3875d2c176aa2d0bad8"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5052559667465953,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "4157e98abde8720c64365f6aa55a7e9936a54988944627c164fa999abc50248c",
+        "prediction_sha256": "dad65190b7469feff16653596ce77daff8ce16433a84e4bd4922fee8aaf2898b"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 4337.141000000003,
+    "first_loss": 2.6886730194091797,
+    "last_loss": 0.2271469682455063
+  },
+  {
+    "role": "B",
+    "family": "RT-DETR-L (COCO)",
+    "seed": 7,
+    "job": "SUP_B_rtdetr_coco_s07_e90",
+    "reference30_job": "R1_rtdetr_l_s07",
+    "AP30": 0.36589151654000457,
+    "AP90": 0.54618111550603,
+    "delta": 0.18028959896602542,
+    "old_epoch": 26,
+    "new_epoch": 46,
+    "last_AP": 0.5441270307031624,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.03047807605541049,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "0732f1046c783b3fbe5eed7563a96bb87a4dc1329d835a57cff376793d0bd28a",
+        "prediction_sha256": "11d5792283e3579c6654d3c9a961226aa0f837f01dff76d000d2cd08ca9c0996"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.36938794048773194,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "80a1a24c67cf9b8e7bd69665937bd48471b9faddcb236e12c8588c3be495abd2",
+        "prediction_sha256": "eed206bcdfa6ea5512cdffb40f1636f6630c39af7e56b2037876e28df85e3933"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.37266263996927024,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "4b5c0f33c8ef1856def9e16bae20246ee303c2c478e13dc468e39b8fa616d289",
+        "prediction_sha256": "eb9f4a59bd0127afe9d74fdc6bbdbf5857fd61bc1f947f78adebaf233fc27b7e"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.54618111550603,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "2c69235fdbfcd14f2d969a13ada1437115181ded48ff69ba39b7dc7e56e11500",
+        "prediction_sha256": "4b915f83c8063ec4587c062d2226d70eab2b86a591911bf4423b5645457cfeef"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.5422376317333352,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "44b3211a4f9b641fcd4d1fb3483a81eb6087b33c96d316dcd2a13c0ca9808234",
+        "prediction_sha256": "fb13fbccb8306b126ee3d481360156252a2cde97d7651a8e127228b40d359c18"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5439604198990486,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "5bdf947f948b3d088c1174e27315b506e48f1eff480dcc52cf7df914ff082018",
+        "prediction_sha256": "186b62c67f586eace64f2013cb0dac3afcc1e94e84d9dade1960a638fbb31e77"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5441270307031624,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "63bb08eebe892c26f4337b53115763f2c81a69b401bdc5307650c444bd4019a7",
+        "prediction_sha256": "2fb7a568376c7a1943d602b7c122d93a2dac3dfababdf145ff2a9bacea94e4ed"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 4589.8589999999385,
+    "first_loss": 3.258124589920044,
+    "last_loss": 0.09742692857980728
+  },
+  {
+    "role": "B",
+    "family": "RT-DETR-L (COCO)",
+    "seed": 22,
+    "job": "SUP_B_rtdetr_coco_s22_e90",
+    "reference30_job": "R1_rtdetr_l_s22",
+    "AP30": 0.2787441312194699,
+    "AP90": 0.5622382587278856,
+    "delta": 0.2834941275084157,
+    "old_epoch": 16,
+    "new_epoch": 76,
+    "last_AP": 0.5618908780429872,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.024803648116698832,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "fc36e8e35353ce04c3cd34fb37ede19c06a26de81ae20bf08419b0cb1e12196e",
+        "prediction_sha256": "52764c840b28db842b3274442b5f1363f170d54f8d436705babe0504a4c709d2"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.25417952129974647,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "08f4cb31105d1769216e9c22d392bfb6e0bc07752aa5f804210cfb1332b423d7",
+        "prediction_sha256": "f14d584d2002a58d9b24f1bc71fde78b47481ae069f8b05838f878f72fc85836"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.43765577255896354,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "58d1ea2fde570fffba3f7414cf44d6dae30a8272363b77c1cfd54b32c066172b",
+        "prediction_sha256": "05fb160409437d1b4e670eccf1837947a27a48c98a90cca5da2621c25a77bd13"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.5132274664780005,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "28c317accf3b7bb63bf6baadf81ebc3db01b711f4a4f4baac47bcfff797e1015",
+        "prediction_sha256": "19948076b3aef74cbcd78009ac8f71efb22f848739e38d35a3d010c7589103e8"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.5527174427799524,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "4ff2954f60d2475512ef65dd85acf498cafdb86f783fa0d02d2424952eae6a8d",
+        "prediction_sha256": "3217848621fdff21611002ddc5f0b96662720546675c31e5bcdbf2850e514a6a"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5622382587278856,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "29f93bee0fdf86c22db3ac3aa37dc9b403701cab0474f366b06d49137e5bdfe2",
+        "prediction_sha256": "982d050f55fb7b5d4ba2ad579299b972126f80b8012946d74eb28d13162f2885"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5618908780429872,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "1769fa99fb91cb6206fcf5631e97f3a8621d1d001e63cecfc05ab14ba47859e9",
+        "prediction_sha256": "c09297e44d89cd4d5732b1be872c19e276a8ce35901f680b49cfd355419f32f7"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 4557.75,
+    "first_loss": 3.259462833404541,
+    "last_loss": 0.1043684184551239
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (coco)",
+    "seed": 6,
+    "job": "SUP_D_yolo_coco_s06_e90",
+    "reference30_job": "R3_yolo_f100_coco_s06",
+    "AP30": 0.5215664185322686,
+    "AP90": 0.4206394222308574,
+    "delta": -0.10092699630141122,
+    "old_epoch": 16,
+    "new_epoch": 16,
+    "last_AP": 0.32478781994411265,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.23998658272402748,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "6f0231b262f4b0cf5a82b2f73f2125889e4a17ea018e965a4b5d7fd721fd13f1",
+        "prediction_sha256": "2da22aee5b682a1db56352ccccc2df7c1508112ecf914f7d608f50c8c228ccfa"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.4206394222308574,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "04a9a93523889b998de5016d2e4ebf6d3ed31616ef9aa87c0e4382c579ef98fe",
+        "prediction_sha256": "bc9b72115a8d3419ea50809beaef5d3a079da1df81de16253fa5eb65cf628070"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.4194507627862451,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "157c0e7d4619ff2173d0760ede0888ea4162ba26b70cec431cf65e500197517d",
+        "prediction_sha256": "d194fc09e636b834839c97a5269d4a868de7e298d929c74f5be94b63665cfb78"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.34270427337276527,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "3d30d6cd7a3299019b27359dd558b402cae1a87ab9daafb5b5cf7394b47478f9",
+        "prediction_sha256": "07f895f008ddf90c6aeabc84722e02db4a8c2fba4ee57777b831bd785f12029d"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.33563898003942955,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "cd495c2d17345bab402a727517d6322a28379acce3786a720173cdd4366b934c",
+        "prediction_sha256": "0f6e3869abed7c914830cedff7f5e1ddbed86e090de3fc09c9b3e444be31b311"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.31626026139609353,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "a4969930f238285a838cf895e4e72bbc8d814ee09ff6100e0d120eba2b54bb3c",
+        "prediction_sha256": "1f010e55c0c81a07672b36bc693cba48a4db2857e72f06af6cfa13e18b6885b4"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.32478781994411265,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "f163c0b8e445b496c61606a442cbe2a826c2a3425fcb59305d0d786d67c6ac86",
+        "prediction_sha256": "7bd763ebb7a850ee42e31021f51b6e3a42ba23d2a08d7a643289900348f7a666"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 1097.9060000000027,
+    "first_loss": 6.4466986656188965,
+    "last_loss": 0.8577973246574402
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (coco)",
+    "seed": 7,
+    "job": "SUP_D_yolo_coco_s07_e90",
+    "reference30_job": "R3_yolo_f100_coco_s07",
+    "AP30": 0.5008159160182146,
+    "AP90": 0.4107534146777388,
+    "delta": -0.09006250134047583,
+    "old_epoch": 6,
+    "new_epoch": 46,
+    "last_AP": 0.3553584397929843,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.19711872481440496,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "8abdf8ddf48132a87bf9566015e76f6cb6c00d044789e7f0caa93c4bc58b82ca",
+        "prediction_sha256": "139489ef05ffcc0c1b2a7f61a51a903a68ecab66fa6223e7e2b455bcc21c97fa"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.39652929275291854,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "4658d42745664fdb878297e7f0d69013805977aeec75d645439ede0d55d18b26",
+        "prediction_sha256": "aeae33374343f1e5ec5d45eb3328c648b607f9d407ac3720a720094121f8e6d5"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.4073795931069063,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "4ee67777822394f5d000935563e7b55588361b2f7cfe3392a0fab5220e111bc1",
+        "prediction_sha256": "3f510fbb1da8418aa9cd907266bd84355ca20150a93c10270e80a3ce395e24a1"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.4107534146777388,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "a9c301ddaef0f2def32449872ee94c34f74f506f233a87757484fca83a3ca908",
+        "prediction_sha256": "6cb206026d9460b2226a5eb5338a8521c6faa0bc06c244360a1e172237696c82"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.38729268848829435,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "14706e266fd8d2e36d9a31afbe86cff63de927426cd698ce1302998ab9cd6355",
+        "prediction_sha256": "c00cd8287cf4fea07ae7a7d9314e3057be289663b18072a6b5723da897c86cb2"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.3611087810049743,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "cea2aadcf5fa91086c7c308599474e028066888ec157ed5702b74377ef3f09ff",
+        "prediction_sha256": "bb1619ae500bd37ba86f1c27cee457f124770786652da0eb9fedb4ab0fead229"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.3553584397929843,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "f39e2c92a9efcbbbedb62f769d0399640e5439ce84a9e3fe61979ef9d1cbcb60",
+        "prediction_sha256": "67afe916ff1cdf8a8ff8a74a87a12c484af1a8acff7bf6335eea9162653d3241"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 863.1869999999763,
+    "first_loss": 6.3378400802612305,
+    "last_loss": 0.8562822341918945
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (coco)",
+    "seed": 22,
+    "job": "SUP_D_yolo_coco_s22_e90",
+    "reference30_job": "R3_yolo_f100_coco_s22",
+    "AP30": 0.5296675043849519,
+    "AP90": 0.41589778275920075,
+    "delta": -0.11376972162575116,
+    "old_epoch": 6,
+    "new_epoch": 16,
+    "last_AP": 0.29701677183856406,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.303640359620634,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "ab7ca2909eac5757912cda2e9f05699d7de1324bcd274c30f0543d2672649ea2",
+        "prediction_sha256": "0b55e2fe7cc4488198c5ee7295c75bf6bbb2b9e1a67b782d4fa4f7b8a517505d"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.41589778275920075,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "78a9838c86a3b80b04978df25b62fe67becf264f9701612f28c4eeb253506970",
+        "prediction_sha256": "bd9f13d2751d171fe329836cfff0cb9af1b284d4eb823691ab9d5d3323591233"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.31912473848642103,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "074a3d3aebbd124721c0c70dd6aaa08e6dcb30d2a299f2dbd137298b955447f6",
+        "prediction_sha256": "5eb3108b75126be086d6084734c3f5a28d9a3cf39219ad147eb90c294a451e54"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.3432720389975436,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "285f87818fcfa4ed6babf2f40bdd0a931821eac2b930fe935204b6038d0be320",
+        "prediction_sha256": "6d9c936d887b880999f60a608e5fdc8bd2971e99b87fa0c10254af46e6bd75c9"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.329643813341027,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "c2409f145dfaac04246a79cdf40d66239572cf3a4a8bf5a63ec1827cf9a79604",
+        "prediction_sha256": "bb14d46be8a911d9840f102c982af0cf6456974c662f96bdc21b81690b58d8ef"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.30165920400311586,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "6044a9c556c0e0e4693d65fca18b2c3f512b901b30fcd6722d64cd7de0ebaf1c",
+        "prediction_sha256": "fe396a88e07be0c7ce8a4951a6e6a79c36030798b3e8bbd144c65c6182655e53"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.29701677183856406,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "f4dfa1ea989b35c79966c554df7904cc5a1be5ed40f75a867982df64aefa0bac",
+        "prediction_sha256": "f3661a2f2a95a1ae3e584f1af5970a31726f5d45c5f8d48c465d60d1f816ed76"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 880.6720000000205,
+    "first_loss": 6.4226508140563965,
+    "last_loss": 0.8573266863822937
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (random)",
+    "seed": 6,
+    "job": "SUP_D_yolo_random_s06_e90",
+    "reference30_job": "R3_yolo_f100_random_s06",
+    "AP30": 0.17443009443215676,
+    "AP90": 0.1811813818189789,
+    "delta": 0.006751287386822125,
+    "old_epoch": 21,
+    "new_epoch": 16,
+    "last_AP": 0.05743267500901422,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.0,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "12877a6ff14b0aa5380d175da18e1c433b19dd0a217b58d39035d8fd7b6d3ebb",
+        "prediction_sha256": "68b6f8ffccdedea5adc758d3b61eb07a0ebc83d02028b8207a5cee4e4b7bdf60"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.1811813818189789,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "3bef3712b1529ddfc0edfebed9ad30b329f61cce3fc80ef6d2ac3f7fbc52dabb",
+        "prediction_sha256": "523bf69d2d77e97d246792898711c18a939fce3d78870bbe5c416bd06ae04021"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.10393336220201164,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "0621ba9cf352fbc1db92f568e7bfa6d52d0129ca415bebd0f46f9e6e905d7040",
+        "prediction_sha256": "8aa341d71cdb38fccff7e907a3a2914142a5e68c7446f8966da8486849954d18"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.06181183893194224,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "4b840c2b79c39ea715b5766b4009f465d29759e7605a5165906b373a3d8afc23",
+        "prediction_sha256": "56dfaa0a6a5b3a8e614dbc54e36efea6822563e1f3afde4c6aea8e54b70724df"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.0684456596639119,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "d3e1ae0536604a93faf13bf59ccd0fbd2df2565de51b7aa47f8b6eaa1c38b03d",
+        "prediction_sha256": "7d7af057b327b66978c0691e19c3f9280d0de61d305f401318e7d1a1667527ac"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.05773596399174236,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "d796fc599a3679db049c55eb26ac166ce25ab2159092b8ff0f1b53e8b191295e",
+        "prediction_sha256": "776d72a79e375e925529bf9557ea08a15f6b8ffcc0cd6e0bd224c779c45253e4"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.05743267500901422,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "b0c7aec1d484104a84e193e64c17d49813d288044bc9a34228f85b6019e60857",
+        "prediction_sha256": "75ce0337a3ef459797e4a29886328b385b4a2e1851524a0b366c0b9aaa407fe0"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 883.875,
+    "first_loss": 7.905280113220215,
+    "last_loss": 0.9395970106124878
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (random)",
+    "seed": 7,
+    "job": "SUP_D_yolo_random_s07_e90",
+    "reference30_job": "R3_yolo_f100_random_s07",
+    "AP30": 0.19734971260746248,
+    "AP90": 0.19351449415467578,
+    "delta": -0.0038352184527866984,
+    "old_epoch": 16,
+    "new_epoch": 16,
+    "last_AP": 0.013898889888988901,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.0,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "dc9f70030391be14e5cf6f755aba8cc32cbfe8465596b12029f40092876ebbff",
+        "prediction_sha256": "68b6f8ffccdedea5adc758d3b61eb07a0ebc83d02028b8207a5cee4e4b7bdf60"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.19351449415467578,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "519f00cf5cfab781cbc9cc7d86f84e7e77243db3c3bdc7294ed701a8bfc15fc8",
+        "prediction_sha256": "872a6e74ad55bee14d23de53bd6454ac1edaa99b139836c3312c80d53da4d15e"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.04261218517928656,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "cdb54318ef300a71cda127628ee2a708f152fa40ff76c0a1a9bf56065fff6bfc",
+        "prediction_sha256": "929f626ef8e65e2674a4e5782680e77151420890c9eb4344bbea2fc487b9ff90"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.02460687245195108,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "7d0bc199f12174125d636ed644232371a5fa0b0018fab130795d6d85b4c9b797",
+        "prediction_sha256": "eafaf93629f406be0c534628bffe0df8ae16d41c8574f16ced3893d745f846f1"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.02614480198019802,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "33d829bbe735bb50192419c9aa36ba79767f9206e2f46502cddae705748e8d5d",
+        "prediction_sha256": "c3fb7e3249b6be49fbdb5ce54ed6df670a40588845c0f7efacfae779345393ec"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.026338865770635038,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "0e6a75586c2a99c1b27cdc4b23b0d3475b14c8acddd45e1abc3a028068d06830",
+        "prediction_sha256": "f4c4c5f311dceff165399b7a47cb8557d66fc9590210cabb9b2fe6090d75fbe3"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.013898889888988901,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "3248bbe3cb8c8ac26b0cb0061ccb28e300edc5990e3c713b93c5192a8f1007ce",
+        "prediction_sha256": "2b6c68ac638b8dfeb5cf84b275bef9707470e7b213e86b8c44541f4e3f82dec2"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 870.1720000000205,
+    "first_loss": 8.055320739746094,
+    "last_loss": 0.9539906978607178
+  },
+  {
+    "role": "D",
+    "family": "YOLOv8n (random)",
+    "seed": 22,
+    "job": "SUP_D_yolo_random_s22_e90",
+    "reference30_job": "R3_yolo_f100_random_s22",
+    "AP30": 0.22823026019730114,
+    "AP90": 0.21284589992084427,
+    "delta": -0.015384360276456871,
+    "old_epoch": 11,
+    "new_epoch": 16,
+    "last_AP": 0.06639949709256639,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.0,
+        "weight": "fit/weights/epoch0.pt",
+        "weight_sha256": "ab1af5c58d58551cda0ab1cc9aef4c398eeb0a63bd2713c6aa6d52b3d49a0e4a",
+        "prediction_sha256": "68b6f8ffccdedea5adc758d3b61eb07a0ebc83d02028b8207a5cee4e4b7bdf60"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.21284589992084427,
+        "weight": "fit/weights/epoch15.pt",
+        "weight_sha256": "aefbec6310f8a485faf97f755c65a5a1e3ae0920bc1a303a2fbe07fde3bc6056",
+        "prediction_sha256": "4a75429a1f05945072d44994488d23247256eeb7449d2fa05d562c4b80fc2b80"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.17892464931395252,
+        "weight": "fit/weights/epoch30.pt",
+        "weight_sha256": "e89db77d52838dea9af66ffee365b8147b5aa6e2e0103ec2e3162758997b7bfb",
+        "prediction_sha256": "816f9a8291d04ca335884992637a0903a95f5dfea5a8161c8cdecad9c5912692"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.08182877111240533,
+        "weight": "fit/weights/epoch45.pt",
+        "weight_sha256": "40bad9a6875b29488441b607ef0b597001102c42d07a673a01b6af89178fad62",
+        "prediction_sha256": "40e05e8239e04456154b7e115e68dec006654b38f1becdab717c8923efeca0a3"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.09734917984053142,
+        "weight": "fit/weights/epoch60.pt",
+        "weight_sha256": "5fc96c5dfd29d353961ed3fac3c75e1507a92f550ddfe98873ae232da2794455",
+        "prediction_sha256": "00c20fe4e029c509bd5b2053a426214e2508babdb71ec82f2d52c622017e29e1"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.0924984390330925,
+        "weight": "fit/weights/epoch75.pt",
+        "weight_sha256": "56f99014e50b0b38b81a5b630706db631dc6582924fb8fe4864c5457594751b3",
+        "prediction_sha256": "5c8d36e9f0502c3c54d5427793d0d2c7b0d2a216b3d4a11998bb0005cf32cba7"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.06639949709256639,
+        "weight": "fit/weights/last.pt",
+        "weight_sha256": "5a6d5cef9a3724445a2aeb7d4e599b46a4f8af1db20a9040d6e26867b6ebce38",
+        "prediction_sha256": "c66075cce7d6c3681f2bd83bb26bfb7f9d38faf88f1b349774172a0fc85bd6fa"
+      }
+    ],
+    "updates": 1274,
+    "reported_seconds": 871.1089999999967,
+    "first_loss": 7.942572116851807,
+    "last_loss": 0.9603725671768188
+  },
+  {
+    "role": "Lead",
+    "family": "Point heatmap (ImageNet)",
+    "seed": 6,
+    "job": "SUP_Lead_heatmap_s06_e90",
+    "reference30_job": "R1_point_resnet18_s06",
+    "AP30": 0.5279908435593842,
+    "AP90": 0.49554266206687486,
+    "delta": -0.03244818149250933,
+    "old_epoch": 21,
+    "new_epoch": 31,
+    "last_AP": 0.4817448603791138,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.27024336747177413,
+        "prediction_sha256": "1c6279f8f21ba18cb6d2a0e04a7c3997fe43233495e696aeb57ff73ad45f8103",
+        "weight_sha256": "9d9bcbed00aec59d9169d770b6ee49dc64de1df512360a1d9a919e8e4fa790e4"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.4944983329629991,
+        "prediction_sha256": "83db6f0e747f1b3e4e17c2208d851b2e9144b62948c2b1629dab5cd89356bfd1",
+        "weight_sha256": "f49f92a2b947e6de6741cfb8fd820161bcaff370572a5831a2ce23520ad1de32"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.49554266206687486,
+        "prediction_sha256": "972cf1e2cd51a3530b10ae78fa0189551409980cf15004882267fa81ead0bcf0",
+        "weight_sha256": "de30f4b509b363063def9807499be0282417a6849878383b9792e66e36f3283d"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.49166020826154205,
+        "prediction_sha256": "1d3f42ece1c090f72deec236e5748d01dd796685768b020c12e3d9fe1701d578",
+        "weight_sha256": "21a0586ece240d31ef4e1728e7a363cfc91a390ac8cab565debd6e623abb3f59"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.49447927389601865,
+        "prediction_sha256": "85244769904032efdee2c439cae1d939ce7163916ba88de7dec57a2dc7801131",
+        "weight_sha256": "2890793c59475a3b8604930994503f5f90c6cecc7b2641dc92d2d5fca321a838"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.4847594846604051,
+        "prediction_sha256": "c9ac030d8237fc0d1ef86524a128705d952ab0c0ac028b5836799b4d61ec7f03",
+        "weight_sha256": "58aa8cc09428b4912e2d9f384e7c71ab27eb0270e689e95f1d6f18b6c2e45805"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.4817448603791138,
+        "prediction_sha256": "409fe08b3652b9bb8bf9c92f82d71800b228416c066db5fefc5544dc9b42e213",
+        "weight_sha256": "7e219fc2c6f969bdaf93a85e8c6a38b6c44ca00a579695d455ed36706cded9fd"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 7663.85201875,
+    "first_loss": 3.034789511451015,
+    "last_loss": 1.7271397333552663e-06
+  },
+  {
+    "role": "Lead",
+    "family": "Point heatmap (ImageNet)",
+    "seed": 7,
+    "job": "SUP_Lead_heatmap_s07_e90",
+    "reference30_job": "R1_point_resnet18_s07",
+    "AP30": 0.5786075854105495,
+    "AP90": 0.5962408880200964,
+    "delta": 0.017633302609546986,
+    "old_epoch": 6,
+    "new_epoch": 46,
+    "last_AP": 0.5622023894032679,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.2987190368100057,
+        "prediction_sha256": "505d28a6af4a7fb1bb39990fb2cbaf179830c4b57d231d552f967c20bd38aeeb",
+        "weight_sha256": "30ca942a00e4f929f0dfc7695c15b83b29d13e9685e096204160ca67c16f7df4"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.5406612709825755,
+        "prediction_sha256": "6f7de9b28838620c16908be2ee673fdcb65028daa464c3b961a6a689e772bc39",
+        "weight_sha256": "9eb853afcc50d86891fff2a917912d10dff5fd0ce232a5d861057a2917d2ae17"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.5568674383142006,
+        "prediction_sha256": "88f0069f7dceda892afe503ca1fe7a2b1683f5eb39b787e525d910a4a67907d3",
+        "weight_sha256": "2e1d0a97e4c93d9bab7263ade5623937a735c6d0dadcd064121e6a55003a3b14"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.5962408880200964,
+        "prediction_sha256": "3a4c5608b0f72e55863a6da17996c35be0c31d6d63259f2115f12f25c611703f",
+        "weight_sha256": "0ba2fd3d1d9a5e9ebc573fa98c736bbdf4d18e503672c6fa2f50552e0abcba0f"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.5589987515543712,
+        "prediction_sha256": "61128217ef7c2f2c877d2f4eb54849a04237fb548831b0afb55717ead1e58497",
+        "weight_sha256": "f8f0e4b29b657ad10fbb8e22b6198621704e8836839340c4391e348ef073b212"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.5718700676644781,
+        "prediction_sha256": "99f8f6ce468d3a0bf52d1d6225993b0bca45eec839b4c0eab676afa36c626a94",
+        "weight_sha256": "c2fdc93290dff120fc9bb287c3f6144c6352e679fbc948d58c70ecfc535683ac"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.5622023894032679,
+        "prediction_sha256": "2d685aae69904171a8cf33adea7a638f689afa9b8cf7e7140bd2eebd93c11b68",
+        "weight_sha256": "e393ba61c953ceb27e5c9a335bf88364c8e051fcc65148aecd33b420806edf97"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 7602.0842058749995,
+    "first_loss": 2.937432788036488,
+    "last_loss": 0.00022750105671110322
+  },
+  {
+    "role": "Lead",
+    "family": "Point heatmap (ImageNet)",
+    "seed": 22,
+    "job": "SUP_Lead_heatmap_s22_e90",
+    "reference30_job": "R1_point_resnet18_s22",
+    "AP30": 0.556060342102472,
+    "AP90": 0.5064648422593993,
+    "delta": -0.049595499843072766,
+    "old_epoch": 11,
+    "new_epoch": 16,
+    "last_AP": 0.47289619847636577,
+    "curve": [
+      {
+        "epoch": 1,
+        "AP": 0.3606976749231031,
+        "prediction_sha256": "234560afca39a4243ec3431250618cc09ef99e78ad7e5af81ec4d5ca5c105646",
+        "weight_sha256": "a5dc71c4c6d617906349e08424f5f0a8efb2dd42f7541e6e2e8c61d6f23a8981"
+      },
+      {
+        "epoch": 16,
+        "AP": 0.5064648422593993,
+        "prediction_sha256": "aa453dac69f8d03660893bcb9147eb8214d300bad1262c17d78432a811a55bc4",
+        "weight_sha256": "a0ad50e221d934d57f2c7a156ca015bda77344ea08df59a3fe906c4ecc66a165"
+      },
+      {
+        "epoch": 31,
+        "AP": 0.4940338283976981,
+        "prediction_sha256": "c49e534b204bfe42739869a8b24838fa3acf6e0161d02b81d418b51207781476",
+        "weight_sha256": "170edf141fe152a8d7d77bb30d8675e993113184a1fb2a9e86dd38fc3a4a769b"
+      },
+      {
+        "epoch": 46,
+        "AP": 0.4890120095780736,
+        "prediction_sha256": "7e56bf57fc9ddcb1c323cfa167e0372a96aff4ecaa339cd5e25b1c14780a52b5",
+        "weight_sha256": "6ac8df60f8e30cd47e5c090f8625995fcb4a9442e4885a395f8b25314ac43b68"
+      },
+      {
+        "epoch": 61,
+        "AP": 0.4775983579013994,
+        "prediction_sha256": "8c6ad6d9aef9cab8e24ee95fbd5cfcdf740afb705d1afff85ad9dd7582fc8097",
+        "weight_sha256": "584c11d5e07a86b3a6136d542e188f99502f34d4e16a18598a43f05bd260ff19"
+      },
+      {
+        "epoch": 76,
+        "AP": 0.4727440631846739,
+        "prediction_sha256": "cd277b2fd2072ec96daf1b1cd5bd0ed0decd0ff24d4ef928719e854f45280e7b",
+        "weight_sha256": "3ec81372f9559f6f09c23cf5bf83d987e30d296ee8e1fbe37c3b8de3e0ee0cc6"
+      },
+      {
+        "epoch": 90,
+        "AP": 0.47289619847636577,
+        "prediction_sha256": "40d375d4a24670160839445988b439d15dc5d2605a0f93878267b50b6cb353b3",
+        "weight_sha256": "3b065304ca74513dad98124bbb1f7174a0df6e13de3846ae36b57136597d0e83"
+      }
+    ],
+    "updates": 9720,
+    "reported_seconds": 7476.784465541,
+    "first_loss": 3.0504161892113864,
+    "last_loss": 3.0030231638673085e-06
+  }
+]

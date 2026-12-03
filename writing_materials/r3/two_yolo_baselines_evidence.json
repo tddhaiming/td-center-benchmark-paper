@@ -1,0 +1,209 @@
+{
+  "rows": [
+    {
+      "seed": 6,
+      "local_test_AP": 0.6530743062005601,
+      "D_test_AP": 0.6123721700329592,
+      "local_minus_D": 0.04070213616760088,
+      "local_selected_epoch": 6,
+      "D_selected_epoch": 16,
+      "local_val_AP": 0.48969571145315655,
+      "D_val_AP": 0.5215664185322686
+    },
+    {
+      "seed": 7,
+      "local_test_AP": 0.6020576745126235,
+      "D_test_AP": 0.6089993235036513,
+      "local_minus_D": -0.006941648991027782,
+      "local_selected_epoch": 21,
+      "D_selected_epoch": 6,
+      "local_val_AP": 0.5167332382199515,
+      "D_val_AP": 0.5008159160182146
+    },
+    {
+      "seed": 22,
+      "local_test_AP": 0.6416195214778501,
+      "D_test_AP": 0.5969190516304682,
+      "local_minus_D": 0.04470046984738185,
+      "local_selected_epoch": 16,
+      "D_selected_epoch": 6,
+      "local_val_AP": 0.5066722664727286,
+      "D_val_AP": 0.5296675043849519
+    }
+  ],
+  "argument_differences": {
+    "6": {
+      "model": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/weights/yolov8n.pt",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\weights\\coco_yolov8n.pt"
+      ],
+      "data": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/data/main/data.yaml",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\data\\fraction100\\data.yaml"
+      ],
+      "save_dir": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed06",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s06\\seed06"
+      ],
+      "project": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s06"
+      ],
+      "name": [
+        "main_seed06",
+        "seed06"
+      ],
+      "device": [
+        "mps",
+        "'0'"
+      ]
+    },
+    "7": {
+      "model": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/weights/yolov8n.pt",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\weights\\coco_yolov8n.pt"
+      ],
+      "data": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/data/main/data.yaml",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\data\\fraction100\\data.yaml"
+      ],
+      "save_dir": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed07",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s07\\seed07"
+      ],
+      "project": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s07"
+      ],
+      "name": [
+        "main_seed07",
+        "seed07"
+      ],
+      "device": [
+        "mps",
+        "'0'"
+      ]
+    },
+    "22": {
+      "model": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/weights/yolov8n.pt",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\weights\\coco_yolov8n.pt"
+      ],
+      "data": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/data/main/data.yaml",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\data\\fraction100\\data.yaml"
+      ],
+      "save_dir": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed22",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s22\\seed22"
+      ],
+      "project": [
+        "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models",
+        "D:\\UETSC & UoG - 快速环境沙盒\\UESTC_R3_Windows\\project\\runner\\runs\\windows_r3_v2_20261102_f100_coco_s22"
+      ],
+      "name": [
+        "main_seed22",
+        "seed22"
+      ],
+      "device": [
+        "mps",
+        "'0'"
+      ]
+    }
+  },
+  "environments": {
+    "6": {
+      "local": {
+        "python": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.2.2",
+          "torchvision": "0.17.2",
+          "Pillow": "10.4.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "mps"
+      },
+      "D": {
+        "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "packages": {
+          "torch": "2.2.2+cu121",
+          "torchvision": "0.17.2+cu121",
+          "Pillow": "12.3.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "0"
+      }
+    },
+    "7": {
+      "local": {
+        "python": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.2.2",
+          "torchvision": "0.17.2",
+          "Pillow": "10.4.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "mps"
+      },
+      "D": {
+        "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "packages": {
+          "torch": "2.2.2+cu121",
+          "torchvision": "0.17.2+cu121",
+          "Pillow": "12.3.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "0"
+      }
+    },
+    "22": {
+      "local": {
+        "python": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.2.2",
+          "torchvision": "0.17.2",
+          "Pillow": "10.4.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "mps"
+      },
+      "D": {
+        "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "packages": {
+          "torch": "2.2.2+cu121",
+          "torchvision": "0.17.2+cu121",
+          "Pillow": "12.3.0",
+          "numpy": "1.26.4",
+          "ultralytics": "8.3.100"
+        },
+        "device": "0"
+      }
+    }
+  },
+  "initial_weights_same": true,
+  "test_manifest_hashes": [
+    "56da6106e8f7645d063f3fe0103e68f90c0fa9f02a1e05fed3554afb85ca2c62",
+    "56da6106e8f7645d063f3fe0103e68f90c0fa9f02a1e05fed3554afb85ca2c62",
+    "56da6106e8f7645d063f3fe0103e68f90c0fa9f02a1e05fed3554afb85ca2c62"
+  ],
+  "initial_hash": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "summary": {
+    "local_mean": 0.6322505007303445,
+    "D_mean": 0.6060968483890262,
+    "mean_difference": 0.026153652341318317,
+    "local_val_mean": 0.5043670720486122,
+    "D_val_mean": 0.5173499463118117
+  },
+  "data_note": "Prior 20261129 audit verified 962 same manifest rows, derived labels, image hashes for shared YOLO data. This audit rechecks test IDs, shared manifest hash and scoring, but does not directly inspect remote training disk."
+}

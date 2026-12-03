@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "role": "A",
+  "package_sha256": "bd7051be70a4f523b8d75ee872bad28c88cc45b8658ec4d4674f205c8adeb311",
+  "jobs": [
+    {
+      "family": "frcnn",
+      "initialization": "coco",
+      "asset_sha256": "907ea3f91ff92242bc1baea8049276a3e76bca48ce7560bd268cc029f37977b5",
+      "model_constructed": true,
+      "one_train_image_forward_pass": true,
+      "pre_adaptation_parameters": 18930229,
+      "device": "cuda:0"
+    }
+  ],
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "train_images": 863,
+  "val_images": 99,
+  "test_used": false,
+  "training_performed": false
+}

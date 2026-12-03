@@ -1,50 +1,37 @@
-# 热带低压中心定位 Benchmark 论文工程
+# 热带低压中心定位 Benchmark 写作工程
 
-这是五人共同写作的起始工程，基于用户提供的 Project 1 LaTeX 排版整理。
-正文目前是可编译草稿，蓝色 Drafting note 是写作提示，不是定稿内容。
+当前是分点写作指导，不是需要照抄的正文。黑字明确约定、事实和写作要求；蓝字提供材料索引；图表及18条正式引用已接入。历史资料与当前口径冲突时，以writing_materials/shared/CURRENT_SCOPE.txt、对应章节最新指导及docs/collaboration.md为准。
 
-## 先看什么
+## 入口
 
-1. `docs/decisions.md`：已确定范围和待讨论事项。
-2. `docs/frozen_main30_methods.md`：既有正式实验方法和图注口径。
-3. `docs/collaboration.md`：五人分工草案、分支及合并方式。
-4. `main.tex`：主文件；`sections/`：每节正文。
+- main.tex：共享工程，sections/：分节指导与写作位置。
+- docs/collaboration.md：当前五人分工与交付方式。
+- writing_materials/：图表数值、审查证据及引用依据。原始绝对路径仅供负责人追溯，组员无需拥有这些路径。
+- writing_materials/references/README.txt：正式引用状态及待最终确认的书目信息。
 
 ## 结果口径
 
-- 正文：30 轮、已完成的正式测试，R1/R2/R3，共 36 份独立训练权重。
-- 附录：90 轮验证集诊断，共 15 份补充训练结果，不替代正式测试排名。
-- 三个随机种子为 6、7、22。AP 不是“多少张图预测正确”的准确率。
-
-`evidence/` 保存已验收汇总的少量只读写作快照，`manifest.json` 记录来源和 SHA256。
-它不包含数据集、模型权重或完整原始预测；完整实验归档继续保存在负责人机器的 Benchmark_Managed。
-`tables/` 从 JSON 自动生成，`figures/` 是已有汇总图。旧图的最终尺寸和取舍可在写作中调整。
+30轮36份独立训练的test为主结果；90轮15份仅作val诊断。种子6/7/22，AP不是图片准确率。R3是D同设备18项；R2的5度复用R1。
+不重新训练或推理。共享表格和图由负责人维护；不要运行旧scripts/generate_tables.py覆盖现有表格。
 
 ## 编译
 
-从仓库根目录运行（Python 3，无额外 Python 依赖）：
+需要Tectonic或XeLaTeX/latexmk；中文指导字体为Arial Unicode MS，缺少时使用Noto Sans CJK SC。无LaTeX环境可先看包内已编译PDF，编辑tex不需要GPU。字体安装只影响指导稿显示，不影响实验结果。
+
+从工程目录运行：
 
 ```sh
 python3 scripts/verify_evidence.py
-python3 scripts/generate_tables.py
-latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex
-```
-
-需要 TeX Live 或 MacTeX 的 XeLaTeX/latexmk 与本工程所用标准宏包。
-如果已经有 Tectonic，也可：
-
-```sh
 python3 -c "from pathlib import Path; Path('build').mkdir(exist_ok=True)"
 tectonic --outdir build main.tex
 ```
 
-输出 `build/main.pdf`。Overleaf 可上传源码，主文件设为 main.tex，编译器选 XeLaTeX；它与 GitHub 不会因上传自动同步。
-当前未配置 GitHub Actions 或协作者权限。
+或用latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex。
+Overleaf选择XeLaTeX，字体需可用；GitHub不会自动与Overleaf同步。
 
-## GitHub 协作
+输出build/main.pdf。基础编译成功不等于写作科学性已验收，仍需负责人审稿。
 
-计划仓库：`tddhaiming/td-center-benchmark-paper`，默认 private。
-先 clone，再新建 `writing/章节名` 分支提交，提 PR 由负责人合并。
-不要把整个实验目录复制进来。不要提交密码、学号表、数据集、模型或编译缓存。
+## 管理
 
-参见 `docs/template_origin.md` 了解模板沿用范围。
+仓库https://github.com/tddhaiming/td-center-benchmark-paper。本次提交提供2026-12-03写作材料快照。各角色先读docs/member_tasks/对应文件；可直接看docs/写作指导_20261203.pdf。无权限可按独立写作包离线交付。
+原始数据、权重、完整预测、全文PDF不入写作工程。来源证据留在Benchmark_Managed归档。

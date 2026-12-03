@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 6,
+    "first30_recorded_AP_max_abs_difference": 0.0,
+    "old_selected_epoch": 21,
+    "old_epoch_available_in_new7": false,
+    "AP_new_run_at_old_selected_epoch": 0.5279908435593842,
+    "official90_selected_epoch": 31,
+    "official90_AP": 0.49554266206687486,
+    "all90_logged_AP_max_epoch": 10,
+    "all90_logged_AP_max": 0.5710230739642214,
+    "note": "Diagnostic only. Do not reselect on all90 epochs; no replacement of frozen seven-candidate result."
+  },
+  {
+    "seed": 7,
+    "first30_recorded_AP_max_abs_difference": 0.0,
+    "old_selected_epoch": 6,
+    "old_epoch_available_in_new7": false,
+    "AP_new_run_at_old_selected_epoch": 0.5786075854105495,
+    "official90_selected_epoch": 46,
+    "official90_AP": 0.5962408880200964,
+    "all90_logged_AP_max_epoch": 46,
+    "all90_logged_AP_max": 0.5962408880200964,
+    "note": "Diagnostic only. Do not reselect on all90 epochs; no replacement of frozen seven-candidate result."
+  },
+  {
+    "seed": 22,
+    "first30_recorded_AP_max_abs_difference": 0.0,
+    "old_selected_epoch": 11,
+    "old_epoch_available_in_new7": false,
+    "AP_new_run_at_old_selected_epoch": 0.556060342102472,
+    "official90_selected_epoch": 16,
+    "official90_AP": 0.5064648422593993,
+    "all90_logged_AP_max_epoch": 11,
+    "all90_logged_AP_max": 0.556060342102472,
+    "note": "Diagnostic only. Do not reselect on all90 epochs; no replacement of frozen seven-candidate result."
+  }
+]

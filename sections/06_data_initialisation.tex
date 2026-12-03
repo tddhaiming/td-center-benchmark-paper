@@ -1,6 +1,30 @@
 \section{Training Data and Initialisation}
-\draftnote{Describe 25/50/100 percent of training groups crossed with COCO/random initialisation, using D's same-device runs. Explain the benefit observed under the fixed 30-epoch budget. Group fraction is not image fraction, and update counts vary with data size; do not describe this as an isolated causal effect of sample size.}
-\begin{figure}[htbp]\centering
-\includegraphics[width=\linewidth]{figures/Fig3_R3.png}
+\begin{writingguide}{负责人明确确认的价值定位}
+\item 主要价值：确认已有经验在我们的大视场热带低压检测任务中是否成立，并给出具体收益。
+\item 引用Wang和Li（2023）已有数据量与迁移学习对照；不宣称首次提出该问题，但无需把“不是新问题”写成一整段自我否定。
+\end{writingguide}
+\begin{writingguide}{必须保留的设置与结果}
+\item 三档25/50/100为嵌套风暴关联组比例；两种初始化为COCO与随机；每格三种子、30轮；D同设备共18次。
+\item 三档预训练平均AP都高于随机，三个预定差值的组级区间均高于零。直接量化收益；正文措辞可用“明显提高”，不随意扩大统计显著性含义。
+\item 增加数据时两种初始化平均表现上升；但样本数和更新数一起增加，因此只解释为本实验方案下的观察，不把收益全归于数据多样性。
+\item 用表内精确数字：全量COCO为0.6061，随机为0.2293；不要沿用口头约0.608或0.231。
+\end{writingguide}
+\begin{table}[htbp]\centering\small
+\caption{R3 test centre AP at the primary radius. Each row summarises three seeds; fractions refer to training groups.}\label{tab:r3}
+\input{tables/T_data_init}
+\end{table}\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/F_data_initialisation.pdf}
 \caption{Data fraction and initialisation under the fixed 30-epoch protocol. Error bars show sample standard deviations across seeds. Lines connect the three measured conditions.}
 \end{figure}
+\evidenceindex{R3-A}{Numerical sources: \path{aggregate_all.json}, \path{per_job_all.json}, \path{paired_intervals.json}; prior work: \path{pretraining_prior_work.txt}. \path{writing_materials/r3/START_HERE.txt}.}
+\begin{writingguide}{必须解释、但不是新的主要发现：两套YOLO基线}
+\item R1/R2用本机三种子基线；R3全量COCO为D同设备独立训练基线，用于保持其内部对照一致，不共享权重。
+\item 两组测试均值0.6322505007与0.6060968484，相差约0.02615，即2.62个AP百分点。不是同一模型被算出两个分数。
+\item 核查未发现具体执行或计分错误：初始权重一致，保存训练参数匹配，选模与测试权重绑定一致，六份预测统一复算通过。执行环境不同，原因未被单独分解；不能确定归因硬件或“正常随机波动”。
+\item 简短解释后回到R3主结果。保留各自基线，不跨套挑高分替换，不合并成六种子。详细核查留在配套材料。
+\end{writingguide}
+\evidenceindex{R3-B}{Mandatory audit: \path{two_yolo_baselines_review.txt} and \path{two_yolo_baselines_evidence.json}. \path{writing_materials/r3/START_HERE.txt}.}
+
+\evidenceindex{R3-C (D)}{Raw saved main-run configurations: \path{writing_materials/methods/main_configs/}; use the R3 entries in \path{writing_materials/methods/r2_r3_configuration_audit.json} to trace sources. Final R3 has 18 independent runs on D's device; the old 15-run plan is superseded. See \path{writing_materials/shared/CURRENT_SCOPE.txt}.}
+
+\evidenceindex{REF-R3}{Direct prior work: \cite{wang2023transfer}, Section 4b, PDF p.8 Table 3 and Fig.7. Use this to motivate validation in our task, not to claim firstness or compare AP to kilometre errors. See \path{writing_materials/references/evidence_index.json}.}

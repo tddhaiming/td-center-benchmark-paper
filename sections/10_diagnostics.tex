@@ -1,0 +1,17 @@
+\section{Paired Comparisons and Example Predictions}\label{sec:diagnostics}
+\begin{writingguide}{图表说明的固定事实}
+\item 配对区间图显示八个预定差值；区间是测试组重采样区间，不是三个种子的标准差。
+\item 案例固定seed06，四类图按确定性规则选择并去重；原图哈希和选图规则已复核，不能改成挑最好看的样例。
+\item 绿色十字为标注；橙圈为分数至少0.25的候选；TP/FN与未匹配数按主半径计算。案例帮助说明现象，不证明物理成因。
+\end{writingguide}
+\evidenceindex{C1}{\path{case_audit.json} and audit\_cases.py; paired intervals under writing\_materials/r1. \path{writing_materials/cases/START_HERE.txt}.}
+\begin{figure}[htbp]\centering
+\includegraphics[width=.95\linewidth]{figures/S_paired_differences.pdf}
+\caption{Eight prespecified mean test AP differences and paired group-bootstrap 95\% intervals, conditional on the fitted models. These intervals are not standard deviations across seeds.}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=.96\linewidth]{figures/cases_verified.pdf}
+\caption{Seed 06 predictions on four deterministically selected test images. Green crosses are reference centres; orange circles are candidates with score at least 0.25. TP/FN and unmatched candidates use the primary matching radius. Rows show an all-hit example nearest the median matched error, the first two-centre image, the first shared all-miss image, and the image with the highest-scoring unmatched candidate, with deterministic tie handling and deduplication. This diagnostic threshold is not used to compute AP, and unmatched candidates are relative to the available annotations.}
+\end{figure}
+
+\evidenceindex{C2 (C)}{Case image selection and counts: \path{writing_materials/cases/case_audit.json}; the supplied figure is ready for writing. Re-running the case script requires the archived images and predictions. Label-scope interpretation: \path{writing_materials/methods/label_scope/READ_FIRST.txt}. Do not describe all unmatched candidates as physically false storms.}

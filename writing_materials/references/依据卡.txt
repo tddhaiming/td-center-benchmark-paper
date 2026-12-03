@@ -1,0 +1,129 @@
+正式引用与依据卡（2026-12-03）
+PDF页码为文件顺序页；引文用于支持特定说法，不代表直接复现或跨数据性能比较。
+七篇领域PDF已本地核查；基础模型/软件条目采用官方或作者一手来源。全文抽取仅留本地审查目录，不入协作仓库。
+
+[long2022centre]
+Identification of tropical cyclone centre based on satellite images via deep learning techniques
+原文位置：PDF pp.5–10; p.8 Table 3 and Section 3.2
+支持：已有六模型比较和定位影响因素分析；Table 3存在指标对应排名差别。
+不要误写：不能将多模型比较或指标改变排名本身称为首次；其影响因素不是本研究固定中心下的GT框宽对照。
+来源：/Volumes/SanDiskE61/SSAproject/Intl Journal of Climatology - 2022 - Long - Identification of tropical cyclone centre based on satellite images via deep.pdf
+
+[wang2023transfer]
+Developing a Data-Driven Transfer Learning Model to Locate Tropical Cyclone Centers on Satellite Infrared Imagery
+原文位置：PDF pp.6–8, Section 4b; p.8 Table 3 / Fig.7 (printed p.1612)
+支持：已有25/50/75/100%数据量与有无迁移学习的对照，各档定位误差改善。Table 3:无TL/TL为56.1/47.2、43.8/37.1、37.0/31.6、33.9/29.3 km。
+不要误写：我们的R3是新任务下验证与量化，不是首次；不能拿其km误差与本研究AP直接比较。
+来源：/Volumes/SanDiskE61/SSAproject/atot-JTECH-D-23-0026.1.pdf
+
+[wang2024physics]
+Determination of Low-Intensity Tropical Cyclone Centers in Geostationary Satellite Images Using a Physics-Enhanced Deep-Learning Model
+原文位置：PDF p.1 abstract; p.3 Section II B–C; pp.4–5 experiments
+支持：弱TC中心难定位；研究联合连续多通道IR与历史位置、风速、气压。先裁251方图，再随机裁151方图，区别于全视野候选检测。
+不要误写：不能把其历史信息输入视为错误；不跨数据声称我们胜出；不称首次关注TD。
+来源：/Volumes/SanDiskE61/SSAproject/Determination_of_Low-Intensity_Tropical_Cyclone_Centers_in_Geostationary_Satellite_Images_Using_a_Physics-Enhanced_Deep-Learning_Model.pdf
+
+[tian2026ofmad]
+{OFMAD-TC}: A tropical cyclone detection method with optical flow and morphology awareness
+原文位置：PDF p.5 morphology; p.6 Section 4.1; p.8 Tables 2–3 / Section 4.4
+支持：多帧光流与形态动态锚点联合检测/中心定位；标签由固定参考半径起步再人工修正；消融含模块、序列长度、锚点参数化。
+不要误写：这些消融不等于GT训练框宽控制；未报告参考半径数值不等于没有合理规则。期刊年2026，在线2025-11-03。
+来源：/Volumes/SanDiskE61/SSAproject/1-s2.0-S0925231225026086-main.pdf
+
+[feng2024simmkd]
+{SIMMKD}: Simple Mask-Flow Keypoint Detection for Both Typhoon Detection and Typhoon Eye Location
+原文位置：PDF pp.2–4, Sections 2–4, Tables 2–5
+支持：以角点和眼点联合表示，Mask-Flow逐个检测；MTED支持多目标及有眼/无眼任务。
+不要误写：已有联合框点、多模型和掩膜消融；不是本研究热图基线的复现，不能照抄其指标公式。
+来源：/Volumes/SanDiskE61/SSAproject/SIMMKD_Simple_Mask-Flow_Keypoint_Detection_for_Both_Typhoon_Detection_and_Typhoon_Eye_Location.pdf
+
+[he2025tge]
+Typhoon localization detection algorithm based on {TGE-YOLO}
+原文位置：PDF pp.6–9; p.9 Table 2
+支持：YOLOv8n上的特征融合、GSConv和E-EIoU损失模块消融，关注中心定位。
+不要误写：不能说前人只管框而忽略中心；网络/损失模块消融与本研究监督框宽对照不同。
+来源：/Volumes/SanDiskE61/SSAproject/s41598-025-87833-8.pdf
+
+[zhao2026typhoonsat]
+{TyphoonSat}: A high-resolution satellite imagery dataset for tropical cyclone detection in the Northwest Pacific (2015--2024)
+原文位置：PDF p.5 Data annotation; p.13 fixed-box limitations
+支持：由中心自动构造1000km×1000km、200×200px框；明确固定框的局限，鼓励按任务调整尺寸或研究自适应尺寸。
+不要误写：这支持框宽实验动机，不是我们首次提出问题；不能说我们已做自适应框。所用Article in Press无卷页，第三作者按PDF字面保留，未擅自拆姓名。
+来源：/Volumes/SanDiskE61/SSAproject/s41597-026-08531-2_reference.pdf
+
+[ren2015faster]
+{Faster R-CNN}: Towards Real-Time Object Detection with Region Proposal Networks
+原文位置：Official proceedings abstract and author list
+支持：Faster R-CNN和RPN方法来源。
+不要误写：不证明本项目的MobileNetV3具体超参数或本数据性能。
+来源：https://proceedings.neurips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html
+
+[howard2019mobilenet]
+Searching for {MobileNetV3}
+原文位置：Official CVF author list / BibTeX
+支持：MobileNetV3骨干来源。
+不要误写：实际检测器实现另引torchvision；不外推本地速度优劣。
+来源：https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html
+
+[he2016resnet]
+Deep Residual Learning for Image Recognition
+原文位置：Official CVF metadata; local SimMKD p.5 ref.19
+支持：ResNet骨干来源。
+不要误写：不能把自建热图头称为ResNet论文原模型。
+来源：https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html
+
+[zhao2024rtdetr]
+{DETRs} Beat {YOLOs} on Real-time Object Detection
+原文位置：Official CVF metadata / abstract
+支持：RT-DETR方法来源。
+不要误写：本项目使用Ultralytics RT-DETR-L，配置及权重由运行记录说明；论文题目不代表本数据排名。
+来源：https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_DETRs_Beat_YOLOs_on_Real-time_Object_Detection_CVPR_2024_paper.html
+
+[ultralytics83100]
+Ultralytics {YOLO}
+原文位置：Tagged CITATION.cff and official YOLOv8 documentation
+支持：YOLOv8及RT-DETR实际软件来源，锁定8.3.100。
+不要误写：tag内cff仍写version8.0.0及2023首发日期：引用原作者/年，实际版本在note明确。无YOLOv8正式论文，不编造。
+来源：https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.100/CITATION.cff
+
+[torchvision0172]
+{TorchVision} detection models, version 0.17.2
+原文位置：Functions fasterrcnn_mobilenet_v3_large_fpn and weight enum
+支持：具体Faster R-CNN MobileNetV3-FPN实现/COCO权重来源。
+不要误写：本项目覆盖参数以保存配置为准。
+来源：https://raw.githubusercontent.com/pytorch/vision/v0.17.2/torchvision/models/detection/faster_rcnn.py
+
+[lin2014coco]
+Microsoft {COCO}: Common Objects in Context
+原文位置：Author-deposited record v3
+支持：COCO预训练数据来源。
+不要误写：只说明数据集，不把COCO IoU AP说成本项目中心距离AP。
+来源：https://arxiv.org/abs/1405.0312
+
+[russakovsky2015imagenet]
+{ImageNet} Large Scale Visual Recognition Challenge
+原文位置：Author-deposited record v3, January 2015
+支持：ImageNet分类预训练来源；本机runner指定IMAGENET1K_V1。
+不要误写：这里采用已核arXiv版本，不拼入未核期刊卷页。
+来源：https://arxiv.org/abs/1409.0575
+
+[zhou2019points]
+Objects as Points
+原文位置：PDF p.3 Section 3, Eq.(1); local pointheatmap/core.py lines38–46
+支持：中心热图与修改focal loss（alpha2/beta4）的文献依据，已核本地实现公式。
+不要误写：本机为自建点热图基线，不称完整复现CenterNet；固定sigma、无完整框回归等差异按本项目代码写。
+来源：https://arxiv.org/pdf/1904.07850
+
+[jmaformat]
+Format of {RSMC} Best Track Data
+原文位置：Section 2, fields C, DDD, EEEE
+支持：grade2=TD；grade6=ET；3/4/5/9为TS及以上相关分类；中心经纬度单位0.1度。
+不要误写：JMA格式不能替代提供者自己的筛选规则；不得由格式直接宣布完整标注。
+来源：https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html
+
+[course2026project]
+Random Signal Processing: Project Instructions, Autumn 2026
+原文位置：Slide 16; writing_materials/methods/threshold_evidence.json
+支持：大视场中心检测建议3度阈值，是本项目主容差的课程来源。
+不要误写：不是国际行业或业务合格标准。幻灯片小于、本实现小于等于的边界由方法明确；授课作者未确证，不猜姓名。
+来源：/Users/bruce/Library/Containers/com.tencent.qq/Data/Downloads/2026秋随机信号处理-项目说明.pptx

@@ -1,0 +1,122 @@
+[
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed22/seed22/args.yaml",
+    "sha256": "1888369e10fc08194cc36f7f3fa2d0a8bf839194d02753add16d684e2d000211",
+    "optimization_matches_R1": true
+  },
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed06/seed06/args.yaml",
+    "sha256": "0aefd0cc98b28c6c019b608265d48ce3759fcda39134cdb82fdb575d00945296",
+    "optimization_matches_R1": true
+  },
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed07/seed07/args.yaml",
+    "sha256": "f09f91eb350c13cee9ee9cf3712d50e9f279451aca4baa31fbe459797137ad0d",
+    "optimization_matches_R1": true
+  },
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed06/seed06/args.yaml",
+    "sha256": "8416b7d629769d38a1335f4a7b680f3fefab042b2e8142043aa705dbfce79fa3",
+    "optimization_matches_R1": true
+  },
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed22/seed22/args.yaml",
+    "sha256": "9fa0675d76a6f3fe10df146a55c3fe416f5d062b08734ae1ad98574f0e9f07e1",
+    "optimization_matches_R1": true
+  },
+  {
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed07/seed07/args.yaml",
+    "sha256": "31d9e5daab7ea7ccfa7f1bfe785b7028c98c080ebbe14ff0cc3ae1115095b4b0",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_coco_s06/training/args.yaml",
+    "sha256": "d4adf5adabd0c54ff6c0ec885d4de687194e3159ddf68f52f100c7105f4285bd",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_coco_s07/training/args.yaml",
+    "sha256": "5f5509771adc3d40f9d663958caa8407f26c8fd81d7a84dd63bbf92264aec505",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_coco_s22/training/args.yaml",
+    "sha256": "453ebd78ab1eb29068f2e93e36625471617bae4c620a1070ecb51f506ceb8528",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_random_s06/training/args.yaml",
+    "sha256": "3a92297c6363d4474e5d6bc6cff93bb2bb367df8d969f9caf506f56a662554bd",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_random_s07/training/args.yaml",
+    "sha256": "68fe656d455e30bf45d3d366e918c52e47c8d7108b0b7ae3ac9b292af844cd3d",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f25_random_s22/training/args.yaml",
+    "sha256": "bc85771940b5e5ba6a9e603007ac0f25cb4c5194fb966f67fdbd28f67cd227ac",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_coco_s06/training/args.yaml",
+    "sha256": "75be7cb02e0e0f9903afa86a6d9526c558d2c5b4ca0cbab63871a58b126fc8d4",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_coco_s07/training/args.yaml",
+    "sha256": "37fdb12e09adb52f3802c7afe567fcba2a6b24941a6ab293aa4ece0410eebce8",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_coco_s22/training/args.yaml",
+    "sha256": "736dcc60b2530aabb5abf98e4d2884a689f4c8ef9ba897728c3ef3a0d39d632b",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_random_s06/training/args.yaml",
+    "sha256": "67a8f49178223f357adad31bb3afbeae51e42b0c848e00c17027024d97bc97d6",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_random_s07/training/args.yaml",
+    "sha256": "9d2693fdc13e9aff0c0d97be7859e79e17984acbe9b2b4e4f211239ad593b22c",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f50_random_s22/training/args.yaml",
+    "sha256": "da7fb5c2145d154b0ee1ef1ee3fecddf44f90123ba277970627ca3ceac2d21cc",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_random_s06/training/args.yaml",
+    "sha256": "c2a71069c4c69caf5c6443445dd056b270a6ac62e5eb932323521d976a0fb6bb",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_random_s07/training/args.yaml",
+    "sha256": "291c71719da8eeef4e7f8634c25252862afa814b000b543dbfd247f3bb55b419",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_random_s22/training/args.yaml",
+    "sha256": "f593ad0dc6062505a0000cbbea045621be14513b3da71eaf70566f4adbeecf4d",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_coco_s06/training/args.yaml",
+    "sha256": "9485509b149cd130bed002b52e32fa3bcd50f468331849f1987ba98f9185b9f9",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_coco_s07/training/args.yaml",
+    "sha256": "5530285d6ad457595a52c0fb286365e32072080645b87d407bcffb8d032c5f72",
+    "optimization_matches_R1": true
+  },
+  {
+    "archive_entry": "returns/R3_yolo_f100_coco_s22/training/args.yaml",
+    "sha256": "36c22242d1c47bc68ed8706812c3df746f5845c13f46ceb586ce5b14fcd0bb31",
+    "optimization_matches_R1": true
+  }
+]

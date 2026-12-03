@@ -1,0 +1,1 @@
+R1-A主表：aggregate_all.json中R1_*；R1-B严格容差：radius_diagnostics.json的by_job/AP_by_radius；R1-C区间：paired_intervals.json中三个R1对YOLO差值。确认结论：Faster R-CNN和热图主标准平均更高，领先区间跨零；10px下YOLO平均更高。不猜架构机理。图figures/F_model_tolerance.pdf；表tables/main30_r1.tex。

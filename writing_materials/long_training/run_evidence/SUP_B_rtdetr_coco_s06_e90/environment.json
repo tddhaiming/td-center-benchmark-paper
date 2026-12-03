@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "role": "B",
+  "package_sha256": "fc43fe0252c187b2199bdb6bd53313e5004d0a5be194ca09cbd335ca6a72492e",
+  "jobs": [
+    {
+      "family": "rtdetr",
+      "initialization": "coco",
+      "asset_sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+      "model_constructed": true,
+      "one_train_image_forward_pass": true,
+      "pre_adaptation_parameters": 32148140,
+      "device": "cuda:0"
+    }
+  ],
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "torch": "2.2.2+cu121",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "train_images": 863,
+  "val_images": 99,
+  "test_used": false,
+  "training_performed": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "coordinator_verified_correction_not_a_replacement_for_C_original",
+  "source": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html",
+  "TS_or_stronger_grades": [
+    3,
+    4,
+    5,
+    9
+  ],
+  "ET_grade": 6,
+  "counts": {
+    "train": {
+      "grade3_4_5_9_records": 373,
+      "grade6_ET_records": 69,
+      "grade3_4_5_9_images": 320,
+      "grade6_ET_images": 69
+    },
+    "val": {
+      "grade3_4_5_9_records": 67,
+      "grade6_ET_records": 7,
+      "grade3_4_5_9_images": 46,
+      "grade6_ET_images": 7
+    }
+  },
+  "primary_AP_changed": false,
+  "52_TD_flags_changed": false
+}

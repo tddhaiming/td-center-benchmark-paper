@@ -1,0 +1,30 @@
+{
+  "name": "resnet18_point_heatmap_v1_development30_seed6",
+  "phase": "development30",
+  "seed": 6,
+  "epochs": 30,
+  "batch_size": 8,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.001,
+  "weight_decay": 0.0005,
+  "save_epochs": [
+    1,
+    6,
+    11,
+    16,
+    21,
+    26,
+    30
+  ],
+  "input_size": 512,
+  "heatmap_size": 128,
+  "sigma": 2,
+  "radius": 6,
+  "augmentation": "none",
+  "amp": false,
+  "path_field": "source_relpath",
+  "data_root": "/Volumes/SanDiskE61/SSA-data/datasets",
+  "train_manifest": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261108_train30_seed06_01/source/canonical_trainval/manifest_train.json",
+  "val_manifest": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261108_train30_seed06_01/source/canonical_trainval/manifest_val.json",
+  "device": "mps"
+}

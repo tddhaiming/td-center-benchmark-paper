@@ -33,3 +33,12 @@
 \setlength{\tabcolsep}{7pt}
 \renewcommand{\arraystretch}{1.08}
 \newcommand{\draftnote}[1]{\par\noindent\textcolor{blue!55!black}{\textbf{Drafting note:} #1}\par}
+
+% Internal writing indexes: replace \writingindextrue with \writingindexfalse for submission.
+\newif\ifwritingindex
+\writingindextrue
+\newcommand{\evidenceindex}[2]{\ifwritingindex\par\begingroup\small\color{blue!55!black}\noindent\textbf{Writing index #1.} #2\par\endgroup\fi}
+
+% Chinese internal instructions; these are not manuscript prose.
+\IfFontExistsTF{Arial Unicode MS}{\newfontfamily\guidancefont{Arial Unicode MS}[AutoFakeBold=2]}{\newfontfamily\guidancefont{Noto Sans CJK SC}}
+\newenvironment{writingguide}[1]{\par\begingroup\guidancefont\XeTeXlinebreaklocale "zh"\XeTeXlinebreakskip=0pt plus 1pt\noindent\textbf{#1}\begin{itemize}\setlength{\itemsep}{2pt}}{\end{itemize}\endgroup\par}

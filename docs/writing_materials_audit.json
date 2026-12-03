@@ -1,0 +1,169 @@
+{
+  "original_sources": 31,
+  "original_hash_failures": [],
+  "main_arithmetic": [
+    {
+      "name": "R1_frcnn_mobilenet",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R1_rtdetr_l",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f25_coco",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f25_random",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f50_coco",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f50_random",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f100_random",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R3_yolo_f100_coco",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R1_yolov8n",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R1_point_resnet18",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R2_yolo_box3",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    },
+    {
+      "name": "R2_yolo_box7",
+      "n": 3,
+      "mean_error": 0.0,
+      "sd_error": 0.0
+    }
+  ],
+  "main_seed_entries": 36,
+  "supplement_rows": 15,
+  "supplement_candidates": 105,
+  "supplement_selection_failures": [],
+  "supplement_improving_seeds": {
+    "Faster R-CNN (COCO)": 2,
+    "Point heatmap (ImageNet)": 1,
+    "RT-DETR-L (COCO)": 3,
+    "YOLOv8n (coco)": 0,
+    "YOLOv8n (random)": 1
+  },
+  "added_files": [
+    "writing_materials/shared/main_result_provenance.json",
+    "writing_materials/methods/scoring_reference/evaluate.py",
+    "writing_materials/methods/scoring_reference/box_evaluate.py",
+    "writing_materials/methods/scoring_reference/snapshot_final_stats.py",
+    "writing_materials/methods/label_scope/provider_statement.json",
+    "writing_materials/methods/label_scope/说明.txt",
+    "writing_materials/methods/label_scope/提供者轨迹截图.png",
+    "writing_materials/methods/label_scope/C_correction_20261126.txt",
+    "writing_materials/methods/label_scope/C_intake_audit.json",
+    "writing_materials/methods/label_scope/classification_reference.json",
+    "writing_materials/methods/label_scope/original_C/automated_label_audit.json",
+    "writing_materials/methods/label_scope/original_C/forms/coordinate_evidence.json",
+    "writing_materials/methods/label_scope/original_C/forms/metric_review.json",
+    "writing_materials/methods/label_scope/original_C/forms/priority_flags_review.json",
+    "writing_materials/methods/label_scope/original_C/work/evidence/metric_recomputed.json",
+    "writing_materials/methods/label_scope/original_C/work/evidence/scope_recomputed.json",
+    "writing_materials/long_training/acceptance.json",
+    "writing_materials/long_training/candidate_curves.png",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/environment.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/resolved_config.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/training_trace.json",
+    "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/environment.json",
+    "writing_materials/methods/main_configs/configuration_audit_00.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_01.json",
+    "writing_materials/methods/main_configs/configuration_audit_02.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_03.json",
+    "writing_materials/methods/main_configs/configuration_audit_04.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_05.json",
+    "writing_materials/methods/main_configs/configuration_audit_06.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_07.json",
+    "writing_materials/methods/main_configs/configuration_audit_08.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_09.json",
+    "writing_materials/methods/main_configs/configuration_audit_10.yaml",
+    "writing_materials/methods/main_configs/configuration_audit_11.json",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_00.yaml",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_01.yaml",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_02.yaml",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_03.yaml",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_04.yaml",
+    "writing_materials/methods/main_configs/r2_r3_configuration_audit_05.yaml"
+  ],
+  "total_indexed_files": 103,
+  "notes": [
+    "Checks verify saved evidence and summary arithmetic; no fresh inference or training.",
+    "Bibliography remains empty; formal references are still required.",
+    "Source code snapshots are reading evidence; archived paths/dependencies do not constitute a portable full recomputation kit."
+  ]
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "model": "YOLO R1",
+    "seed": 6,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed06/args.yaml",
+    "sha256": "60873a5495703c2f7a88130553dabf2cebe450d4c2f832a0d55259af3df08d6f",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "6"
+    }
+  },
+  {
+    "model": "Faster R-CNN",
+    "seed": 6,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s06_attempt01/config.json",
+    "sha256": "6beae45ac59bca2e968e8f368b5505de09d9ddb704d6e2d4bfa295d7d77bdd62",
+    "parameters": {
+      "optimizer": "SGD",
+      "lr": 0.005,
+      "lr_milestones": [
+        20,
+        27
+      ],
+      "lr_gamma": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 6,
+      "box_nms_thresh": 0.5,
+      "rpn_score_thresh": 0.05
+    }
+  },
+  {
+    "model": "RT-DETR",
+    "seed": 6,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s06_attempt01/args.yaml",
+    "sha256": "a0c825d4ead7977d984e2a87588ead4b30f0fba432d1c659e8299cc316d4a163",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "6"
+    }
+  },
+  {
+    "model": "Heatmap",
+    "seed": 6,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261108_train30_seed06_01/training/config.json",
+    "sha256": "64c1df981cba8d6650d3257512abd0e03b72c71113f9743124b9074e1fe1a629",
+    "parameters": {
+      "weight_decay": 0.0005,
+      "backbone_lr": 0.0001,
+      "head_lr": 0.001,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 6,
+      "heatmap_size": 128,
+      "sigma": 2,
+      "radius": 6
+    }
+  },
+  {
+    "model": "YOLO R1",
+    "seed": 7,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed07/args.yaml",
+    "sha256": "13b35258804acc2a4217892dadeff6391e63abfd90e1c86a742790bf85beff0d",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "7"
+    }
+  },
+  {
+    "model": "Faster R-CNN",
+    "seed": 7,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s07_attempt01/config.json",
+    "sha256": "c6a40a4e0c4c00dcb51ef51e26234d6fa0d13b225cf72040ab942c6735f99dc8",
+    "parameters": {
+      "optimizer": "SGD",
+      "lr": 0.005,
+      "lr_milestones": [
+        20,
+        27
+      ],
+      "lr_gamma": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 7,
+      "box_nms_thresh": 0.5,
+      "rpn_score_thresh": 0.05
+    }
+  },
+  {
+    "model": "RT-DETR",
+    "seed": 7,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s07_attempt01/args.yaml",
+    "sha256": "2835e654b70ae05725eaef40473c9a44264c2b911297e24390e34f0c187e99be",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "7"
+    }
+  },
+  {
+    "model": "Heatmap",
+    "seed": 7,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261110_train30_seed07_02/training/config.json",
+    "sha256": "6a198218f138fa030f13c95c462f3244ac049b1def5d29fd924b30ef5f4f88fc",
+    "parameters": {
+      "weight_decay": 0.0005,
+      "backbone_lr": 0.0001,
+      "head_lr": 0.001,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 7,
+      "heatmap_size": 128,
+      "sigma": 2,
+      "radius": 6
+    }
+  },
+  {
+    "model": "YOLO R1",
+    "seed": 22,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed22/args.yaml",
+    "sha256": "61d6aa5281b0ea6b793988d2a79579b05edab4cecf9a48216dd488e140e87e6a",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "22"
+    }
+  },
+  {
+    "model": "Faster R-CNN",
+    "seed": 22,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s22_attempt01/config.json",
+    "sha256": "1ff7f41a90cba80bf47a8dceff0e7c734e1d30e46f9a0867b6008e5ae0edf2a6",
+    "parameters": {
+      "optimizer": "SGD",
+      "lr": 0.005,
+      "lr_milestones": [
+        20,
+        27
+      ],
+      "lr_gamma": 0.1,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 22,
+      "box_nms_thresh": 0.5,
+      "rpn_score_thresh": 0.05
+    }
+  },
+  {
+    "model": "RT-DETR",
+    "seed": 22,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s22_attempt01/args.yaml",
+    "sha256": "f1e9f8483a67adc70039dcd6197baa0eb09b77b13c38b4107c858241a624f4af",
+    "parameters": {
+      "optimizer": "AdamW",
+      "lr0": "0.001",
+      "lrf": "0.01",
+      "momentum": "0.937",
+      "weight_decay": "0.0005",
+      "batch": "8",
+      "epochs": "30",
+      "imgsz": "512",
+      "amp": "false",
+      "nbs": "64",
+      "seed": "22"
+    }
+  },
+  {
+    "model": "Heatmap",
+    "seed": 22,
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261110_train30_seed22_01/training/config.json",
+    "sha256": "68af5af61bfce840b9dbe2c26906bbc14e37b1ac4b92f1b2b53a7baa2656c936",
+    "parameters": {
+      "weight_decay": 0.0005,
+      "backbone_lr": 0.0001,
+      "head_lr": 0.001,
+      "batch_size": 8,
+      "epochs": 30,
+      "input_size": 512,
+      "amp": false,
+      "seed": 22,
+      "heatmap_size": 128,
+      "sigma": 2,
+      "radius": 6
+    }
+  }
+]

@@ -1,0 +1,26 @@
+成员 C｜Best Track 分类勘误
+2026-11-26 · 附于 RETURN_C_final.zip
+
+更正 11 月 25 日审查中将 grade 3–6 一并表述为“当前较强 TC”的用语与统计。按照 JMA RSMC Best Track Data 第 2 节，grade 2 为热带低压（TD），grade 3、4、5、9 计为热带风暴（TS）强度及以上，grade 6 为温带气旋（ET），另行列示。
+
+对原包同一时次、名义图域内、未列入当张图文件名的记录重新计数：
+
+划分       TS及以上记录   涉及图数   ET记录   涉及图数   两类同时出现图数
+train          373          320        69        69              26
+val             67           46         7         7               3
+合计           440          366        76        76              29
+
+计数单位为图像–风暴–时次。同图可出现两类系统，图数有重叠。原说明中的 516 条是两类记录的合计。其中 440 条为 TS 及以上，其余 76 条为 ET。
+
+52 条 grade 2 差异已逐条按同一键复核。48 条有此前较强记录，所引源行全部为 grade 3。4 条 NWP2003 仍需制作者解释纳入规则。主 AP 由既有预测和 grade 2 标注计算，本次更正涉及外围系统分类，原 AP 及 TD 核查结论沿用。
+
+复算材料为原包 evidence/besttrack_trainval_times.json 和返回包 automated_label_audit.json。固定名义范围 109°E–179°E、15°S–55°N，按时次连接，剔除图名已列风暴后按等级、划分和图像 ID 计数。结果与负责人参考附件一致。
+
+负责人参考附件 SHA256
+4a99a4c3e5caffeab734efb3827315eeacf066ce1eee606a88ef8259f7028418
+
+11月25日原回传压缩包 SHA256
+ce97e3b3d519a70f3a698d855de116160a784055b2d47a710664a8c0f8b1c124
+
+分类定义来源
+https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html

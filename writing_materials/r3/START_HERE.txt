@@ -1,0 +1,1 @@
+R3-A价值已确认：确认已有经验在大视场TD检测任务中是否成立，并量化收益。R3_*键含三组比例×两初始化×三种子；不是纯样本量因果实验。R3-B两套YOLO：two_yolo_baselines_review.txt及evidence.json。D均值0.6060968484，本机0.6322505007，差2.615个百分点；不是此前口头0.608/2.4点。不能确定归因硬件或随机性。图figures/F_data_initialisation.pdf。

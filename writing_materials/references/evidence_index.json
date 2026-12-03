@@ -1,0 +1,321 @@
+[
+  {
+    "key": "long2022centre",
+    "type": "article",
+    "fields": {
+      "author": "Long, Teng and Fu, Jiyang and Tong, Biao and Chan, Pakwai and He, Yuncheng",
+      "title": "Identification of tropical cyclone centre based on satellite images via deep learning techniques",
+      "journal": "International Journal of Climatology",
+      "year": "2022",
+      "doi": "10.1002/joc.7909",
+      "url": "https://doi.org/10.1002/joc.7909",
+      "volume": "42",
+      "pages": "10373--10386"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/Intl Journal of Climatology - 2022 - Long - Identification of tropical cyclone centre based on satellite images via deep.pdf",
+    "location": "PDF pp.5–10; p.8 Table 3 and Section 3.2",
+    "support": "已有六模型比较和定位影响因素分析；Table 3存在指标对应排名差别。",
+    "boundary": "不能将多模型比较或指标改变排名本身称为首次；其影响因素不是本研究固定中心下的GT框宽对照。",
+    "source_sha256": "2d2eac67244e3111408cdaef6ddb3ebf0fd2c7e212786d812853eb3d5ebd616c",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "wang2023transfer",
+    "type": "article",
+    "fields": {
+      "author": "Wang, Chong and Li, Xiaofeng",
+      "title": "Developing a Data-Driven Transfer Learning Model to Locate Tropical Cyclone Centers on Satellite Infrared Imagery",
+      "journal": "Journal of Atmospheric and Oceanic Technology",
+      "year": "2023",
+      "doi": "10.1175/JTECH-D-23-0026.1",
+      "url": "https://doi.org/10.1175/JTECH-D-23-0026.1",
+      "volume": "40",
+      "pages": "1605--1618"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/atot-JTECH-D-23-0026.1.pdf",
+    "location": "PDF pp.6–8, Section 4b; p.8 Table 3 / Fig.7 (printed p.1612)",
+    "support": "已有25/50/75/100%数据量与有无迁移学习的对照，各档定位误差改善。Table 3:无TL/TL为56.1/47.2、43.8/37.1、37.0/31.6、33.9/29.3 km。",
+    "boundary": "我们的R3是新任务下验证与量化，不是首次；不能拿其km误差与本研究AP直接比较。",
+    "source_sha256": "793624b48ffddab94e0fd5bf9fcd991a285d17254401ce5e5083b49e8eba25cb",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "wang2024physics",
+    "type": "article",
+    "fields": {
+      "author": "Wang, Han and Xu, Qing and Yin, Xiaobin and Cheng, Yongcun",
+      "title": "Determination of Low-Intensity Tropical Cyclone Centers in Geostationary Satellite Images Using a Physics-Enhanced Deep-Learning Model",
+      "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+      "year": "2024",
+      "doi": "10.1109/TGRS.2024.3363842",
+      "url": "https://doi.org/10.1109/TGRS.2024.3363842",
+      "volume": "62",
+      "pages": "1--10",
+      "note": "Article 4202810"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/Determination_of_Low-Intensity_Tropical_Cyclone_Centers_in_Geostationary_Satellite_Images_Using_a_Physics-Enhanced_Deep-Learning_Model.pdf",
+    "location": "PDF p.1 abstract; p.3 Section II B–C; pp.4–5 experiments",
+    "support": "弱TC中心难定位；研究联合连续多通道IR与历史位置、风速、气压。先裁251方图，再随机裁151方图，区别于全视野候选检测。",
+    "boundary": "不能把其历史信息输入视为错误；不跨数据声称我们胜出；不称首次关注TD。",
+    "source_sha256": "566b0c1de824f8ecafa18b491f5a479e1f01aff68a098f22453fac1a1f2cd76c",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "tian2026ofmad",
+    "type": "article",
+    "fields": {
+      "author": "Tian, Xiaoxian and Yang, Lu and Bi, Chongke and Yu, Ce",
+      "title": "{OFMAD-TC}: A tropical cyclone detection method with optical flow and morphology awareness",
+      "journal": "Neurocomputing",
+      "year": "2026",
+      "doi": "10.1016/j.neucom.2025.131936",
+      "url": "https://doi.org/10.1016/j.neucom.2025.131936",
+      "volume": "662",
+      "pages": "131936"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/1-s2.0-S0925231225026086-main.pdf",
+    "location": "PDF p.5 morphology; p.6 Section 4.1; p.8 Tables 2–3 / Section 4.4",
+    "support": "多帧光流与形态动态锚点联合检测/中心定位；标签由固定参考半径起步再人工修正；消融含模块、序列长度、锚点参数化。",
+    "boundary": "这些消融不等于GT训练框宽控制；未报告参考半径数值不等于没有合理规则。期刊年2026，在线2025-11-03。",
+    "source_sha256": "9be1548ecd309483d2a4f8270c04d34e80a13c523ff123412d4029c7beeb03d0",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "feng2024simmkd",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Feng, Yunling and Lei, Yang and Yang, Xinjie and Xu, Jian and Liu, Xingxian and Xiao, Bo and Xu, Yajing",
+      "title": "{SIMMKD}: Simple Mask-Flow Keypoint Detection for Both Typhoon Detection and Typhoon Eye Location",
+      "booktitle": "ICASSP 2024 -- IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "year": "2024",
+      "pages": "5605--5609",
+      "doi": "10.1109/ICASSP48485.2024.10448466",
+      "url": "https://doi.org/10.1109/ICASSP48485.2024.10448466"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/SIMMKD_Simple_Mask-Flow_Keypoint_Detection_for_Both_Typhoon_Detection_and_Typhoon_Eye_Location.pdf",
+    "location": "PDF pp.2–4, Sections 2–4, Tables 2–5",
+    "support": "以角点和眼点联合表示，Mask-Flow逐个检测；MTED支持多目标及有眼/无眼任务。",
+    "boundary": "已有联合框点、多模型和掩膜消融；不是本研究热图基线的复现，不能照抄其指标公式。",
+    "source_sha256": "ffb444cd7e5af4e656deaba6225fcd812a9d7d0e8ab83d62f374bf26d55b678b",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "he2025tge",
+    "type": "article",
+    "fields": {
+      "author": "He, Lan and Xiao, Ling and Yang, Peihao and Li, Sheng",
+      "title": "Typhoon localization detection algorithm based on {TGE-YOLO}",
+      "journal": "Scientific Reports",
+      "year": "2025",
+      "doi": "10.1038/s41598-025-87833-8",
+      "url": "https://doi.org/10.1038/s41598-025-87833-8",
+      "volume": "15",
+      "pages": "3385"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/s41598-025-87833-8.pdf",
+    "location": "PDF pp.6–9; p.9 Table 2",
+    "support": "YOLOv8n上的特征融合、GSConv和E-EIoU损失模块消融，关注中心定位。",
+    "boundary": "不能说前人只管框而忽略中心；网络/损失模块消融与本研究监督框宽对照不同。",
+    "source_sha256": "789e19d145df51e7d5e79697ca7807574077d13547843d1b9a18c1bef9e3fedf",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "zhao2026typhoonsat",
+    "type": "article",
+    "fields": {
+      "author": "Zhao, Wenjie and Xiao, Baihua and {Fu Shenming}",
+      "title": "{TyphoonSat}: A high-resolution satellite imagery dataset for tropical cyclone detection in the Northwest Pacific (2015--2024)",
+      "journal": "Scientific Data",
+      "year": "2026",
+      "doi": "10.1038/s41597-026-08531-2",
+      "url": "https://doi.org/10.1038/s41597-026-08531-2",
+      "note": "Article in Press; bibliographic details follow the supplied PDF"
+    },
+    "source": "/Volumes/SanDiskE61/SSAproject/s41597-026-08531-2_reference.pdf",
+    "location": "PDF p.5 Data annotation; p.13 fixed-box limitations",
+    "support": "由中心自动构造1000km×1000km、200×200px框；明确固定框的局限，鼓励按任务调整尺寸或研究自适应尺寸。",
+    "boundary": "这支持框宽实验动机，不是我们首次提出问题；不能说我们已做自适应框。所用Article in Press无卷页，第三作者按PDF字面保留，未擅自拆姓名。",
+    "source_sha256": "2bb6907e059efbe1464901366f975bcf88c2ccb0059e2dd91ed61bb5f3de7104",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "ren2015faster",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Ren, Shaoqing and He, Kaiming and Girshick, Ross and Sun, Jian",
+      "title": "{Faster R-CNN}: Towards Real-Time Object Detection with Region Proposal Networks",
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "volume": "28",
+      "year": "2015",
+      "url": "https://proceedings.neurips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html"
+    },
+    "source": "https://proceedings.neurips.cc/paper/2015/hash/14bfa6bb14875e45bba028a21ed38046-Abstract.html",
+    "location": "Official proceedings abstract and author list",
+    "support": "Faster R-CNN和RPN方法来源。",
+    "boundary": "不证明本项目的MobileNetV3具体超参数或本数据性能。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "howard2019mobilenet",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Howard, Andrew and Sandler, Mark and Chu, Grace and Chen, Liang-Chieh and Chen, Bo and Tan, Mingxing and Wang, Weijun and Zhu, Yukun and Pang, Ruoming and Vasudevan, Vijay and Le, Quoc V. and Adam, Hartwig",
+      "title": "Searching for {MobileNetV3}",
+      "booktitle": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+      "year": "2019",
+      "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html"
+    },
+    "source": "https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html",
+    "location": "Official CVF author list / BibTeX",
+    "support": "MobileNetV3骨干来源。",
+    "boundary": "实际检测器实现另引torchvision；不外推本地速度优劣。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "he2016resnet",
+    "type": "inproceedings",
+    "fields": {
+      "author": "He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian",
+      "title": "Deep Residual Learning for Image Recognition",
+      "booktitle": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+      "year": "2016",
+      "pages": "770--778",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html"
+    },
+    "source": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html",
+    "location": "Official CVF metadata; local SimMKD p.5 ref.19",
+    "support": "ResNet骨干来源。",
+    "boundary": "不能把自建热图头称为ResNet论文原模型。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "zhao2024rtdetr",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Zhao, Yian and Lv, Wenyu and Xu, Shangliang and Wei, Jinman and Wang, Guanzhong and Dang, Qingqing and Liu, Yi and Chen, Jie",
+      "title": "{DETRs} Beat {YOLOs} on Real-time Object Detection",
+      "booktitle": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "year": "2024",
+      "pages": "16965--16974",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_DETRs_Beat_YOLOs_on_Real-time_Object_Detection_CVPR_2024_paper.html"
+    },
+    "source": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_DETRs_Beat_YOLOs_on_Real-time_Object_Detection_CVPR_2024_paper.html",
+    "location": "Official CVF metadata / abstract",
+    "support": "RT-DETR方法来源。",
+    "boundary": "本项目使用Ultralytics RT-DETR-L，配置及权重由运行记录说明；论文题目不代表本数据排名。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "ultralytics83100",
+    "type": "misc",
+    "fields": {
+      "author": "Jocher, Glenn and Qiu, Jing and Chaurasia, Ayush",
+      "title": "Ultralytics {YOLO}",
+      "year": "2023",
+      "howpublished": "\\url{https://github.com/ultralytics/ultralytics/tree/v8.3.100}",
+      "note": "Software implementation used: version 8.3.100; accessed 2026-12-03"
+    },
+    "source": "https://raw.githubusercontent.com/ultralytics/ultralytics/v8.3.100/CITATION.cff",
+    "location": "Tagged CITATION.cff and official YOLOv8 documentation",
+    "support": "YOLOv8及RT-DETR实际软件来源，锁定8.3.100。",
+    "boundary": "tag内cff仍写version8.0.0及2023首发日期：引用原作者/年，实际版本在note明确。无YOLOv8正式论文，不编造。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "torchvision0172",
+    "type": "misc",
+    "fields": {
+      "author": "{TorchVision contributors}",
+      "title": "{TorchVision} detection models, version 0.17.2",
+      "year": "2024",
+      "howpublished": "\\url{https://github.com/pytorch/vision/blob/v0.17.2/torchvision/models/detection/faster_rcnn.py}",
+      "note": "Versioned implementation; accessed 2026-12-03"
+    },
+    "source": "https://raw.githubusercontent.com/pytorch/vision/v0.17.2/torchvision/models/detection/faster_rcnn.py",
+    "location": "Functions fasterrcnn_mobilenet_v3_large_fpn and weight enum",
+    "support": "具体Faster R-CNN MobileNetV3-FPN实现/COCO权重来源。",
+    "boundary": "本项目覆盖参数以保存配置为准。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "lin2014coco",
+    "type": "misc",
+    "fields": {
+      "author": "Lin, Tsung-Yi and Maire, Michael and Belongie, Serge and Bourdev, Lubomir and Girshick, Ross and Hays, James and Perona, Pietro and Ramanan, Deva and Zitnick, C. Lawrence and Doll\\'{a}r, Piotr",
+      "title": "Microsoft {COCO}: Common Objects in Context",
+      "year": "2014",
+      "howpublished": "arXiv:1405.0312",
+      "note": "Metadata follows arXiv v3 (2015)",
+      "url": "https://arxiv.org/abs/1405.0312"
+    },
+    "source": "https://arxiv.org/abs/1405.0312",
+    "location": "Author-deposited record v3",
+    "support": "COCO预训练数据来源。",
+    "boundary": "只说明数据集，不把COCO IoU AP说成本项目中心距离AP。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "russakovsky2015imagenet",
+    "type": "misc",
+    "fields": {
+      "author": "Russakovsky, Olga and Deng, Jia and Su, Hao and Krause, Jonathan and Satheesh, Sanjeev and Ma, Sean and Huang, Zhiheng and Karpathy, Andrej and Khosla, Aditya and Bernstein, Michael and Berg, Alexander C. and Fei-Fei, Li",
+      "title": "{ImageNet} Large Scale Visual Recognition Challenge",
+      "year": "2015",
+      "howpublished": "arXiv:1409.0575v3",
+      "url": "https://arxiv.org/abs/1409.0575v3"
+    },
+    "source": "https://arxiv.org/abs/1409.0575",
+    "location": "Author-deposited record v3, January 2015",
+    "support": "ImageNet分类预训练来源；本机runner指定IMAGENET1K_V1。",
+    "boundary": "这里采用已核arXiv版本，不拼入未核期刊卷页。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "zhou2019points",
+    "type": "misc",
+    "fields": {
+      "author": "Zhou, Xingyi and Wang, Dequan and Kr\\\"{a}henb\\\"{u}hl, Philipp",
+      "title": "Objects as Points",
+      "year": "2019",
+      "howpublished": "arXiv:1904.07850",
+      "url": "https://arxiv.org/abs/1904.07850"
+    },
+    "source": "https://arxiv.org/pdf/1904.07850",
+    "location": "PDF p.3 Section 3, Eq.(1); local pointheatmap/core.py lines38–46",
+    "support": "中心热图与修改focal loss（alpha2/beta4）的文献依据，已核本地实现公式。",
+    "boundary": "本机为自建点热图基线，不称完整复现CenterNet；固定sigma、无完整框回归等差异按本项目代码写。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "jmaformat",
+    "type": "misc",
+    "fields": {
+      "author": "{Japan Meteorological Agency}",
+      "title": "Format of {RSMC} Best Track Data",
+      "howpublished": "\\url{https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html}",
+      "note": "Section 2: data-line grade and coordinate definitions; accessed 2026-12-03"
+    },
+    "source": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/e_format_bst.html",
+    "location": "Section 2, fields C, DDD, EEEE",
+    "support": "grade2=TD；grade6=ET；3/4/5/9为TS及以上相关分类；中心经纬度单位0.1度。",
+    "boundary": "JMA格式不能替代提供者自己的筛选规则；不得由格式直接宣布完整标注。",
+    "checked_on": "2026-12-03"
+  },
+  {
+    "key": "course2026project",
+    "type": "misc",
+    "fields": {
+      "title": "Random Signal Processing: Project Instructions, Autumn 2026",
+      "year": "2026",
+      "howpublished": "Course slides supplied to the project team",
+      "note": "Slide 16; original title: {\\guidancefont 2026秋随机信号处理-项目说明}; author not identified in the supplied record",
+      "key": "Course project instructions"
+    },
+    "source": "/Users/bruce/Library/Containers/com.tencent.qq/Data/Downloads/2026秋随机信号处理-项目说明.pptx",
+    "location": "Slide 16; writing_materials/methods/threshold_evidence.json",
+    "support": "大视场中心检测建议3度阈值，是本项目主容差的课程来源。",
+    "boundary": "不是国际行业或业务合格标准。幻灯片小于、本实现小于等于的边界由方法明确；授课作者未确证，不猜姓名。",
+    "source_sha256": "a733a9533541e93d0cc021c60a9004badc8f00c770895e57fde8499a5b4a94dd",
+    "checked_on": "2026-12-03"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "status": "DONE",
+  "reviewer": "成员 C 本地辅助复核（单一初审记录）",
+  "findings": [
+    {
+      "issue": "12份旧验证预测的主AP复算",
+      "evidence": [
+        "reference_val/expected_jobs.json",
+        "code/evaluate.py",
+        "work/evidence/metric_recomputed.json"
+      ],
+      "conclusion": "12/12任务覆盖99图105点。公共评测器和独立实现都复现期望值，独立实现最大绝对差4.44e−16。同分按图ID及原图内候选顺序稳定，最近距离同分取较低目标索引。AP对导出候选排序插值，不用0.25预筛。",
+      "impact": "当前标注下未发现影响旧主分数的评价实现硬错误。",
+      "unresolved": "权重、训练效果和测试集范围不由这些固定验证预测检验。"
+    },
+    {
+      "issue": "固定12图的边界条件与逐候选结果",
+      "evidence": [
+        "work/evidence/metric_12_image_trace.json",
+        "work/evidence/解释与负责人待确认.txt"
+      ],
+      "conclusion": "固定盲审顺序的前12张都是train，依约定按val匿名ID补足12张，生成12×12=144个逐图任务复核记录。含1个真正空导出、22个有导出但未过0.25的图×任务，以及22个出现半径内候选因目标已用而未匹配的图×任务。合成控制单独覆盖同分与半径边界。",
+      "impact": "空预测产生对应漏检。重复近点不能重复计为命中，匹配距离均值只对命中的子集定义。",
+      "unresolved": "12图分析核查实现行为，全量描述以99张为准。"
+    },
+    {
+      "issue": "匹配半径与最高分候选诊断",
+      "evidence": [
+        "work/evidence/metric_recomputed.json",
+        "work/evidence/解释与负责人待确认.txt"
+      ],
+      "conclusion": "5、10、15、20、192/7、40、80 px均列。5 px时YOLOv8n均值最高，10 px时Faster R-CNN MobileNet最高，原主半径Faster R-CNN MobileNet仍最高。另以每图最高分候选到最近标注的距离报告有候选误差和含空图的失败数。",
+      "impact": "排名随所需定位精度改变；匹配距离和最高分候选距离覆盖不同对象，后者也不能代表双目标全部命中。",
+      "unresolved": "此为固定旧验证输出的事后敏感性，分组不确定性与正式汇总由负责人统一处理。"
+    }
+  ],
+  "unresolved": [],
+  "evidence_files": [
+    "work/evidence/recompute.py",
+    "work/evidence/metric_recomputed.json",
+    "work/evidence/metric_12_image_trace.json",
+    "work/evidence/解释与负责人待确认.txt"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "models": 36,
+  "test_images": 121,
+  "test_targets": 124,
+  "groups": 18,
+  "training_seeds": [
+    6,
+    7,
+    22
+  ],
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 271027,
+  "percentile_method": "sorted samples at floor(q*(N-1)): zero-based indices49,1949; consistent with development reference",
+  "independent_bootstrap_comparisons": 72,
+  "maximum_difference": 8.881784197001252e-16,
+  "test_manifest_sha256": "49ba3c47e49aa20170fd6670e707d8a0025bef8c29fd893224e8fa404da16789",
+  "inputs": {
+    "RETURN_B.zip": "e46e7cc79248c45f614349940e4fffb97324956aee8b790fe26034934230a34b",
+    "RETURN_C.zip": "15060f54a53a33aaa1fd9c5ccdcd7fa61b065f789ac051ecc8a9ff67c5048823",
+    "RETURN_A.zip": "ab9eeba13a01865f9741f3fc419f2f3d248891d83890a8c423b941b7075aba11",
+    "RETURN_D.zip": "fc7b02387844bf3d495c15da770061453efa51e8679042ca40dfbda2c881541b",
+    "RETURN_Lead.zip": "4c6a6b8572da00f16b974cb2e03a55a5ed5e8326d9e6462df8900b833d30a55c"
+  },
+  "scripts": {
+    "final_stats.py": "d081b6d0e3fea2999b7911601121d2537a1656791b106b78dbbc620b724ace33",
+    "coordinator.py": "8b6899d2fb6f98078579f5d956c3704ec8b02b9d54fe8db58f3cdc0703da131f"
+  },
+  "metric_scripts": {
+    "evaluate.py": "3fecdf28bcb96b395cfc34519e83c3add51afbe56dfe681cf8031b28dd95fb1f",
+    "box_evaluate.py": "a5c8d53a2db1eea93b5ed64db3b1d58ba12b5b618051c09301fdea4d0f0e28aa"
+  },
+  "design_sha256": "30f893bf56ca862493761c754babbfab5621c954409e4ffc96d40b06e5d5eda1"
+}

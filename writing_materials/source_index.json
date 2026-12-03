@@ -1,0 +1,626 @@
+[
+  {
+    "section": "intro",
+    "file": "writing_materials/intro/literature_audit.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_coverage_20261202_01/四篇全文补审与贡献定位_v0.2.txt",
+    "sha256": "ac98fc02fe81168c8c8928e64873c02a8a44d021767a279966674daae0a2f777"
+  },
+  {
+    "section": "intro",
+    "file": "writing_materials/intro/coverage_history_v01.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_coverage_20261202_01/参考文献覆盖与贡献风险.txt",
+    "sha256": "de9913d529715f8632965b5d9ca09c73849b97dd919d55f15f5c7823a6621d4d"
+  },
+  {
+    "section": "intro",
+    "file": "writing_materials/intro/physics_enhanced_review.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_wang2024_20261202_01/原文审查与创新定位.txt",
+    "sha256": "ae00197273d2049cd79a6d8ebc8a99a18ed1e57f29e4023acfa40ff9e578ae60"
+  },
+  {
+    "section": "intro",
+    "file": "writing_materials/intro/ofmad_review.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_wang2024_20261202_01/OFMAD_全文核查与创新边界.txt",
+    "sha256": "b3593c3b82541f6b513d1aeaf3738ec1451bdb1f2292ce6cb7fc6179c07968da"
+  },
+  {
+    "section": "intro",
+    "file": "writing_materials/intro/simmkd_review.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_wang2024_20261202_01/SimMKD_浏览器全文核查.txt",
+    "sha256": "60554e5ea7449b9a5a250ebaf18ad03a780f49ce635e8f08f7243559ca903e94"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/accepted_methods.md",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/03_实验设计与图注.md",
+    "sha256": "1deb39e367f656e7af2a8aaf4bf7fafbc72ec9e43e7486828f004b8df350a11f"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/resources.md",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/02_资源与训练预算.md",
+    "sha256": "79cc00c65bcaf30bad75a3202377d87f8239248cff87abf02ac78b1657552a1f"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/configuration_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/configuration_audit.json",
+    "sha256": "9497efbf81f923c8198a705c90df2b0d05502ba0da77367100dbc1249a658f82"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/r2_r3_configuration_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/r2_r3_configuration_audit.json",
+    "sha256": "c94756026115fb7e7a9b7808afbf2e4c1b346bd71dd2229908cce143ada2c48a"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/threshold_evidence.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/threshold_origin_audit_20261202_01/evidence.json",
+    "sha256": "3f590f1e442dd3d9036f2f1c7d22cbaa9fea8eef4b03fd8cec00439f97dd7b35"
+  },
+  {
+    "section": "r1",
+    "file": "writing_materials/r1/aggregate_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/table.json",
+    "sha256": "e0fd1f658c75f3a4be9cd05d9e9b07ace474b9f46ea432268d8ab5b29cc0a165"
+  },
+  {
+    "section": "r1",
+    "file": "writing_materials/r1/per_job_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/per_job.json",
+    "sha256": "816c2504a1030afa1adf988a754d9591353c50b8b81c95a6e658f3a764e5ac04"
+  },
+  {
+    "section": "r1",
+    "file": "writing_materials/r1/paired_intervals.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/paired_intervals.json",
+    "sha256": "6cf3cb473ee33f62c3084c13619a49557ec572fdaf5d3b580ca877ece83c31eb"
+  },
+  {
+    "section": "r1",
+    "file": "writing_materials/r1/radius_diagnostics.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/critical_review_20261124_01/posthoc_diagnostics.json",
+    "sha256": "b652c87a0f36c188ded0665d064ff5dbe7b1f727bf311bc12df4359b7816e856"
+  },
+  {
+    "section": "r2",
+    "file": "writing_materials/r2/aggregate_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/table.json",
+    "sha256": "e0fd1f658c75f3a4be9cd05d9e9b07ace474b9f46ea432268d8ab5b29cc0a165"
+  },
+  {
+    "section": "r2",
+    "file": "writing_materials/r2/per_job_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/per_job.json",
+    "sha256": "816c2504a1030afa1adf988a754d9591353c50b8b81c95a6e658f3a764e5ac04"
+  },
+  {
+    "section": "r2",
+    "file": "writing_materials/r2/paired_intervals.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/paired_intervals.json",
+    "sha256": "6cf3cb473ee33f62c3084c13619a49557ec572fdaf5d3b580ca877ece83c31eb"
+  },
+  {
+    "section": "r2",
+    "file": "writing_materials/r2/radius_diagnostics.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/critical_review_20261124_01/posthoc_diagnostics.json",
+    "sha256": "b652c87a0f36c188ded0665d064ff5dbe7b1f727bf311bc12df4359b7816e856"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/aggregate_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/table.json",
+    "sha256": "e0fd1f658c75f3a4be9cd05d9e9b07ace474b9f46ea432268d8ab5b29cc0a165"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/per_job_all.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/per_job.json",
+    "sha256": "816c2504a1030afa1adf988a754d9591353c50b8b81c95a6e658f3a764e5ac04"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/paired_intervals.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/paired_intervals.json",
+    "sha256": "6cf3cb473ee33f62c3084c13619a49557ec572fdaf5d3b580ca877ece83c31eb"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/two_yolo_baselines_review.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/yolo_cross_environment_audit_20261203_01/核查结论.txt",
+    "sha256": "0f85e60dc0926c736220ef38a5a2d1d936a9639669fd2e3ac33bdace0158ed72"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/two_yolo_baselines_evidence.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/yolo_cross_environment_audit_20261203_01/audit.json",
+    "sha256": "9b3bcce172e7fc78a6265d5c02ddedf6672b9b53ed4a0e42a998bb426f7c155e"
+  },
+  {
+    "section": "r3",
+    "file": "writing_materials/r3/pretraining_prior_work.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/literature_coverage_20261202_01/四篇全文补审与贡献定位_v0.2.txt",
+    "sha256": "ac98fc02fe81168c8c8928e64873c02a8a44d021767a279966674daae0a2f777"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/val_summary.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/table.json",
+    "sha256": "c21d3b246e5cc4c25c8cf010a832c843c1ed2402254ff72c900815b6eb99e1f2"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/per_seed_comparison.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/per_job_comparison.json",
+    "sha256": "8ebcc1b8095bcd45c63d75897fc3c73289f7db767af1690777abd2f471f724d4"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/heatmap_selection_grid.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/heatmap_selection_grid_diagnostic.json",
+    "sha256": "8f9b3474bf465b24d9cd44dc9e7f18b870b8ae0a7010fce0a66f4b7cc5a08659"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/selected_models.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/frozen_selection_15.json",
+    "sha256": "0420b5aaf20e9ab6c4500708d049d174342f7c6cc3619f2be85ccf10066a2211"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/heatmap_candidate_grid.png",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/Fig3_heatmap_candidate_grid.png",
+    "sha256": "aedf3969beae8a32ee2ff6cfc35f3d755e4bba893176436968394a499d1a37bf"
+  },
+  {
+    "section": "cases",
+    "file": "writing_materials/cases/case_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/case_audit.json",
+    "sha256": "7511654d71e86c020c2820b1b65f3aa31021c8db2e519dd5d22720d236503a33"
+  },
+  {
+    "section": "cases",
+    "file": "writing_materials/cases/audit_cases.py",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/paper_integration_20261203_01/audit_cases.py",
+    "sha256": "13708ba31a12773b6ec9b86d5ebb52bbf86b8342695a3f2d2ff0cd185fc1e1a4"
+  },
+  {
+    "section": "shared",
+    "file": "writing_materials/shared/main_result_provenance.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/provenance.json",
+    "sha256": "4a20208e06efb55965d91a8ee92dbc6e2f8350450081e7e607448bcd409f2f38"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/scoring_reference/evaluate.py",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/审计脚本快照/evaluate.py",
+    "sha256": "3fecdf28bcb96b395cfc34519e83c3add51afbe56dfe681cf8031b28dd95fb1f"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/scoring_reference/box_evaluate.py",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/审计脚本快照/box_evaluate.py",
+    "sha256": "a5c8d53a2db1eea93b5ed64db3b1d58ba12b5b618051c09301fdea4d0f0e28aa"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/scoring_reference/snapshot_final_stats.py",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/final_benchmark_20261123_01/报告与图表/审计脚本快照/snapshot_final_stats.py",
+    "sha256": "d081b6d0e3fea2999b7911601121d2537a1656791b106b78dbbc620b724ace33"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/provider_statement.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/provider_explanation_20261126_01/provider_statement.json",
+    "sha256": "acb6a65be25fcd5028d4c98e19202fffae8a132196545ef7daba9d06c72491d8"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/说明.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/provider_explanation_20261126_01/说明.txt",
+    "sha256": "36ec38f500d6d3ade3b8226c8e7798bbd3b2ed53bc2bb39d2d4ca822a9a89c35"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/提供者轨迹截图.png",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/provider_explanation_20261126_01/提供者轨迹截图.png",
+    "sha256": "fc4175b35faa38e53bc5db67b46a0deba84abd55991f8193719c67f286878253"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/C_correction_20261126.txt",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_seed06_intake_20261129_01/received/C_分类勘误_20261126.txt",
+    "sha256": "f49db6773a60058de0c02a1840000d76f77d3a120cefbc85f3f60cce756d1333"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/C_intake_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/acceptance.json",
+    "sha256": "850a95313fd8f9fd1b1542e8c15b9e8ab2e2116eb0e892f4e37af16e6eeb28fe"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/classification_reference.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/C_分类更正参考.json",
+    "sha256": "4a99a4c3e5caffeab734efb3827315eeacf066ce1eee606a88ef8259f7028418"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/automated_label_audit.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/automated_label_audit.json",
+    "sha256": "618233c56c867c77736c1fd259059b32973ab130692b5d2672f5a36128c08b26"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/forms/coordinate_evidence.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/forms/coordinate_evidence.json",
+    "sha256": "5e78677f3d49bb1388c18e6283973d24500de91e4fae21d446d088657c8fb76e"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/forms/metric_review.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/forms/metric_review.json",
+    "sha256": "c61974eb999f71fbe0dc00a7daa0cadea959b6abc5a9901cf2822cf2a8471376"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/forms/priority_flags_review.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/forms/priority_flags_review.json",
+    "sha256": "873273bd259d2022ad17a0e642177c0dd475ed1b63a984efd4637ae99460a3c8"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/work/evidence/metric_recomputed.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/work/evidence/metric_recomputed.json",
+    "sha256": "6d5a8e265fd08377e1928a8aaa6ac788fd4cfb77d3d9e9d18828cec391707229"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/label_scope/original_C/work/evidence/scope_recomputed.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_intake_20261125_01/received/RETURN_C_final/work/evidence/scope_recomputed.json",
+    "sha256": "98224a9cb18046adea4e09ea27ae80c0d885951d9eb7d2948ad3437fc2a21091"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/acceptance.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/acceptance.json",
+    "sha256": "41794d7b46397ca84cc53f78d43171dfa9899ad1f9729ca81a81e2bb45387b5d"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/candidate_curves.png",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/Fig2_candidate_curves.png",
+    "sha256": "a18509ece1da14591e455b18507e732abcbde4d1b7a56f7693dfbb68f5d8bef6"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s06_e90/resolved_config.json",
+    "sha256": "80b50df64d71e2758fe57529943da75646bb416d5d708492ea5fa43eb7b54e73"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s06_e90/training_trace.json",
+    "sha256": "1430fe0518c52d17fc2ee9f64e2dc03df63ddcb94f74786f91b3b1695c712b0b"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s06_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s06_e90/environment.json",
+    "sha256": "d10036ece7598d663dc5f0db4fc4b3960cc28dc21314140fede17b4b0ef35ad7"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s07_e90/resolved_config.json",
+    "sha256": "a2acb28811e680403e4be4ac3d6e7eab3d11b0d9c46f8cc8719bd32d39169f63"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s07_e90/training_trace.json",
+    "sha256": "cd3a83a6183b41f5da0a0f4119fc9cb2aad2116eef7cf05eac71f8dc67a104c7"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s07_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s07_e90/environment.json",
+    "sha256": "d10036ece7598d663dc5f0db4fc4b3960cc28dc21314140fede17b4b0ef35ad7"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s22_e90/resolved_config.json",
+    "sha256": "e8ef20b4381701f0ca07cd3948192c69894b3ba90abe6812eb217392e6cb4db9"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s22_e90/training_trace.json",
+    "sha256": "bc8419e221e11a48a1d1eb8986cb29cd0d2691bd3353b3e80aead13c6c8e6554"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_A_frcnn_coco_s22_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_A_final/runs/SUP_A_frcnn_coco_s22_e90/environment.json",
+    "sha256": "d10036ece7598d663dc5f0db4fc4b3960cc28dc21314140fede17b4b0ef35ad7"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s06_e90/resolved_config.json",
+    "sha256": "a211e76138e592e8b7a69bc0118943bf55d8536fa8f242ca38d654f29462caae"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s06_e90/training_trace.json",
+    "sha256": "973f10215f919540bc4a129ff8d1c80f55f50bb8c43bd45897a3e44fc121e6d0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s06_e90/environment.json",
+    "sha256": "b7884b3053e26bae696f81f11f2e657f6c74589ad45f46e137adf3ec8d16dfce"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s07_e90/resolved_config.json",
+    "sha256": "f2e0cf85fdd12fa37c655917e5c9cfeb6f83b96f304e04b5c2dfae7d2b6f8988"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s07_e90/training_trace.json",
+    "sha256": "db8260018d626ae7606eef298c8232f6ea2261b6066ea92adc06e8e58bfd71aa"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s07_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s07_e90/environment.json",
+    "sha256": "b7884b3053e26bae696f81f11f2e657f6c74589ad45f46e137adf3ec8d16dfce"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s22_e90/resolved_config.json",
+    "sha256": "d89a92bd9c23f1fe1e078a203d0fab13cdc7877ae32d01d6df326681aa06d0cb"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s22_e90/training_trace.json",
+    "sha256": "116f2db2d2ce4d4e4f2122e49ee6b24f565466fc9e027393bc8394616170a831"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s22_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_B_final/runs/SUP_B_rtdetr_coco_s22_e90/environment.json",
+    "sha256": "b7884b3053e26bae696f81f11f2e657f6c74589ad45f46e137adf3ec8d16dfce"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s06_e90/resolved_config.json",
+    "sha256": "490c50d79533131e27b2c9cfe6000e9a9be3cbaa97a1126cb2466e0e2b46c1b9"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s06_e90/training_trace.json",
+    "sha256": "58d7b7c08b209faf3d955c422127bf83a9b4084739eebd542bde0121992813cc"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s06_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s06_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s07_e90/resolved_config.json",
+    "sha256": "219a4d9961bb121cd8e45f4f51cb768a4b651d04f9f656515db84db5f127a725"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s07_e90/training_trace.json",
+    "sha256": "9765164179214fddf915470f9d96b7cadf49dfce068905e2ff4c03c49f51f999"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s07_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s07_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s22_e90/resolved_config.json",
+    "sha256": "84427f587b6e8e109e411b4076c585cb7113f9ec5e6bfcb0ff0852d1d8e797da"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s22_e90/training_trace.json",
+    "sha256": "535e891e3a6f69a5133b5880002f387838e738ef22dd2424fbc2a06b8f19eddc"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_coco_s22_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_coco_s22_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s06_e90/resolved_config.json",
+    "sha256": "4e46601d43625d3a4de0a9e1263a320e95dcd4663fc3f5f2086ef0f12c743cb9"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s06_e90/training_trace.json",
+    "sha256": "777a6dbbe110eb3d33e5f45a7d3b226456b282e82040417dca4e5984ed8c7b24"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s06_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s06_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s07_e90/resolved_config.json",
+    "sha256": "7889bdb90a0124b19cb97ef356133350f0ef72916b350c0c71378517ab53aded"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s07_e90/training_trace.json",
+    "sha256": "eef70d7336f9a64c86cef4cfcc1ad043a34034c80fcf9e1390f6af5cb7af16cb"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s07_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s07_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/resolved_config.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s22_e90/resolved_config.json",
+    "sha256": "ae1e0a5f3153481b418f3ea38a834399c0e8c85e35cd9729a7c258f0b2db08e9"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/training_trace.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s22_e90/training_trace.json",
+    "sha256": "23b19f21a062df501a8eae37f808cb2b76fd9ff7afbf29274bc070b4f3b47a4d"
+  },
+  {
+    "section": "long_training",
+    "file": "writing_materials/long_training/run_evidence/SUP_D_yolo_random_s22_e90/environment.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/reviews/supplement_final_intake_20261201_01/received/RETURN_D_final/runs/SUP_D_yolo_random_s22_e90/environment.json",
+    "sha256": "14146ed3d99f26e8c59f44293f572957c33797cf20323c73ded8c2def67ee2b0"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_00.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed06/args.yaml",
+    "sha256": "60873a5495703c2f7a88130553dabf2cebe450d4c2f832a0d55259af3df08d6f"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_01.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s06_attempt01/config.json",
+    "sha256": "6beae45ac59bca2e968e8f368b5505de09d9ddb704d6e2d4bfa295d7d77bdd62"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_02.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s06_attempt01/args.yaml",
+    "sha256": "a0c825d4ead7977d984e2a87588ead4b30f0fba432d1c659e8299cc316d4a163"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_03.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261108_train30_seed06_01/training/config.json",
+    "sha256": "64c1df981cba8d6650d3257512abd0e03b72c71113f9743124b9074e1fe1a629"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_04.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed07/args.yaml",
+    "sha256": "13b35258804acc2a4217892dadeff6391e63abfd90e1c86a742790bf85beff0d"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_05.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s07_attempt01/config.json",
+    "sha256": "c6a40a4e0c4c00dcb51ef51e26234d6fa0d13b225cf72040ab942c6735f99dc8"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_06.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s07_attempt01/args.yaml",
+    "sha256": "2835e654b70ae05725eaef40473c9a44264c2b911297e24390e34f0c187e99be"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_07.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261110_train30_seed07_02/training/config.json",
+    "sha256": "6a198218f138fa030f13c95c462f3244ac049b1def5d29fd924b30ef5f4f88fc"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_08.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261028_yolo_baseline_01/models/main_seed22/args.yaml",
+    "sha256": "61d6aa5281b0ea6b793988d2a79579b05edab4cecf9a48216dd488e140e87e6a"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_09.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/A/memberA_results_trace_delivery_20261110/runs/R1_frcnn_mobilenet_s22_attempt01/config.json",
+    "sha256": "1ff7f41a90cba80bf47a8dceff0e7c734e1d30e46f9a0867b6008e5ae0edf2a6"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_10.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/incoming/submission_20261118_01/B/RTDETR_成员3_验收交付_20261118/runs/R1_rtdetr_l_s22_attempt01/args.yaml",
+    "sha256": "f1e9f8483a67adc70039dcd6197baa0eb09b77b13c38b4107c858241a624f4af"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/configuration_audit_11.json",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261110_train30_seed22_01/training/config.json",
+    "sha256": "68af5af61bfce840b9dbe2c26906bbc14e37b1ac4b92f1b2b53a7baa2656c936"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_00.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed22/seed22/args.yaml",
+    "sha256": "1888369e10fc08194cc36f7f3fa2d0a8bf839194d02753add16d684e2d000211"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_01.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed06/seed06/args.yaml",
+    "sha256": "0aefd0cc98b28c6c019b608265d48ce3759fcda39134cdb82fdb575d00945296"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_02.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed07/seed07/args.yaml",
+    "sha256": "f09f91eb350c13cee9ee9cf3712d50e9f279451aca4baa31fbe459797137ad0d"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_03.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed06/seed06/args.yaml",
+    "sha256": "8416b7d629769d38a1335f4a7b680f3fefab042b2e8142043aa705dbfce79fa3"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_04.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box3_seed22/seed22/args.yaml",
+    "sha256": "9fa0675d76a6f3fe10df146a55c3fe416f5d062b08734ae1ad98574f0e9f07e1"
+  },
+  {
+    "section": "methods",
+    "file": "writing_materials/methods/main_configs/r2_r3_configuration_audit_05.yaml",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/run_20261101_member1_01/runner/R2_locked_20261101/box7_seed07/seed07/args.yaml",
+    "sha256": "31d9e5daab7ea7ccfa7f1bfe785b7028c98c080ebbe14ff0cc3ae1115095b4b0"
+  },
+  {
+    "section": "references",
+    "file": "writing_materials/references/pointheatmap_core.py",
+    "source": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261108_train30_seed06_01/source/pointheatmap/core.py",
+    "sha256": "3dcc06f25341195f7853eb115ae6c50d5fa0b3c9caccb70fbfa203c970a7f995"
+  }
+]

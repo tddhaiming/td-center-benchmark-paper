@@ -1,0 +1,512 @@
+{
+  "ppt": "/Users/bruce/Library/Containers/com.tencent.qq/Data/Downloads/2026秋随机信号处理-项目说明.pptx",
+  "ppt_sha256": "a733a9533541e93d0cc021c60a9004badc8f00c770895e57fde8499a5b4a94dd",
+  "slide16_text": "     Chapter 4 项目任务拟定参考 16 TD 中心检测 ： 定义预测中心与真实中心的距离判定阈值（大视场下，建议阈值为 3° ），误差小于该阈值判为检测到该 TD ，反之，则判为未检测到该 TD 。 TD 水平框检测 ： 定义预测框与真实标注框的交并比 ( IoU ) 判定阈值，误差小于该阈值判为检测到该 TD ，反之，则判为未检测到该 TD 。 常用评估指标： AP, AR, FROC 曲线等 {5C22544A-7EE6-4342-B048-85BDC9FD1C3A} FPI AP 0.25 0.5 1 2 4 DINO (2023) IoU_thr =0.5 0.4438 0.5740 0.6331 0.6805 0.7396 0.492 IoU_thr =0.4 0.5503 0.5503 0.6923 0.7456 0.7929 0.577 IoU_thr =0.3 0.6036 0.6864 0.7396 0.7988 0.7988 IoU_thr =0.2 0.6272 0.6982 0.7633 0.8225 0.8698 0.677 DINO 模型 [8] 的红外单源数据水平框检测结果示例 [8] M. Caron et al., “Emerging properties in self-supervised vision transformers,” in 2021 IEEE/CVF International Conference on Computer Vision (ICCV), Montreal, QC, Canada: IEEE, Oct. 2021, pp. 9630–9640.  doi : 10.1109/ICCV48922.2021.00951. style.visibility",
+  "prediction_files": [
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "cfb08cd8a1302215294d1f978024eba662a72c3f55bb9e29884cb554519ff3c1"
+    },
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ee1613d951bb3bf9a801e02c1e95561bf08de20a41795d6b2ce952a3d924bcd9"
+    },
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "e91044364eb9e5b2742c71e8d948b29c142baa8545f8d0a4dd2ee9a4869b6092"
+    },
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "3a0a57de6e91bc219ba86fe80a5c746f5fbc5d352150aae0407e6e025555a27e"
+    },
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "cea91ebfc086bf0e5a1d2fbc4006eb7cd371ce4404833de5e27ff1b2855d80b7"
+    },
+    {
+      "archive": "RETURN_A.zip",
+      "file": "returns/R1_frcnn_mobilenet_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ae9503a98f40096c0a500669fe528390954a49d6bb64edd6bb84d795a3bd4c07"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "351ef6535bb6b5b2c94b4878742ced36b836732544c263670f9d5228fbff6abd"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "14322679c9295ed3670e52cfced6fa64c245a92dc2ed7edecd2b10b8eb0656e4"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "bf93af384862d91e44fd4b66e94495f5e2d772c4cdad2a101b4d576111c2b04b"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "95adf9cef3f20151d47bd9ecdd7dc7db51b633ed11de435a01dd505797b91375"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "10e7f722aba66c5aad51c7b975484c7114076039db3d8440fa83ad84dfbc84f9"
+    },
+    {
+      "archive": "RETURN_B.zip",
+      "file": "returns/R1_rtdetr_l_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "f9c52e3d6063b8068436cdc3b254ce27205903559c3648fc0ab8667ce6f6fd7c"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "df8cd0d14aeecfe685c259efa25982da84389fc66059e17a80d30ef56da25c36"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "9ba373742e3cc2aad3eede4345634d64d410a456e1daa793ac2693706ede7b24"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "4e8d23bf81e6af2d5a3461d6e7219a3cce5393040e5195e9ec321e9da188b840"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "3581b40535ca24e4a9f025e33f99cfe00a94f2170965b081fd31ed9185f6bcb9"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "a0238024ef7b6b5a6e68454de7153bcdf7bc50c22151342f7f6ef12260bc16aa"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_coco_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ba554585697111bb714d7147f0d470dfdc22c281e03b49386050364b8e848ad1"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "6b10b4958e08b23fbee413a88f695fc9c4f6b68cc5dd09c20579a6deaaf740eb"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "0bcaeee67175a51d33fa29b63727a2cfb4ba94e7ac31d6d5d715ba952c857ec2"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "32922cc11b7d34dddf14c416c214525e76ff556673f98229edc38f6fc6ef56e2"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "e36ae01bd794206b32d7d9444caf233727c81ef0dbdc948964166e0a846c531d"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "cba4860f24b24948407d42d0d359ef058d90bd49b38e05bb7b76c0391f3a122b"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f25_random_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "9988e8e9f270c5d279cc2b853b9f04a6c2dcb8007c64bbd190250d91819b3323"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "5029f916ee1a0959e5506410499ddd0b818cf21a78b5cdb410983cb5414e796c"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "423cb6e5587b00f6182f94b56ff7d570f828e73cfebeb4eadb394406e5466078"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "3fd667274eda2f485e75cd21f65c79153769711bb49287fc82573fe473a8538c"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "eba49d5637ff42796fb2908393b99368d660d6244f4d19e6f1fd48bd369d0b8e"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "29eb91c4fe345403e83e769324f5518abf97b6fded82680fbcc1035f0c8d2714"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_coco_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "64c7d4510bc28d26164580493b3bf1283f5126277c42ad29f283315ed8c88f2c"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "ffe99813598ec7a74081ec6cea026c9fd514a14d04a954d3bdf150eeb284c316"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "1d5ae4a6351aedcd5343575085af1f8675e7dc023a4402c25196dc963ea5918a"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "c114607dc3263615fd2c2a4f539f36e2194a8146569e4e9716c925750e28fa67"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ec8e76a05143c6d76bd8130b06d77ced87af77f5f6f681a42d556ce278064832"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "45db6c06413f1f84e322bc251a242850b1e4bbe4a008c742ae45ada65c413e4c"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f50_random_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "71526f8cb7e8411a21fe0ed34164f7b37d6cfb74da635b2367200790f3b62068"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "b6f351bbea525c77e0ce897eb89249292dd71f3065aae8d4587e9396982b847b"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ae347e065a9f27434226194e8200d5895d137baf76f854457ad141cc94e66c0a"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "285df814700e2d38b0c6556b981c50fa8299a4e3f43c95ba866104609080563e"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "477f79257ce8ddac8222c9b636c77161403ed86130dc368bd9b4d54c6c8dc518"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "4b85cc866884209494c32cd906099a938dcb194532d891d4fe8a6b701e1cb6d0"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_random_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "c37824aaa74832cbb87be95d586f9000138fed4a7cbbf7420349178c90ea2ecf"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "a6b590961f4b82911038e9e984b82433e538bef8baea9ef64e110449f14b8cbd"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "ea14f2b95b132d45651d1b04ee0c8c5d1207267b81fe1aee32fa58c9cd35a004"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "2ee1f4abd4063e14e47d12d78d9b8061201f5a19652ab3c6fbb1c847e60bee37"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "585bb78aa1bca4450dbf6c0c7e7cb5c6b329d9d0c31d5a7f90df48e649220c8e"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "7718574c99387ad851b2d8062353ce44f65065b1f856e5c0a1d64a720dad2f51"
+    },
+    {
+      "archive": "RETURN_D.zip",
+      "file": "returns/R3_yolo_f100_coco_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "a9eb6986efeafb39b36847aeffd848074a106923b397c3be8c0ecf3aa086ec46"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "7cd656d19652981720db2c29effed7c16cdf3d28acc948bdbd2863723e71acbd"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "09fa7cf2bae17513e0f364e5fbcb616bb11c3b9a87c6ef1f89201a4a63821c0a"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "7778b3334b810417c0cb04db161af6614cd7cbf2ead5f3a2952ef979c2d343ef"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "fc047f434114e34de6e285f7c492d23ffe8610f3bec61617f78c5843134b3223"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "a94f8ce9fc1d3a0fc00427af4807a1390f458aa40cf284b2e072ed5392c7e03e"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "c9302612097ba0dfd4d09501b3d8433b39aa4ed88a530ef6b5f18c1c1204fe25"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s06/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "56d00295fc5c18cab444066a8129e750e59654258234fa87037e41eef5d9c3ab"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s06/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "33596f70b530f01855a3d54e342ea26e4020c14b5304211586ed4a307791e119"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "0b1e49eed09e5e58821664cc832f5588849fabe460ac6b88ada266604cfe7451"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "77eb3c7100847074647f566382f7b8171bdbfa6594d82cad2187affb941c20ac"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "880b49a0e5ab196b56a189e28c3e4397bcf28b9d4bdda05503643cc5b640dcad"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "05a5dd36667ce8e9efd06944e46600b7056077fcdc5fd44b58215987eb8535f7"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "4aca98d6ff08ce555682dee11102abcd045980da053c97c3b3b39487628d58a3"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "e4de4600bf766b834fc944b37ddea33d53e42cf063988de68fb0ac51a6f713a6"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s07/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "6c1a498590a7c516cd32baae5182cb909fd7704b4d857c389a5e4fa98ea79312"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s07/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "546d02fae4c2dcbc274f95235104e40e3021e761e475f15541e77a544af7ac05"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "81fb55998846b5225a6da1c8a3afac79ca37ae1fb19420809d127681a3280e2d"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_yolov8n_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "4b88a3695d0dd9d5792113993d352799dd8ed78a99d036ea5198b76062966110"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "075507edd9831e2f5348b99771004c8522f499ac0c4009bd436150d0fe650ab8"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R1_point_resnet18_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "e8311d6c7136138979919bf1ae1737ae2b87da445a52d3c034680e4b1292e77c"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "814a090a15dc42cbdd9c341c06422094a231f9d046fc9e6dc4fc073a33689b90"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box3_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "19f7371397134862ba25fc89ad9fad0560d08a9f05bb547fc024aea89395b9d0"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s22/val/predictions.json",
+      "container_type": "dict",
+      "entries": 99,
+      "sha256": "6a63333d67fa2cc989f93fef4a060789fd6964da9f6597514351b09317e5ff9b"
+    },
+    {
+      "archive": "RETURN_Lead.zip",
+      "file": "returns/R2_yolo_box7_s22/test/predictions.json",
+      "container_type": "dict",
+      "entries": 121,
+      "sha256": "d34c173f992a77fe81e0a40c11cc2822b045504c65ee7ea0bd902879f8dc1c81"
+    }
+  ],
+  "read_parse_seconds": 0.377574584
+}

@@ -1,0 +1,10 @@
+\begin{table}[htbp]\centering\small
+\caption{Main training configurations, checked against saved per-seed arguments. All use 30 epochs, batch size 8, full-view $512\times512$ input, no random detection augmentation, and no AMP.}\label{tab:config}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{25mm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}\toprule
+Method & Initialisation & Optimisation & Schedule / decoding\\\midrule
+YOLOv8n & COCO detector & AdamW; initial LR $10^{-3}$; weight decay $5\times10^{-4}$ & Linear schedule, final LR factor 0.01; 3-epoch warmup; native NMS.\\
+Faster R-CNN MobileNetV3 & COCO detector; new class predictor & SGD; LR 0.005; momentum 0.9; weight decay $5\times10^{-4}$ & LR multiplied by 0.1 at epochs 20 and 27; RoI NMS IoU 0.5.\\
+RT-DETR-L & COCO detector & AdamW; initial LR $10^{-3}$; weight decay $5\times10^{-4}$ & Linear schedule, final LR factor 0.01; 3-epoch warmup; query-based decoding.\\
+ResNet18 heatmap & ImageNet backbone; new head & AdamW; backbone/head LR $10^{-4}/10^{-3}$; weight decay $5\times10^{-4}$ & Constant LR; $128\times128$ heatmap; local peak decoding.\\\bottomrule
+\end{tabularx}
+\end{table}

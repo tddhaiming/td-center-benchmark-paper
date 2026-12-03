@@ -1,0 +1,109 @@
+{
+  "selection_reproduced": true,
+  "details": {
+    "All hit": {
+      "image_id": "test_655aec569c220751",
+      "image_sha256": "8dd1df2d5a30d91be12df3692939aeb537c2afb264e9e06bc6a6695e06b7a727",
+      "models": {
+        "R1_frcnn_mobilenet": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 4
+        },
+        "R1_rtdetr_l": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 2
+        },
+        "R1_yolov8n": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 0
+        },
+        "R1_point_resnet18": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 0
+        }
+      }
+    },
+    "Two centers": {
+      "image_id": "test_0753c95ecb076c86",
+      "image_sha256": "ee99902796584524f1f0af888af24bfc43af69db4db5cd741b9dd78416586da6",
+      "models": {
+        "R1_frcnn_mobilenet": {
+          "tp": 1,
+          "fn": 1,
+          "unmatched": 0
+        },
+        "R1_rtdetr_l": {
+          "tp": 1,
+          "fn": 1,
+          "unmatched": 0
+        },
+        "R1_yolov8n": {
+          "tp": 1,
+          "fn": 1,
+          "unmatched": 0
+        },
+        "R1_point_resnet18": {
+          "tp": 1,
+          "fn": 1,
+          "unmatched": 0
+        }
+      }
+    },
+    "All miss": {
+      "image_id": "test_01454b2283a8279f",
+      "image_sha256": "55825c0c48ef04c862e309ca863d139ed891252da2ea97eea4edf25f6b96a5fe",
+      "models": {
+        "R1_frcnn_mobilenet": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 1
+        },
+        "R1_rtdetr_l": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 1
+        },
+        "R1_yolov8n": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 1
+        },
+        "R1_point_resnet18": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 1
+        }
+      }
+    },
+    "Unmatched": {
+      "image_id": "test_e58f399e026ca713",
+      "image_sha256": "46f47ae6bb5a309a16f80011c63b7d85141650b0842a7684802192c248962dbf",
+      "models": {
+        "R1_frcnn_mobilenet": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 2
+        },
+        "R1_rtdetr_l": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 2
+        },
+        "R1_yolov8n": {
+          "tp": 0,
+          "fn": 1,
+          "unmatched": 1
+        },
+        "R1_point_resnet18": {
+          "tp": 1,
+          "fn": 0,
+          "unmatched": 1
+        }
+      }
+    }
+  }
+}

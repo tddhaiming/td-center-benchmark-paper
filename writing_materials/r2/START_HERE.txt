@@ -1,0 +1,1 @@
+R2-A：R2_yolo_box3、R1_yolov8n(5度复用)、R2_yolo_box7。主半径固定；5度当前三档平均最好；严格半径均值差距缩小，不声称等效。R2-B：per_job_all.json的native/standard/AP_50_95区分原生框与重建框。图figures/F_box_width.pdf，表tables/T_box_width.tex。框宽是最突出的差异化贡献，不声称首创边界模糊问题。

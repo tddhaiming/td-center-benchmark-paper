@@ -1,0 +1,6 @@
+2026-12-03 preparation update
+Related work is prose in the Introduction; its old section file is retained but no longer included. No related-work table. The lead authors the flow diagram.
+Configuration sources were checked across three seeds for R1. Source hashes and saved values are in evidence/paper_preparation/configuration_audit.json. Saved heatmap runner code confirms AdamW and constant per-group rates, Gaussian targets and focal loss. A configuration contains a legacy precheck status string: the values are read as saved run configuration, not as proof of completion; completion is supported by the prior accepted run/selection records.
+Case selection was independently replayed against all test rows using fixed seed 06 predictions and the existing public matching function. All four image IDs match the earlier selection, and source image SHA256 values match. The overlay was regenerated rather than copied blindly. See case_audit.json.
+No training, inference, reselection or new test evaluation was performed. Existing aggregate scores are reused. Local historical YOLO update counts remain unrecorded. Tables do not copy D's counts into those runs.
+This is a writing draft, not a finished paper: abstract, introduction with verified references, discussion and conclusion still need prose review. No Git push has been performed by this preparation script.

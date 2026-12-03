@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-01",
+  "status": "SELECTED_WEIGHTS_FROZEN_TRAINVAL_ACCEPTED",
+  "new_test_authorized_by_this_file": false,
+  "notes": [
+    "15 unique jobs; D coco reused as shared YOLO90, not duplicated.",
+    "Frozen based on original val criterion; no new test export or score yet.",
+    "Remote files identified by byte hashes; member must reload locally before future test."
+  ],
+  "jobs": [
+    {
+      "role": "A",
+      "job": "SUP_A_frcnn_coco_s06_e90",
+      "seed": 6,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "weights/epoch_016.pt",
+      "checkpoint_sha256": "cdead8d2b7ae6d414348a5b502031295d3dadf68037a44ad910a1bb8ffc8add6",
+      "val_prediction_sha256": "dd67ec522281f6256792e7fb11c8c5f5f781386eb234e8e67b3665fc24a2d914",
+      "selection_sha256": "b0e7b23e6009a560e45df02a9de50248c1e11af5548f7ad8754f349f629e8e73",
+      "archive_original_sha256": "7eaedecca7841414b5768fff5668d1c13f990c708b6e3e49d02af58dbb5377ea",
+      "test_predictions_received": false
+    },
+    {
+      "role": "A",
+      "job": "SUP_A_frcnn_coco_s07_e90",
+      "seed": 7,
+      "epoch": 61,
+      "checkpoint_relative_to_run": "weights/epoch_061.pt",
+      "checkpoint_sha256": "0c764491e8727aca7f4ea32efb94eff66127bb49c1ca1a384431e8c83c20b0e5",
+      "val_prediction_sha256": "907dcc32cc890c1863a82fea5d5172e75dd74cdc51e31e2f91f66dbf960e4323",
+      "selection_sha256": "3fe0b7727833c509aecb42bce211ca407ac79dd0f87ce21fcee918369a27d22e",
+      "archive_original_sha256": "7eaedecca7841414b5768fff5668d1c13f990c708b6e3e49d02af58dbb5377ea",
+      "test_predictions_received": false
+    },
+    {
+      "role": "A",
+      "job": "SUP_A_frcnn_coco_s22_e90",
+      "seed": 22,
+      "epoch": 46,
+      "checkpoint_relative_to_run": "weights/epoch_046.pt",
+      "checkpoint_sha256": "c896c68ac8acd6a9ea94c731cf5f215d7f6c1648319e4a0778e83fd6baa22ff2",
+      "val_prediction_sha256": "c3c4b93f6168e85554e0562158f817f7b136ea38970bcc465ab841814b313bd5",
+      "selection_sha256": "d816f70d82c2f139a41ee121d6daaa3ff510262468c1cc5ce8203755a6e4d5c1",
+      "archive_original_sha256": "7eaedecca7841414b5768fff5668d1c13f990c708b6e3e49d02af58dbb5377ea",
+      "test_predictions_received": false
+    },
+    {
+      "role": "B",
+      "job": "SUP_B_rtdetr_coco_s06_e90",
+      "seed": 6,
+      "epoch": 76,
+      "checkpoint_relative_to_run": "fit/weights/epoch75.pt",
+      "checkpoint_sha256": "06b60f86cf8a9dcc9b8823ca7e48746203acfa12ab0217bfb8b17339bfd4a857",
+      "val_prediction_sha256": "a8a3537d335e0289136b87415dbf6f97aaf3843814a7c3875d2c176aa2d0bad8",
+      "selection_sha256": "a39a6f675691503da681c9354264e4d4783001b1c6bcb52ca5ebe91afca771b8",
+      "archive_original_sha256": "dd267c582184892bbfb4898718672f47970f084f76ed6b185c2148f7bff0c231",
+      "test_predictions_received": false
+    },
+    {
+      "role": "B",
+      "job": "SUP_B_rtdetr_coco_s07_e90",
+      "seed": 7,
+      "epoch": 46,
+      "checkpoint_relative_to_run": "fit/weights/epoch45.pt",
+      "checkpoint_sha256": "2c69235fdbfcd14f2d969a13ada1437115181ded48ff69ba39b7dc7e56e11500",
+      "val_prediction_sha256": "4b915f83c8063ec4587c062d2226d70eab2b86a591911bf4423b5645457cfeef",
+      "selection_sha256": "5eb78263c92a00b8fc240ef0a389e3c8c157602772c307787e67650ba2e59b4c",
+      "archive_original_sha256": "dd267c582184892bbfb4898718672f47970f084f76ed6b185c2148f7bff0c231",
+      "test_predictions_received": false
+    },
+    {
+      "role": "B",
+      "job": "SUP_B_rtdetr_coco_s22_e90",
+      "seed": 22,
+      "epoch": 76,
+      "checkpoint_relative_to_run": "fit/weights/epoch75.pt",
+      "checkpoint_sha256": "29f93bee0fdf86c22db3ac3aa37dc9b403701cab0474f366b06d49137e5bdfe2",
+      "val_prediction_sha256": "982d050f55fb7b5d4ba2ad579299b972126f80b8012946d74eb28d13162f2885",
+      "selection_sha256": "acdcbc143794a4ca2846775f00ef7c8b5da4facbbd668d2ad6b3554eb6ebfc69",
+      "archive_original_sha256": "dd267c582184892bbfb4898718672f47970f084f76ed6b185c2148f7bff0c231",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_coco_s06_e90",
+      "seed": 6,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "fit/weights/epoch15.pt",
+      "checkpoint_sha256": "04a9a93523889b998de5016d2e4ebf6d3ed31616ef9aa87c0e4382c579ef98fe",
+      "val_prediction_sha256": "bc9b72115a8d3419ea50809beaef5d3a079da1df81de16253fa5eb65cf628070",
+      "selection_sha256": "94e32855a52ee934086ffad0e76f49c8863836bf84973e3abafcc9d990156855",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_coco_s07_e90",
+      "seed": 7,
+      "epoch": 46,
+      "checkpoint_relative_to_run": "fit/weights/epoch45.pt",
+      "checkpoint_sha256": "a9c301ddaef0f2def32449872ee94c34f74f506f233a87757484fca83a3ca908",
+      "val_prediction_sha256": "6cb206026d9460b2226a5eb5338a8521c6faa0bc06c244360a1e172237696c82",
+      "selection_sha256": "7409b8980676bfc7d5110574520eac6c792606b88d75c35729a5d0c076026b39",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_coco_s22_e90",
+      "seed": 22,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "fit/weights/epoch15.pt",
+      "checkpoint_sha256": "78a9838c86a3b80b04978df25b62fe67becf264f9701612f28c4eeb253506970",
+      "val_prediction_sha256": "bd9f13d2751d171fe329836cfff0cb9af1b284d4eb823691ab9d5d3323591233",
+      "selection_sha256": "17e0d9882527ea1dc3cf579bff1a05100c6aaf754be1ddede2aa5d89b34f879f",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_random_s06_e90",
+      "seed": 6,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "fit/weights/epoch15.pt",
+      "checkpoint_sha256": "3bef3712b1529ddfc0edfebed9ad30b329f61cce3fc80ef6d2ac3f7fbc52dabb",
+      "val_prediction_sha256": "523bf69d2d77e97d246792898711c18a939fce3d78870bbe5c416bd06ae04021",
+      "selection_sha256": "bc375271337fef08864909b41f4f3b1ebc875c6f1ff45eecc98c9fadcf72f13c",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_random_s07_e90",
+      "seed": 7,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "fit/weights/epoch15.pt",
+      "checkpoint_sha256": "519f00cf5cfab781cbc9cc7d86f84e7e77243db3c3bdc7294ed701a8bfc15fc8",
+      "val_prediction_sha256": "872a6e74ad55bee14d23de53bd6454ac1edaa99b139836c3312c80d53da4d15e",
+      "selection_sha256": "c6b3181715af796ce6db71064f0b172342374b034b47eacf910cf4e7797894e2",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "D",
+      "job": "SUP_D_yolo_random_s22_e90",
+      "seed": 22,
+      "epoch": 16,
+      "checkpoint_relative_to_run": "fit/weights/epoch15.pt",
+      "checkpoint_sha256": "aefbec6310f8a485faf97f755c65a5a1e3ae0920bc1a303a2fbe07fde3bc6056",
+      "val_prediction_sha256": "4a75429a1f05945072d44994488d23247256eeb7449d2fa05d562c4b80fc2b80",
+      "selection_sha256": "f82f112f5c47da2576e95b2396b7a82192ab8cbce29e134292e83301f29a7750",
+      "archive_original_sha256": "76b67962960305cea32c1bdd5d21a19e27b98cdf20d694987843aef5232c73dd",
+      "test_predictions_received": false
+    },
+    {
+      "role": "Lead",
+      "job": "SUP_Lead_heatmap_s06_e90",
+      "seed": 6,
+      "epoch": 31,
+      "checkpoint_absolute_path": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261129_supplement90_01/runs/seed06/best.pt",
+      "checkpoint_sha256": "ed7a238b08967800e5ebb68e439f9a1299893672bc967c50e6ff121de710e565",
+      "val_prediction_sha256": "972cf1e2cd51a3530b10ae78fa0189551409980cf15004882267fa81ead0bcf0",
+      "acceptance_sha256": "67404690d49e2dc446cc238dce9b986f6d6fa33187e0f5619226a69be9d2ced6",
+      "test_predictions_received": false
+    },
+    {
+      "role": "Lead",
+      "job": "SUP_Lead_heatmap_s07_e90",
+      "seed": 7,
+      "epoch": 46,
+      "checkpoint_absolute_path": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261129_supplement90_01/runs/seed07/best.pt",
+      "checkpoint_sha256": "163e760af0fe39f5932f6076bcf9a5c6e17a3ec25e2ac2bd8b253b38d6b1a6a0",
+      "val_prediction_sha256": "3a4c5608b0f72e55863a6da17996c35be0c31d6d63259f2115f12f25c611703f",
+      "acceptance_sha256": "ddc27b31cf0ce34cc282b65f04daa825b6744c57348084060d2324ae99516aac",
+      "test_predictions_received": false
+    },
+    {
+      "role": "Lead",
+      "job": "SUP_Lead_heatmap_s22_e90",
+      "seed": 22,
+      "epoch": 16,
+      "checkpoint_absolute_path": "/Volumes/SanDiskE61/SSAproject/Q4_Pilot/W2_Demo/Benchmark_Managed/members/C_point_heatmap/run_20261129_supplement90_01/runs/seed22/best.pt",
+      "checkpoint_sha256": "9a05c8aa77ce5e932b61eb5551bff725527aef00573cb3bd1ec63383a01a18c2",
+      "val_prediction_sha256": "aa453dac69f8d03660893bcb9147eb8214d300bad1262c17d78432a811a55bc4",
+      "acceptance_sha256": "9536e5ba7d0b8ee0c1ae3374229f434afe8accf0c5dd31f39a036f3506fab30c",
+      "test_predictions_received": false
+    }
+  ]
+}
