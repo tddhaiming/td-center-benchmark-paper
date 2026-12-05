@@ -1,0 +1,7 @@
+成员 C｜给讨论整合的三点
+
+1. 所需的定位精度会改变选型。主半径下 Faster R-CNN 和点热图相对 YOLOv8n 的测试均值差为 +0.0554 与 +0.0510，两条组级配对区间跨零。10 px 时 YOLOv8n 的测试均值为 0.2808，高于 Faster R-CNN 的 0.2459 和点热图的 0.2206。建议并列报告主指标和严格容差结果。差异与具体初始化、优化和解码方案共同出现，现有实验未隔离哪个模块造成排序变化。证据为 r1/paired_intervals.json、r1/radius_diagnostics.json 和 figures/F_model_tolerance.pdf。
+
+2. 命中与多余候选需要同时解释。seed06 的第一个案例四种方法都命中，未匹配候选数仍不同。共享漏检例中四种方法各有一个达阈值候选，但均未匹配。建议同时报告排序 AP、漏检和未匹配数，命中距离只负责描述成功匹配的子集。少量固定案例用于解释计数行为，无法区分图像结构、标签覆盖或候选排序等潜在影响。证据为 cases/case_audit.json 和 figures/cases_verified.pdf。
+
+3. 指标的适用范围由参考标签决定。train/val 审查验证了已标 1,024 点的轨迹与像素对应，四个 NWP2003 时次的有意排除由提供者说明。建议把未匹配候选解释为相对现有标注未命中，避免外推广域业务误报率。其余筛选机制及测试标签的穷尽性还没有独立证据。证据为 methods/label_scope/READ_FIRST.txt、provider_statement.json 和 C_correction_20261126.txt。

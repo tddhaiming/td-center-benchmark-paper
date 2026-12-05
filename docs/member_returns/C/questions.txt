@@ -1,0 +1,5 @@
+成员 C｜需保留的问题
+
+1. methods/label_scope/provider_statement.json 只解释 NWP2003 四个有意排除的训练时次。其余记录的筛选原因和提供方覆盖规则未完整确认。建议成稿限定为课程提供方标注的中心，继续沿用既有评分。
+2. methods/resources.md 显示 R1/R2 历史 YOLO 未保存实际 optimiser.step 计数。建议维持历史缺项，R3 的 Windows 计数只用于 R3。
+3. references/README.txt 中课程说明的作者仍待核。当前直接使用已有 course2026project 条目及第 16 页依据，最终如有正式署名再由负责人统一更新。
