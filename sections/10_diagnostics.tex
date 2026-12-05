@@ -1,17 +1,17 @@
 \section{Paired Comparisons and Example Predictions}\label{sec:diagnostics}
-\begin{writingguide}{图表说明的固定事实}
-\item 配对区间图显示八个预定差值；区间是测试组重采样区间，不是三个种子的标准差。
-\item 案例固定seed06，四类图按确定性规则选择并去重；原图哈希和选图规则已复核，不能改成挑最好看的样例。
-\item 绿色十字为标注；橙圈为分数至少0.25的候选；TP/FN与未匹配数按主半径计算。案例帮助说明现象，不证明物理成因。
-\end{writingguide}
+Figure~\ref{fig:c-paired-differences} shows how the eight mean AP differences vary when the composition of the test storm groups changes. At the primary radius, Faster R-CNN and the point heatmap lead YOLOv8n by 0.0554 and 0.0510 AP, respectively. Both paired intervals include zero. The interval for RT-DETR-L relative to YOLOv8n and those for the $3^\circ$ and $7^\circ$ boxes relative to $5^\circ$ lie below zero. The intervals for COCO versus random initialisation lie above zero at all three R3 fractions. These intervals quantify variation across test-group resamples for the fixed fits.
+
+Figure~\ref{fig:c-verified-cases} illustrates what the fixed-score counts capture. In the first row, all four methods match the sole reference, with four unmatched candidates from Faster R-CNN and two from RT-DETR-L. In the two-centre row, every method matches one of the two references. In the shared-miss row, each method still returns one candidate at the display threshold, but none matches the reference. The final row shows misses and unmatched predictions occurring together. Faster R-CNN and the heatmap match the sole reference and produce two and one unmatched candidates, respectively. These selected cases describe the geometry of predictions relative to the annotations. The counts alone cannot identify the physical nature of an unmatched feature or the cause of a miss.
 \evidenceindex{C1}{\path{case_audit.json} and audit\_cases.py; paired intervals under writing\_materials/r1. \path{writing_materials/cases/START_HERE.txt}.}
 \begin{figure}[htbp]\centering
 \includegraphics[width=.95\linewidth]{figures/S_paired_differences.pdf}
 \caption{Eight prespecified mean test AP differences and paired group-bootstrap 95\% intervals, conditional on the fitted models. These intervals are not standard deviations across seeds.}
+\label{fig:c-paired-differences}
 \end{figure}
 \begin{figure}[p]\centering
 \includegraphics[width=.96\linewidth]{figures/cases_verified.pdf}
 \caption{Seed 06 predictions on four deterministically selected test images. Green crosses are reference centres; orange circles are candidates with score at least 0.25. TP/FN and unmatched candidates use the primary matching radius. Rows show an all-hit example nearest the median matched error, the first two-centre image, the first shared all-miss image, and the image with the highest-scoring unmatched candidate, with deterministic tie handling and deduplication. This diagnostic threshold is not used to compute AP, and unmatched candidates are relative to the available annotations.}
+\label{fig:c-verified-cases}
 \end{figure}
 
 \evidenceindex{C2 (C)}{Case image selection and counts: \path{writing_materials/cases/case_audit.json}; the supplied figure is ready for writing. Re-running the case script requires the archived images and predictions. Label-scope interpretation: \path{writing_materials/methods/label_scope/READ_FIRST.txt}. Do not describe all unmatched candidates as physically false storms.}

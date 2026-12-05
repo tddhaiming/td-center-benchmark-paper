@@ -1,0 +1,17 @@
+成员 C｜段落提纲与证据索引
+2026-12-04
+
+03_methods
+1. 任务如何定义？完整单帧 IR、512 输入、640 原图坐标和可变数目的候选。证据是 writing_materials/methods/accepted_methods.md 的“数据与任务”及 scoring_reference/evaluate.py。输出是同帧中心位置，范围是课程标注任务。
+2. 划分如何使用？沿用本节冻结划分表和 accepted_methods.md。train/val/test 的 863/99/121 图、919/105/124 中心、126/16/18 组依次用于训练、选模和测试。带 TD 标注的样本范围限定论文总体。
+3. 标注依据和范围是什么？methods/label_scope/READ_FIRST.txt、C_correction_20261126.txt、provider_statement.json 的 affected_times_UTC、scope、status，以及 original_C/work/evidence/scope_recomputed.json 的 split_counts 和 flags。引用 jmaformat 解释等级。1,024 点匹配与 52 条域内提示分别说明对应关系和覆盖范围。制作者解释只覆盖四条 NWP2003，物理异常与完整筛选规则仍缺证据。
+4. 三项比较如何控制训练和选模？accepted_methods.md 的“矩阵与计数”和 shared/CURRENT_SCOPE.txt。R1 12、R2 新增 6 且复用三个 5 度模型、R3 同设备独立 18；合计 36。30 轮七个候选按主半径验证 AP 选模。
+5. 各方法实际使用什么配置？tables/model_config.tex、methods/configuration_audit.json、r2_r3_configuration_audit.json 的各 source/values 记录及 resources.md。引用 ultralytics83100、zhao2024rtdetr、ren2015faster、howard2019mobilenet、torchvision0172、lin2014coco、he2016resnet、russakovsky2015imagenet。实测更新量按运行证据，R1/R2 YOLO 历史步数保持未记录。90 轮仅作 val 诊断。
+6. 点热图如何训练和解码？references/pointheatmap_core.py 的 grid_point、make_heatmap、focal_loss、decode_probabilities 和 methods/main_configs/configuration_audit_03、07、11.json。引用 zhou2019points 的中心热图及修改 focal loss。128 网格、固定高斯、局部峰值和平台去重是本基线的实现。
+7. 一对一匹配如何计算？threshold_evidence.json 的 slide16_text、scoring_reference/evaluate.py 的 matches 与 validate、accepted_methods.md 的候选规则。引用 course2026project。原图欧氏 192/7 px 是主容差，不能读作地理距离或通用标准。
+8. AP 和诊断量分别如何汇总？scoring_reference/evaluate.py 的 evaluate，以及 shared/CURRENT_SCOPE.txt。101 点排序 AP 按种子计算，0.25 仅用于固定阈值诊断，补充半径复用已选权重。
+9. 区间基于什么变化？scoring_reference/snapshot_final_stats.py 的 draws、ap、comparisons、intervals。18 组配对抽样，2,000 次，seed 271027，同一抽样复用到全部方法/种子，按同 seed 求差再平均。区间条件于拟合模型，未经多重比较校正。
+
+10_diagnostics
+10. 八个区间怎样读？figures/S_paired_differences.pdf 与 r1/paired_intervals.json。Faster − YOLO 与热图 − YOLO 的差值 0.0554、0.0510，两区间跨零；框宽与初始化区间方向按八个预定键读。解释测试组变化，不能把跨零认成等效。
+11. 固定案例究竟展示了什么？figures/cases_verified.pdf 与 cases/case_audit.json 的 details、selection_reproduced。四行取 seed06 并固定去重规则。用 TP/FN/unmatched 对照可见现象，不用案例推断群体占比或判定气旋物理成因。

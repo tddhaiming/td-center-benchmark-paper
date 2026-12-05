@@ -1,11 +1,10 @@
 \section{Data and Benchmark Protocol}
-\begin{writingguide}{固定事实：任务与数据}
-\item 输入为完整视野单帧红外图，模型输出带分数的候选中心；原图640像素，模型输入512像素，评价还原至640坐标。
-\item 保留下面已核数据划分表；训练、验证、测试用途分开说明。评价图片含提供方TD标注，不扩展成任意无TD图像的检测能力结论。
-\item 流程图由负责人自己设计绘制；本包不替代绘图，不让其他成员自行改变任务。
-\end{writingguide}
+\subsection{Task and reference centres}
+The task is to locate one or more tropical depression (TD) centres in a single full-view infrared image. Each method receives the complete $640\times640$ frame resized to $512\times512$ and outputs a variable-length list of scored centre candidates. For the three box detectors, we use the predicted box midpoints as centre candidates and retain the native boxes for the auxiliary box evaluation. All point comparisons use the original $640\times640$ coordinate system.
+
+Table~\ref{tab:frozen-split} gives the chronological split. Storms linked by co-occurrence in an image form a group, and the frozen splits have disjoint groups. The 2016--2023 images fit the models, the 2024 images select checkpoints, and the 2025 images evaluate the selected checkpoints. The images contain provider-annotated TDs, so the benchmark describes detection on frames drawn from that labelled population.
 \begin{table}[htbp]\centering
-\caption{Frozen chronological split. Groups link storms that co-occur in images.}
+\caption{Frozen chronological split. Groups link storms that co-occur in images.}\label{tab:frozen-split}
 \begin{tabular}{lrrrr}\toprule
 Split & Years & Images & Centres & Groups\\\midrule
 Train & 2016--2023 & 863 & 919 & 126\\
@@ -13,31 +12,26 @@ Validation & 2024 & 99 & 105 & 16\\
 Test & 2025 & 121 & 124 & 18\\\bottomrule
 \end{tabular}\end{table}
 \evidenceindex{M1}{Data counts and final matrix: \path{accepted_methods.md}. \path{writing_materials/methods/START_HERE.txt}.}
-\begin{writingguide}{固定事实：训练、复用与选模}
-\item 主实验30轮；种子为整数6、7、22。候选轮次1、6、11、16、21、26、30；按完整验证集中心AP最大选中，并列选较早轮。
-\item 独立主实验共36份：R1为12份；R2新增6份并复用R1的3份5度模型；R3为D同设备独立训练18份。不要沿用历史33份计划。
-\item 模型初始化、优化器与学习率依据下面配置表和证据文件，不按模型名称猜默认参数。等轮数不是等更新次数。
-\item 热图：128像素网格，高斯标签标准差2、支持半径6；修改的focal loss指数2/4；3乘3局部极大值解码；相同值平台有确定性处理。
-\item 更新数：Faster R-CNN与热图各3240；RT-DETR为464；R3三档131/215/464。本机历史YOLO更新数未实测，不能借D的计数代填。
-\end{writingguide}
+
+The reference points come from the course dataset's Best Track-based centre annotations. An audit matched all 1,024 supplied training and validation centres to the same storm and time in the archived track excerpt and reproduced their positions under the nominal grid mapping. The audit treated grade 2 as TD, grades 3, 4, 5 and 9 as tropical-storm intensity or higher, and grade 6 as extratropical~\cite{jmaformat}. Of 52 additional grade-2 image--storm--time records flagged in those splits, the provider reported deliberately excluding four edge-of-domain NWP2003 time points, citing concern about the initial reported 30-knot wind radius. This account covers those four records. The benchmark scores predictions against the supplied centres, whose coverage of all in-domain TDs is unverified.
+
+\subsection{Training and checkpoint selection}
+The main benchmark contains 36 independently trained checkpoints, with integer seeds 6, 7 and 22. R1 compares four methods on the common split. R2 trains six additional YOLOv8n models with $3^\circ$ and $7^\circ$ supervision boxes and reuses the three $5^\circ$ R1 YOLOv8n models. The supervision boxes are centred on the reference points and clipped to the frame. R3 trains 18 separate YOLOv8n models on a single device using $25\%$, $50\%$ and $100\%$ of the training groups with COCO or random initialisation. Those models include an independently trained full-data COCO baseline. Each run uses 30 epochs, batch size 8, no random detection augmentation and no automatic mixed precision. We select the checkpoint with the largest primary centre AP on the full validation set from epochs 1, 6, 11, 16, 21, 26 and 30, taking the earlier epoch on a tie.
+
+Table~\ref{tab:config} reports the saved configurations. YOLOv8n and RT-DETR-L use Ultralytics 8.3.100~\cite{ultralytics83100,zhao2024rtdetr}. Faster R-CNN uses a MobileNetV3 backbone in TorchVision 0.17.2~\cite{ren2015faster,howard2019mobilenet,torchvision0172}. These detector configurations use COCO initialisation in R1~\cite{lin2014coco}. The heatmap baseline uses an ImageNet-initialised ResNet18 backbone and a newly trained point head~\cite{he2016resnet,russakovsky2015imagenet}. At 30 epochs, Faster R-CNN and the heatmap model each take 3,240 optimiser steps, and RT-DETR takes 464. The R3 fractions contain 235, 396 and 863 training images and take 131, 215 and 464 steps, respectively. Historical R1 and R2 YOLOv8n step counts were unrecorded. The separate 90-epoch experiment assesses training recipes on validation data.
+
+The point head produces a single $128\times128$ heatmap. Each reference centre is rounded to the nearest grid location, with half-grid ties rounded up and indices clipped to the grid. Supervision uses Gaussians with standard deviation 2 and support extending six grid cells on either side of each peak, taking the pixelwise maximum over centres. A modified focal loss with exponents $\alpha=2$ and $\beta=4$ is normalised by the number of positive grid peaks~\cite{zhou2019points}. At inference, we retain $3\times3$ local maxima of the sigmoid heatmap and use the lowest flattened index to represent each connected equal-valued plateau. Candidates are mapped back at five original-image pixels per grid cell. This point-only head predicts neither box dimensions nor sub-grid offsets.
 \input{tables/model_config}
 \evidenceindex{M2}{Saved configs and resources: \path{configuration_audit.json}, \path{r2_r3_configuration_audit.json}, resources.md. \path{writing_materials/methods/START_HERE.txt}.}
-\begin{writingguide}{固定事实：评分与统计；说明应准确但不喧宾夺主}
-\item 主半径来自课程说明的大视场三度建议，名义像素换算为640乘3除70，即192/7约27.43像素。课程依据不等于国际业务标准。训练框宽与评价半径是两个不同变量。
-\item 候选分数下限0.001，每图最多100；按分数顺序与最近未匹配标注一对一匹配，距离小于等于半径算命中；全局排序同分由图像ID和候选次序确定；101点插值AP。
-\item 每种子独立算AP，汇总均值和样本标准差；0.25只用于固定阈值诊断，不先截断到0.25再算主AP。
-\item 20/40/80像素为早期辅助半径；5/10/15像素是事后补充诊断，不为这些半径重选权重。
-\item 八个预定差值：18个风暴共图组配对重采样2000次，种子271027；先逐训练种子算差再平均。组bootstrap区间不是种子标准差，且未做多重比较校正。
-\end{writingguide}
+
+\subsection{Centre scoring and paired comparisons}
+The primary matching radius is $r=640(3/70)=192/7$ pixels (approximately 27.43), using the nominal grid and the course's $3^\circ$ suggestion for wide-view images~\cite{course2026project}. This evaluation radius is fixed across training-box widths. We measure Euclidean distances in original-image pixels. Each image retains up to 100 candidates with scores of at least 0.001 and contributes an empty list if none qualify. In descending score order, a candidate matches the nearest unused reference in its image if the distance is at most $r$. Equal scores retain their within-image candidate order, and equal distances favour the reference listed first.
+
+For centre average precision (AP), we pool the scored matches across images, breaking score ties by image ID and within-image candidate order. AP is the mean interpolated precision at 101 equally spaced recall levels between 0 and 1. We report the three independent seed APs as their mean and sample standard deviation. A separate 0.25 score cutoff is used to count hits, misses and unmatched predictions and summarise distances among matched centres. The auxiliary radii are 20, 40 and 80 pixels, with 5, 10 and 15 pixels added as post hoc precision diagnostics on the same selected checkpoints.
+
+The eight prespecified contrasts are the three R1 alternatives against R1 YOLOv8n, each alternative R2 box width against $5^\circ$, and COCO against random initialisation at each R3 fraction. For each of 2,000 replicates with resampling seed 271027, we draw 18 test storm groups with replacement and use the same draw for both sides of every contrast and all training seeds. Repeated groups contribute repeated copies of their images and within-image match outcomes. We recompute AP from the pooled outcomes, subtract APs within each seed and then average the three differences. We report the central 95\% empirical intervals, conditional on the fitted models and without a multiple-comparison adjustment.
 \evidenceindex{M3}{Metric and threshold evidence: \path{accepted_methods.md} and \path{threshold_evidence.json}. \path{writing_materials/methods/START_HERE.txt}.}
 
 \evidenceindex{M4 (C)}{Current scope: \path{writing_materials/shared/CURRENT_SCOPE.txt}. Label corrections and provider explanation: \path{writing_materials/methods/label_scope/READ_FIRST.txt}; \path{C_correction_20261126.txt}, \path{provider_statement.json}, and the original evidence are in that folder. Metric implementation: \path{writing_materials/methods/scoring_reference/evaluate.py}; bootstrap implementation: \path{snapshot_final_stats.py} in the same folder. Raw main-run configurations: \path{writing_materials/methods/main_configs/}.}\par
 
-\begin{writingguide}{方法引用：算法出处与本项目配置分开}
-\item YOLOv8与RT-DETR的实际软件引用\cite{ultralytics83100}；RT-DETR方法引用\cite{zhao2024rtdetr}。版本固定8.3.100，不能照最新文档更改实验设置。
-\item Faster R-CNN引用\cite{ren2015faster}，MobileNetV3骨干引用\cite{howard2019mobilenet}，具体实现另引\cite{torchvision0172}。保存配置决定参数，不用原论文默认值代替。
-\item 热图骨干引用ResNet\cite{he2016resnet}，中心热图/修改focal loss参考\cite{zhou2019points}；本项目是自建点热图基线，不是完整CenterNet复现。
-\item 初始化数据来源引用COCO\cite{lin2014coco}及ImageNet\cite{russakovsky2015imagenet}；实际加载哪个权重仍以运行记录为准。
-\item 三度容差引用课程说明\cite{course2026project}；轨迹等级释义引用JMA\cite{jmaformat}。课程幻灯片不是国际标准，JMA格式不是本数据筛选规则。
-\end{writingguide}
 \evidenceindex{REF-M}{Official source URLs, versions, and allowed claims: \path{writing_materials/references/evidence_index.json}. Heatmap implementation: \path{writing_materials/references/pointheatmap_core.py}, focal loss lines 38--46; Objects as Points, PDF p.3 Eq.(1). Course threshold evidence: \path{writing_materials/methods/threshold_evidence.json}, slide 16.}
