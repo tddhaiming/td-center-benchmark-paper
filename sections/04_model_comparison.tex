@@ -1,11 +1,11 @@
 \section{Model Comparison}
-\begin{writingguide}{已确认：必须保留的结果意思}
-\item 主标准下Faster R-CNN与热图模型平均AP更高，YOLO次之，RT-DETR在当前30轮方案下较低；准确数值见表。
-\item Faster R-CNN、热图相对YOLO的配对区间跨零：可以报告平均领先，不写成已证实稳定胜出。
-\item 10像素下平均AP：YOLO 0.2808、Faster R-CNN 0.2459、热图0.2206、RT-DETR 0.1838；YOLO平均最高。
-\item 这一节的核心：模型的相对表现随定位要求改变；主标准结果仍然有效，严格评价补充了更精细要求下的表现。
-\item 不要把AP叫图片准确率；不要凭这些结果编造“YOLO因某网络模块所以更精细”等机制解释。
-\end{writingguide}
+
+At the primary matching radius of $192/7$ pixels (approximately 27.43 pixels), Faster R-CNN MobileNetV3 had the highest mean test centre AP across the three training seeds (0.6877 $\pm$ 0.0577), closely followed by the ResNet18 point-heatmap model (0.6832 $\pm$ 0.0112). YOLOv8n reached 0.6323 $\pm$ 0.0268, while RT-DETR-L reached 0.4123 $\pm$ 0.0365 (Table~\ref{tab:r1}). The paired mean differences from YOLOv8n were 0.0554 for Faster R-CNN (95\% storm-group bootstrap interval $[-0.0263,\,0.1288]$) and 0.0510 for the point heatmap ($[-0.0157,\,0.1051]$); both intervals include zero. Thus, their higher observed means describe the test results but do not establish a stable lead over YOLOv8n under this uncertainty analysis. By contrast, the RT-DETR-L minus YOLOv8n difference was $-0.2200$ ($[-0.2909,\,-0.1547]$), with the interval below zero. The table's $\pm$ values are sample standard deviations across seeds; these paired intervals instead summarize resampling over the 18 storm-co-occurrence groups and are not seed-level confidence intervals; the eight planned intervals were not adjusted for multiple comparisons.
+
+The relative mean performance changes as the matching tolerance becomes stricter (Fig.~\ref{fig:tolerance}). At 10 pixels, YOLOv8n had the highest mean AP (0.2808), followed by Faster R-CNN (0.2459), the point heatmap (0.2206), and RT-DETR-L (0.1838). At 15 pixels, the point heatmap had the highest mean (0.4792); YOLOv8n (0.4455) and Faster R-CNN (0.4418) were close to each other; at 5 pixels, YOLOv8n had the highest mean (0.0918). These 5-, 10-, and 15-pixel values are post-hoc diagnostics calculated from the same frozen checkpoints, without selecting new models at each radius. They show that the observed ordering depends on the required localization tolerance, while the prespecified primary-radius comparison remains the main result. AP here is a ranked, one-to-one centre-matching metric, not image-level accuracy. Earlier satellite-image tropical-cyclone studies also compare multiple centre-detection methods and report metric-dependent rankings; those studies use different tasks and protocols and provide context rather than a direct benchmark for these results~\cite{long2022centre}.
+
+These findings compare four implemented training recipes under the shared split, input field of view, seed set, checkpoint-selection rule, and centre-scoring protocol. Initialisation, optimisation, and decoding remain method-specific, and equal epoch counts do not imply equal numbers of optimiser updates. The results therefore describe the tested configurations rather than architecture limits; they do not identify a mechanism for the differences among models.
+
 \input{tables/main30_r1}
 \evidenceindex{R1-A}{Main AP and uncertainty: \path{aggregate_all.json} and \path{paired_intervals.json}. \path{writing_materials/r1/START_HERE.txt}.}
 \begin{figure}[htbp]\centering
@@ -13,11 +13,5 @@
 \caption{Test centre AP versus matching radius for the same frozen 30-epoch models. Error bars show sample standard deviations across three training seeds. The dashed line marks the primary radius. The 5-, 10- and 15-pixel evaluations are post-hoc diagnostics; no checkpoints were reselected for these radii.}\label{fig:tolerance}
 \end{figure}
 \evidenceindex{R1-B/C}{Strict-radius scores: \path{radius_diagnostics.json}; use the frozen models, no new checkpoint selection. \path{writing_materials/r1/START_HERE.txt}.}
-\begin{writingguide}{写作重心}
-\item 主要篇幅解释主结果与定位要求变化。必要的不确定性紧跟相应结论，避免反复重复“不能证明”。
-\item 完整配置而非架构上限的说明只简短点到；不作为本节主要发现。
-\end{writingguide}
-
 \evidenceindex{R1-D (A)}{Traceability for all 36 main runs: \path{writing_materials/shared/main_result_provenance.json}. Use the four R1 keys in the indexed tables, not only the Faster R-CNN return. See \path{writing_materials/shared/CURRENT_SCOPE.txt} for the distinction between test results and older validation diagnostics.}
-
 \evidenceindex{REF-R1}{Prior multi-model and metric-dependent rankings: \cite{long2022centre}, PDF p.8 Table 3. This is context, not evidence for our numerical rankings. See \path{writing_materials/references/evidence_index.json}.}
