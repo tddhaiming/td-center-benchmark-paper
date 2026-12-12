@@ -1,14 +1,11 @@
 \section{Training Data and Initialisation}
-\begin{writingguide}{负责人明确确认的价值定位}
-\item 主要价值：确认已有经验在我们的大视场热带低压检测任务中是否成立，并给出具体收益。
-\item 引用Wang和Li（2023）已有数据量与迁移学习对照；不宣称首次提出该问题，但无需把“不是新问题”写成一整段自我否定。
-\end{writingguide}
-\begin{writingguide}{必须保留的设置与结果}
-\item 三档25/50/100为嵌套风暴关联组比例；两种初始化为COCO与随机；每格三种子、30轮；D同设备共18次。
-\item 三档预训练平均AP都高于随机，三个预定差值的组级区间均高于零。直接量化收益；正文措辞可用“明显提高”，不随意扩大统计显著性含义。
-\item 增加数据时两种初始化平均表现上升；但样本数和更新数一起增加，因此只解释为本实验方案下的观察，不把收益全归于数据多样性。
-\item 用表内精确数字：全量COCO为0.6061，随机为0.2293；不要沿用口头约0.608或0.231。
-\end{writingguide}
+Previous work has shown that transfer learning helps locate tropical cyclone centres in infrared imagery. Wang and Li (2023)~\cite{wang2023transfer} compared transfer learning against training from scratch across 25\%, 50\%, 75\%, and 100\% of their data and found lower mean localisation errors (in kilometres) at every data fraction. However, they used locally cropped patches and ResNet regression with validation-loss early stopping. Our task instead detects weak tropical depressions across a full single-frame infrared view under a fixed 30-epoch schedule, evaluated by centre AP. We therefore ask how much COCO detector pretraining improves centre AP here, and how that gain changes with the training-group fraction.
+
+To test this under consistent conditions, we trained 18 independent YOLOv8n models on the same RTX 4070 SUPER GPU. We formed three nested subsets from 25\%, 50\%, and 100\% of the 126 training storm-linked groups (235, 396, and 863 images, since group sizes vary). At each fraction, we ran both COCO detector pretraining and random initialisation across seeds 6, 7, and 22 for 30 epochs, using the YOLOv8n settings in Table~\ref{tab:config}. Following the Data and Benchmark Protocol, each run selected the checkpoint with the highest validation centre AP over the seven candidate epochs (1, 6, 11, 16, 21, 26, and 30; earlier on ties) and was evaluated once on the test set at the primary radius of $192/7$ pixels ($\approx 27.43$ pixels) on the original $640\times640$ image.
+
+Table~\ref{tab:r3} summarises test centre AP at the primary radius, computed per seed and averaged over three seeds. COCO pretraining outperforms random initialisation at every data fraction. At 100\% of the groups, it reaches a mean AP of 0.6061 (SD 0.0081) versus 0.2293 (SD 0.0650) for random initialisation, a gain of 0.3768 (37.68 AP percentage points; paired bootstrap 95\% interval [0.2943, 0.4624]). Large gains also hold at 25\% (0.2912; [0.1779, 0.3991]) and 50\% (0.2940; [0.1630, 0.4204]). In the accompanying figure, error bars show seed sample standard deviations, whereas these intervals come from 2,000 paired resamples of the 18 test storm-linked groups on the fixed three-seed outputs (Appendix~\ref{sec:diagnostics}); all three intervals sit well above zero. Across data levels, 25\% COCO pretraining (0.4078) already exceeds full-data random initialisation (0.2293) in the observed means, while the three intervals apply only to within-fraction comparisons.
+
+Comparing across subset sizes, mean test centre AP rises with the training-group fraction under both initialisations. From 25\% to 100\%, mean AP grows from 0.4078 to 0.6061 with COCO pretraining (up by 0.1983) and from 0.1166 to 0.2293 with random initialisation (up by 0.1127). With training fixed at 30 epochs, expanding the training set across 235, 396, and 863 images also increased the actual number of optimiser updates from 131 to 215 and 464. Training data and update counts therefore varied together across the three measured conditions, which the lines in the plot simply connect.
 \begin{table}[htbp]\centering\small
 \caption{R3 test centre AP at the primary radius. Each row summarises three seeds; fractions refer to training groups.}\label{tab:r3}
 \input{tables/T_data_init}
@@ -17,12 +14,7 @@
 \caption{Data fraction and initialisation under the fixed 30-epoch protocol. Error bars show sample standard deviations across seeds. Lines connect the three measured conditions.}
 \end{figure}
 \evidenceindex{R3-A}{Numerical sources: \path{aggregate_all.json}, \path{per_job_all.json}, \path{paired_intervals.json}; prior work: \path{pretraining_prior_work.txt}. \path{writing_materials/r3/START_HERE.txt}.}
-\begin{writingguide}{必须解释、但不是新的主要发现：两套YOLO基线}
-\item R1/R2用本机三种子基线；R3全量COCO为D同设备独立训练基线，用于保持其内部对照一致，不共享权重。
-\item 两组测试均值0.6322505007与0.6060968484，相差约0.02615，即2.62个AP百分点。不是同一模型被算出两个分数。
-\item 核查未发现具体执行或计分错误：初始权重一致，保存训练参数匹配，选模与测试权重绑定一致，六份预测统一复算通过。执行环境不同，原因未被单独分解；不能确定归因硬件或“正常随机波动”。
-\item 简短解释后回到R3主结果。保留各自基线，不跨套挑高分替换，不合并成六种子。详细核查留在配套材料。
-\end{writingguide}
+The full-data COCO YOLOv8n baseline in Tables~\ref{tab:r1} and~\ref{tab:width} and the 100\% COCO baseline in Table~\ref{tab:r3} were trained independently rather than sharing weights; their three-seed test AP means are 0.6323 and 0.6061, differing by about 2.62 AP percentage points. Post-run checks confirmed that both sets started from the same initial COCO weights and used matching saved training arguments (aside from file paths, run names, and device), that each selected checkpoint matched its evaluated test weights, and that rescoring all six prediction files with the common evaluator reproduced each run's reported AP. However, the two sets ran in different environments (macOS/MPS versus Windows/CUDA), and the experiments did not separately estimate how much individual environmental factors contributed to the gap. Each experiment therefore keeps its own three-seed baseline, so that every comparison in Table~\ref{tab:r3} is made between models trained on the same machine.
 \evidenceindex{R3-B}{Mandatory audit: \path{two_yolo_baselines_review.txt} and \path{two_yolo_baselines_evidence.json}. \path{writing_materials/r3/START_HERE.txt}.}
 
 \evidenceindex{R3-C (D)}{Raw saved main-run configurations: \path{writing_materials/methods/main_configs/}; use the R3 entries in \path{writing_materials/methods/r2_r3_configuration_audit.json} to trace sources. Final R3 has 18 independent runs on D's device; the old 15-run plan is superseded. See \path{writing_materials/shared/CURRENT_SCOPE.txt}.}
