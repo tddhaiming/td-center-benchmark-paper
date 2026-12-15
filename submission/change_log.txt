@@ -1,0 +1,14 @@
+改动章节：paper/sections/09_supplement90.tex（Appendix A: Training-Recipe Diagnostics）。仅修改本人负责章节；共享数字、图表、主文件main.tex、preamble.tex、references.bib未改动；保护文件校验通过（pack_return.py protected files: mismatches []）。
+
+图注变化：未改动figures/S_training_recipes_val.pdf的图注文字；为图增加了\label{fig:supplement90}以便正文引用（表已有\label{tab:supplement90}）。原图注中"YOLO references use D's matched runs; not the local R1 test scores"一句在正文首段与第三段再次明确。
+
+新增引用：无。本节90轮观察全部由本组训练日志与验证预测文件支持（val_summary.json、per_seed_comparison.json、heatmap_selection_grid.json、run_evidence/各job的resolved_config.json/training_trace.json），依据writing_materials/references/evidence_index.json口径：These observations are supported by our logs, not by citations。submission/added_references.bib未新增条目。
+
+编译情况：未编译。本机无LaTeX环境（章节使用preamble中已定义的writingguide/evidenceindex宏与\path命令，未引入新宏或新包）；负责人汇总编译时请确认\ref{fig:supplement90}解析正常。
+
+写作口径自检（对照共同写作指导PDF附录A黑字与START_HERE）：
+- 全部为val AP、各方案按各自七候选选模、未写成直接比较第30/90轮checkpoint ✅
+- 保留全部五种方法与三个种子；YOLO 30轮参考标注为D的匹配运行、非R1本机test分 ✅
+- 热图前30轮轨迹一致（max_abs_difference=0.0）与选模网格记录用于解释选中分数变化，未凭loss断言成因 ✅
+- 学习率日程（线性衰减长度）与候选网格同时改变已声明，未写成纯加轮数因果消融 ✅
+- 末尾小声明：既定预算下的完整方法配置而非架构上限；不重新排名；历史新增90轮test建议已被取代 ✅

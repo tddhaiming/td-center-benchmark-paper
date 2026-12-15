@@ -5,10 +5,31 @@
 \item 热图前30轮轨迹一致的证据与选模网格记录用于解释选择影响。需要引用细节时查JSON，不凭loss猜原因。
 \end{writingguide}
 \evidenceindex{L-details}{\path{val_summary.json}, \path{per_seed_comparison.json}, \path{selected_models.json}, \path{heatmap_selection_grid.json}. \path{writing_materials/long_training/START_HERE.txt}.}
+
+The main benchmark fixes a training budget of 30 epochs for every method.
+To examine whether the observed model differences depend on this short budget, we retrained the four detector families for 90 epochs under their matched recipe settings, using the same train/val split, seeds 6, 7 and 22, and COCO or ImageNet initialisation as in the main experiments.
+All scores in this appendix are validation AP at the primary centre radius of $192/7$ pixels, and each recipe selects its checkpoint by its own seven-candidate rule on the full validation set; they are therefore not a direct comparison of the final 30th and 90th epoch checkpoints.
+Table~\ref{tab:supplement90} and Fig.~\ref{fig:supplement90} summarise the selected validation AP under the matched 30- and 90-epoch recipes for all five method configurations, including the three seeds rather than only the improving case.
+
 \input{tables/supplement90}
 \begin{figure}[htbp]\centering
 \includegraphics[width=.95\linewidth]{figures/S_training_recipes_val.pdf}
-\caption{Selected validation AP for the 30- and 90-epoch recipes. Error bars are seed standard deviations. The YOLO references use D's matched runs; these are not the local R1 test scores. Selection grids and some learning-rate schedules differ between recipes.}
+\caption{Selected validation AP for the 30- and 90-epoch recipes. Error bars are seed standard deviations. The YOLO references use D's matched runs; these are not the local R1 test scores. Selection grids and some learning-rate schedules differ between recipes.}\label{fig:supplement90}
 \end{figure}
+
+RT-DETR-L is the only configuration whose three seeds all improve with the longer budget: its mean validation AP rises from $0.3416\pm0.0549$ to $0.5441\pm0.0192$, with positive paired seed differences of $+0.144$, $+0.180$ and $+0.283$, and the selected epochs move to the mid and late part of the schedule (76, 46 and 76 of 90).
+At the 30-epoch budget its three seeds had chosen epochs 30, 26 and 16, so its earlier apparent lag partly reflected an under-allocated budget rather than only architecture quality.
+
+The other configurations show no consistent improvement.
+Faster R-CNN changes little on average ($0.6375\pm0.0226$ to $0.6447\pm0.0314$; two of three seeds positive, one negative).
+YOLOv8n with COCO initialisation decreases in all three seeds ($0.5173\pm0.0149$ to $0.4158\pm0.0049$), and YOLOv8n with random initialisation is essentially flat ($0.2000\pm0.0270$ to $0.1958\pm0.0160$).
+The point heatmap decreases slightly on average ($0.5542\pm0.0254$ to $0.5327\pm0.0553$), but for the heatmap the selection-grid record needs to be read before interpreting this drop.
+For each heatmap seed, the first-30-epoch portion of the 90-epoch run reproduces the original run's validation AP trajectory exactly (maximum absolute difference 0.0), while the original 30-epoch selected epochs (21, 6 and 11) are absent from the new seven-candidate grid $\{1,16,31,46,61,76,90\}$.
+The new selected scores are therefore partly a property of the changed candidate grid under the frozen selection rule, and the lower selected score alone does not establish that longer training harmed the heatmap models.
+
+Two cautions bound this comparison.
+First, the 90-epoch runs keep the per-run hyperparameters unchanged (AdamW with the same initial learning rate, batch size 8, input 512, FP32, no augmentation) but the cosine-free linear learning-rate decay spans the longer schedule and the candidate grid differs from the main benchmark, so this is not a pure extra-epochs ablation.
+Second, everything here is a validation diagnostic: it does not replace the frozen 30-epoch test results, does not re-rank the methods, and the historical proposal of additional 90-epoch test evaluation has been superseded.
+What these diagnostics support is the narrower point that longer training is not a uniform remedy---RT-DETR's gap at the fixed 30-epoch budget shrinks under a 90-epoch budget while the other methods do not improve consistently---and that the main benchmark compares complete method configurations under a stated budget, not the upper performance limits of the architectures.
 
 \evidenceindex{L3 (B)}{Read \path{writing_materials/long_training/READ_FIRST.txt}. Remote configurations, epoch logs and environments: \path{writing_materials/long_training/run_evidence/}. Candidate curves: \path{writing_materials/long_training/candidate_curves.png}. Verification: \path{writing_materials/long_training/acceptance.json}. These are validation diagnostics; the historical proposal for new test evaluation is superseded.}
