@@ -1,0 +1,12 @@
+核对对象：成员B原模型（RT-DETR-L）在30轮主实验与90轮补充实验中的配置。
+
+核对文件：
+1. paper/tables/model_config.tex（统一配置表）
+2. paper/evidence/paper_preparation/configuration_audit.json 与 r2_r3_configuration_audit.json（主实验配置审计）
+3. paper/writing_materials/long_training/run_evidence/SUP_B_rtdetr_coco_s06_e90/resolved_config.json（90轮实际配置）
+4. 本人本机实际记录：30轮 runs/R1_rtdetr_l_s0{6,7,2}2_attempt01/args.yaml 与 environment_and_training_audit.json（RT-DETR：30轮、imgsz512、batch8、AdamW lr0=0.001、lrf=0.01、warmup3.0、AMP关闭、全增强关闭、COCO初始化权重SHA256 6de60b10…8e73f，种子6/7/22各30轮）
+
+结论：与统一表一致。
+- 30轮主实验：epochs30、imgsz512、batch8、AdamW(lr0=0.001,lrf=0.01,wd=0.0005,warmup=3.0)、FP32（amp关闭）、增强全关、种子6/7/22、候选轮1/6/11/16/21/26/30按val点AP最大选模。与model_config.tex及configuration_audit.json一致。
+- 90轮补充：epochs=90其余超参同上（resolved_config.json：optimizer=AdamW, lr0=0.001, lrf=0.01, warmup_epochs=3.0, batch=8, imgsz=512, amp=False, fliplr=0.0, 增强关），候选网格{1,16,31,46,61,76,90}，实际更新数每种子1274次（30轮为464次）。差异仅限epochs与候选网格（方案性变更，非偏差）。
+- 待确认：无。两点如实报备（此前已报负责人）：本机Python为3.10.22（包说明写3.9）；训练期间NVML不可用但CUDA训练正常，审计记录如实标注。
