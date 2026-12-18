@@ -10,7 +10,7 @@
 \fi
 \usepackage[a4paper,hmargin=21mm,vmargin=18.5mm,headheight=13pt,headsep=6mm,footskip=9mm]{geometry}
 \usepackage{amsmath,amssymb,microtype,setspace,graphicx,booktabs,array,tabularx}
-\usepackage{caption,fancyhdr,titlesec,xurl,xcolor}
+\usepackage{caption,fancyhdr,titlesec,xurl,xcolor,float}
 \usepackage[hidelinks,pdftitle={Tropical Depression Centre Localisation Benchmark}]{hyperref}
 \setstretch{1.01}
 \setlength{\parindent}{0pt}
@@ -36,7 +36,7 @@
 
 % Internal writing indexes: replace \writingindextrue with \writingindexfalse for submission.
 \newif\ifwritingindex
-\writingindextrue
+\writingindexfalse
 \newcommand{\evidenceindex}[2]{\ifwritingindex\par\begingroup\small\color{blue!55!black}\noindent\textbf{Writing index #1.} #2\par\endgroup\fi}
 
 % Chinese internal instructions; these are not manuscript prose.

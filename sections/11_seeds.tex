@@ -1,0 +1,24 @@
+\section{Test results by training seed}
+Table~\ref{tab:seeds} reports each of the 36 main runs. Faster R-CNN ranked third at seed 06 and first at seeds 07 and 22. In the width comparison, the $5^\circ$ model had the highest mean AP, but the $3^\circ$ model scored higher at seed 07 (0.6370 versus 0.6021). The storm-group bootstrap holds these trained models fixed and therefore does not measure variation across training seeds.
+
+\begin{table}[H]\centering\small
+\caption{Test centre AP at the primary radius after the 30-epoch training protocol. The three blocks show R1, the two additional R2 widths, and the independent R3 runs. SD denotes the sample standard deviation across training seeds.}\label{tab:seeds}
+\begin{tabular}{lrrrrr}\toprule
+Configuration & 06 & 07 & 22 & Mean & SD \\ \midrule
+Faster R-CNN & 0.6238 & 0.7033 & 0.7359 & 0.6877 & 0.0577 \\
+Point heatmap & 0.6729 & 0.6952 & 0.6816 & 0.6832 & 0.0112 \\
+RT-DETR-L & 0.4389 & 0.4272 & 0.3707 & 0.4123 & 0.0365 \\
+YOLOv8n ($5^\circ$, shared with R2) & 0.6531 & 0.6021 & 0.6416 & 0.6323 & 0.0268 \\
+\midrule
+YOLOv8n ($3^\circ$) & 0.4608 & 0.6370 & 0.5142 & 0.5374 & 0.0904 \\
+\midrule
+YOLOv8n ($7^\circ$) & 0.6151 & 0.5441 & 0.5792 & 0.5794 & 0.0355 \\
+25\% data, COCO & 0.4472 & 0.3719 & 0.4044 & 0.4078 & 0.0378 \\
+25\% data, random & 0.1033 & 0.1256 & 0.1209 & 0.1166 & 0.0118 \\
+50\% data, COCO & 0.5035 & 0.5141 & 0.4624 & 0.4933 & 0.0273 \\
+50\% data, random & 0.2056 & 0.1892 & 0.2033 & 0.1994 & 0.0089 \\
+100\% data, COCO & 0.6124 & 0.6090 & 0.5969 & 0.6061 & 0.0081 \\
+100\% data, random & 0.1692 & 0.2205 & 0.2982 & 0.2293 & 0.0650 \\
+\bottomrule\end{tabular}
+\end{table}
+\evidenceindex{Seeds}{\path{writing_materials/r1/aggregate_all.json}}

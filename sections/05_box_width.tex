@@ -1,20 +1,21 @@
 \section{Training-Box Width}
-\begin{writingguide}{已确认：实验问题与控制}
-\item 同一中心标注、同一YOLO，改变3/5/7度训练框宽；各组中心评价半径相同；5度复用R1。
-\item 训练框是监督构造，不是真实风暴边界；解释该事实即可，不让它盖过实验发现。
-\end{writingguide}
-\begin{table}[htbp]\centering\small
+The effect of training-box width on YOLOv8n centre detection was evaluated using square boxes with nominal side lengths of $3^\circ$, $5^\circ$ and $7^\circ$. Each box was centred on the tropical depression centre provided in the dataset and clipped at the image boundaries. The nominal widths define the training targets and do not represent estimates of storm size. The $5^\circ$ condition reused the three YOLOv8n checkpoints from R1. The other two conditions used the same training schedule and random seeds. At each matching radius, the reference centres and matching rule were identical across conditions.
+
+\begin{minipage}{\linewidth}\captionsetup{type=table}\centering\small
 \caption{Training width and test centre AP at the primary and strict radii. SD is the sample standard deviation across seeds.}\label{tab:width}
 \input{tables/T_box_width}
-\end{table}\begin{figure}[htbp]\centering
-\includegraphics[width=\linewidth]{figures/F_box_width.pdf}
+\end{minipage}
+
+At the primary matching radius of 27.43 pixels, the $5^\circ$ condition yielded the highest mean test centre AP (0.6323) among the three widths (Table~\ref{tab:width}, Fig.~\ref{fig:width}a). Mean AP was lower by 0.0949 for $3^\circ$ and by 0.0528 for $7^\circ$. The paired 95\% storm-group bootstrap intervals for both differences relative to $5^\circ$ lay entirely below zero (Appendix~\ref{sec:diagnostics}).
+
+In the post-hoc analysis, the range of mean centre AP across widths decreased from 0.0949 at the primary radius to 0.0079 at 10 pixels, then increased to 0.0387 at 5 pixels (Fig.~\ref{fig:width}b). The magnitude of the observed differences therefore varied with the matching radius. The small range at 10 pixels does not establish equivalence among the three settings.
+
+\begin{minipage}{\linewidth}\captionsetup{type=figure}\centering
+\includegraphics[width=.79\linewidth]{figures/F_box_width.pdf}
 \caption{Training-box-width analysis. (a) Centre AP at the fixed primary radius. (b) Centre AP versus matching radius. (c) Native prediction boxes and boxes rebuilt around their predicted centres, both scored against the common five-degree reference. Error bars are seed standard deviations; connected points are measured conditions, not an interpolation model.}\label{fig:width}
-\end{figure}\begin{writingguide}{已确认：必须保留的发现}
-\item 5度在当前三个设置中取得最高主标准平均AP；框宽确实是值得认真选择的训练设置，不只是文件格式细节。
-\item 10像素下三档均值0.2729/0.2808/0.2780，差距明显缩小。不能将主标准的收益直接解释成全面更精细；均值接近也不等于证明等效。
-\item 3度模型原生框对公共5度参考框的AP很低，但中心AP不为零；保持中心重建5度预测框后框AP提高。区分中心表现与框几何匹配，不将重建框冒充原生输出。
-\item 贡献重点：量化框宽选择的影响，并观察这种影响随定位要求如何变化。末尾简要限定在当前三档与本数据，不能说5度普适最优。
-\end{writingguide}
+\end{minipage}
+
+A separate analysis assessed the contribution of box geometry to overlap-based scores (Fig.~\ref{fig:width}c). For the $3^\circ$ condition, mean centre AP was 0.5374 at the primary radius, whereas the original predicted boxes yielded zero AP$_{50:95}$ in all three runs against the common $5^\circ$ reference boxes. Replacing each predicted box with a nominal $5^\circ$ square while retaining its predicted centre and confidence score increased mean box AP$_{50:95}$ to 0.1512. Thus, box AP increased without any change in the predicted centre locations.
 \evidenceindex{R2-A/B}{Keys: R2\_yolo\_box3, R1\_yolov8n, R2\_yolo\_box7; \path{per_job_all.json} native/standard fields, plus \path{radius_diagnostics.json}. \path{writing_materials/r2/START_HERE.txt}.}
 
 \evidenceindex{REF-R2}{Motivation: \cite{zhao2026typhoonsat}, PDF pp.5,13; closest model-side contrast: \cite{tian2026ofmad}, pp.6,8. Distinguish label-width variation from anchor parameterisation. See \path{writing_materials/references/evidence_index.json}.}
