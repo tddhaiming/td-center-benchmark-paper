@@ -14,7 +14,7 @@
 不可写：不能断言架构排名改变（这是val诊断，非test）；不能凭loss曲线断言唯一成因。
 
 【P3 段】回答：其他方法是否同样改善？（没有一致改善）
-证据：val_summary.json：Faster R-CNN delta_mean=+0.0071（2/3种子为正，配对差[-0.0416?按绝对值记0.0416,-0.0551,0.0349]），YOLOv8n(coco) delta_mean=-0.1016（0/3），YOLOv8n(random) delta_mean=-0.0042（1/3），Point heatmap delta_mean=-0.0215（1/3）。
+证据：val_summary.json：Faster R-CNN delta_mean=+0.0071（2/3种子为正，配对差[+0.0416,-0.0551,+0.0349]），YOLOv8n(coco) delta_mean=-0.1016（0/3），YOLOv8n(random) delta_mean=-0.0042（1/3），Point heatmap delta_mean=-0.0215（1/3）。
 可写：均值与逐种子配对差如实列出；YOLOv8n(coco)三个种子均下降。
 不可写：不能写"训练更久普遍更好/更差"；不能把YOLO下降归因于某网络机制；YOLO的30轮参考是D的匹配运行（R3同设备），不是R1本机test分数。
 
@@ -24,6 +24,6 @@
 不可写：不能按all90日志重新选模替换冻结结果；不能凭此做热图机制断言。
 
 【P5 段】收尾：本节范围声明（L3，小声明、非主要发现）
-证据：README与START_HERE口径；resolved_config.json（90轮超参与30轮一致：AdamW lr0=0.001、lrf=0.01、warmup3、batch8、imgsz512、FP32、增强关闭；epochs=90使线性衰减日程变长；候选网格改变）。
+证据：README与START_HERE口径；resolved_config.json（各方法保留各自初始学习率、batch8、输入512、FP32和无增强；YOLO与RT-DETR的线性日程延长，Faster R-CNN的SGD阶梯降率节点从20/27轮移至60/81轮，热图使用恒定学习率；候选网格改变）。
 可写：学习率日程长度与选模网格同时改变，本对照不能读作单纯增加轮数的因果消融；比较的是既定预算下的完整方法配置而非架构性能上限；本节为val训练方案诊断，不影响30轮test主排名；历史"新增90轮test"建议已被取代不执行。
 不可写：不把预算声明写成主要发现或贡献；不重新排名。

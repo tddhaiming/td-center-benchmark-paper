@@ -7,9 +7,9 @@
 \evidenceindex{L-details}{\path{val_summary.json}, \path{per_seed_comparison.json}, \path{selected_models.json}, \path{heatmap_selection_grid.json}. \path{writing_materials/long_training/START_HERE.txt}.}
 
 The main benchmark fixes a training budget of 30 epochs for every method.
-To examine whether the observed model differences depend on this short budget, we retrained the four detector families for 90 epochs under their matched recipe settings, using the same train/val split, seeds 6, 7 and 22, and COCO or ImageNet initialisation as in the main experiments.
+To examine how the observed model differences respond to a longer training recipe, we retrained the four localisation method families for 90 epochs using the same train/val split, seeds 6, 7 and 22, and the corresponding COCO, ImageNet or random initialisation from the main experiments.
 All scores in this appendix are validation AP at the primary centre radius of $192/7$ pixels, and each recipe selects its checkpoint by its own seven-candidate rule on the full validation set; they are therefore not a direct comparison of the final 30th and 90th epoch checkpoints.
-Table~\ref{tab:supplement90} and Fig.~\ref{fig:supplement90} summarise the selected validation AP under the matched 30- and 90-epoch recipes for all five method configurations, including the three seeds rather than only the improving case.
+Table~\ref{tab:supplement90} and Fig.~\ref{fig:supplement90} summarise the selected validation AP for all five configurations across three seeds.
 
 \input{tables/supplement90}
 \begin{figure}[htbp]\centering
@@ -18,18 +18,16 @@ Table~\ref{tab:supplement90} and Fig.~\ref{fig:supplement90} summarise the selec
 \end{figure}
 
 RT-DETR-L is the only configuration whose three seeds all improve with the longer budget: its mean validation AP rises from $0.3416\pm0.0549$ to $0.5441\pm0.0192$, with positive paired seed differences of $+0.144$, $+0.180$ and $+0.283$, and the selected epochs move to the mid and late part of the schedule (76, 46 and 76 of 90).
-At the 30-epoch budget its three seeds had chosen epochs 30, 26 and 16, so its earlier apparent lag partly reflected an under-allocated budget rather than only architecture quality.
+At the 30-epoch budget its three seeds had chosen epochs 30, 26 and 16. The gains under the longer recipe show that RT-DETR-L's validation performance is sensitive to the training setup.
 
 The other configurations show no consistent improvement.
 Faster R-CNN changes little on average ($0.6375\pm0.0226$ to $0.6447\pm0.0314$; two of three seeds positive, one negative).
 YOLOv8n with COCO initialisation decreases in all three seeds ($0.5173\pm0.0149$ to $0.4158\pm0.0049$), and YOLOv8n with random initialisation is essentially flat ($0.2000\pm0.0270$ to $0.1958\pm0.0160$).
-The point heatmap decreases slightly on average ($0.5542\pm0.0254$ to $0.5327\pm0.0553$), but for the heatmap the selection-grid record needs to be read before interpreting this drop.
-For each heatmap seed, the first-30-epoch portion of the 90-epoch run reproduces the original run's validation AP trajectory exactly (maximum absolute difference 0.0), while the original 30-epoch selected epochs (21, 6 and 11) are absent from the new seven-candidate grid $\{1,16,31,46,61,76,90\}$.
+The point heatmap decreases slightly on average ($0.5542\pm0.0254$ to $0.5327\pm0.0553$); the selection-grid analysis below clarifies this result.
+For each heatmap seed, the recorded validation AP trajectory over the first 30 epochs of the 90-epoch run matches the original run (maximum absolute difference 0.0), while the original 30-epoch selected epochs (21, 6 and 11) are absent from the new seven-candidate grid $\{1,16,31,46,61,76,90\}$.
 The new selected scores are therefore partly a property of the changed candidate grid under the frozen selection rule, and the lower selected score alone does not establish that longer training harmed the heatmap models.
 
-Two cautions bound this comparison.
-First, the 90-epoch runs keep the per-run hyperparameters unchanged (AdamW with the same initial learning rate, batch size 8, input 512, FP32, no augmentation) but the cosine-free linear learning-rate decay spans the longer schedule and the candidate grid differs from the main benchmark, so this is not a pure extra-epochs ablation.
-Second, everything here is a validation diagnostic: it does not replace the frozen 30-epoch test results, does not re-rank the methods, and the historical proposal of additional 90-epoch test evaluation has been superseded.
-What these diagnostics support is the narrower point that longer training is not a uniform remedy---RT-DETR's gap at the fixed 30-epoch budget shrinks under a 90-epoch budget while the other methods do not improve consistently---and that the main benchmark compares complete method configurations under a stated budget, not the upper performance limits of the architectures.
+The 90-epoch recipes retain each model's initial learning rate, batch size, input size and augmentation setting. YOLOv8n and RT-DETR-L use longer linear learning-rate schedules, Faster R-CNN moves its step-decay milestones from epochs 20 and 27 to 60 and 81, and the heatmap retains constant learning rates. The seven checkpoint candidates also change with the schedule. The comparison therefore measures the response to complete training recipes, rather than isolating the effect of epoch count.
+Overall, RT-DETR-L shows the clearest gain across seeds, while the other configurations do not improve consistently. These validation diagnostics complement the frozen 30-epoch test benchmark. The main benchmark compares complete method configurations under its stated budget; it does not estimate each architecture's performance ceiling.
 
 \evidenceindex{L3 (B)}{Read \path{writing_materials/long_training/READ_FIRST.txt}. Remote configurations, epoch logs and environments: \path{writing_materials/long_training/run_evidence/}. Candidate curves: \path{writing_materials/long_training/candidate_curves.png}. Verification: \path{writing_materials/long_training/acceptance.json}. These are validation diagnostics; the historical proposal for new test evaluation is superseded.}

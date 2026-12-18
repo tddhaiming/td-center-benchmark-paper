@@ -6,6 +6,8 @@
 
 编译情况：未编译。本机无LaTeX环境（章节使用preamble中已定义的writingguide/evidenceindex宏与\path命令，未引入新宏或新包）；负责人汇总编译时请确认\ref{fig:supplement90}解析正常。
 
+负责人审稿修订：纠正“四类检测器”的称呼及随机初始化遗漏；按模型分别说明学习率日程；将RT-DETR的预算因果解释改为训练方案敏感性；修正Faster R-CNN逐种子差值与交付说明中的统计用词。修订版已用Tectonic完成全文编译。
+
 写作口径自检（对照共同写作指导PDF附录A黑字与START_HERE）：
 - 全部为val AP、各方案按各自七候选选模、未写成直接比较第30/90轮checkpoint ✅
 - 保留全部五种方法与三个种子；YOLO 30轮参考标注为D的匹配运行、非R1本机test分 ✅
