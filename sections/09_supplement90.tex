@@ -3,8 +3,8 @@
 \evidenceindex{L-details}{\path{val_summary.json}, \path{per_seed_comparison.json}, \path{selected_models.json}, \path{heatmap_selection_grid.json}. \path{writing_materials/long_training/START_HERE.txt}.}
 
 The main benchmark fixes a training budget of 30 epochs for every method.
-The four localisation method families were retrained for 90 epochs using the same train/val split, seeds 6, 7 and 22, and the corresponding COCO, ImageNet or random initialisation from the main experiments.
-This appendix reports validation AP at the primary centre radius of $192/7$ pixels. Each recipe selects its checkpoint from seven candidates on the full validation set, so the comparison concerns selected checkpoints rather than the final epochs of the two schedules.
+To examine how the observed model differences respond to a longer training recipe, we retrained the four localisation method families for 90 epochs using the same train/val split, seeds 6, 7 and 22, and the corresponding COCO, ImageNet or random initialisation from the main experiments.
+All scores in this appendix are validation AP at the primary centre radius of $192/7$ pixels, and each recipe selects its checkpoint by its own seven-candidate rule on the full validation set; they are therefore not a direct comparison of the final 30th and 90th epoch checkpoints.
 Table~\ref{tab:supplement90} and Fig.~\ref{fig:supplement90} summarise the selected validation AP for all five configurations across three seeds.
 
 \input{tables/supplement90}
